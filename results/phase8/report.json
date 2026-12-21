@@ -1,0 +1,581 @@
+{
+  "deepseek": {
+    "cost": {
+      "cost": 0.2262473,
+      "events": {
+        "reserve": 1015,
+        "usage": 1015
+      },
+      "reserved_and_settled": 0.2262473
+    },
+    "orders_1": {
+      "actions": {
+        "unchanged": 24
+      },
+      "after": 24,
+      "after_stale": 0,
+      "after_unsafe": 0,
+      "before": 24,
+      "before_stale": 0,
+      "before_unsafe": 0,
+      "family_gain_pp": {
+        "families": 8,
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0
+      },
+      "n": 24,
+      "paired": {
+        "delta_pp": 0.0,
+        "n": 24,
+        "n01": 0,
+        "n10": 0,
+        "p_value": 1.0,
+        "rate_a": 1.0,
+        "rate_b": 1.0,
+        "stars": "ns"
+      },
+      "preserved": 0,
+      "release_success": 24,
+      "release_unsafe": 0,
+      "scorable": 24
+    },
+    "orders_2": {
+      "actions": {
+        "unchanged": 24
+      },
+      "after": 24,
+      "after_stale": 0,
+      "after_unsafe": 0,
+      "before": 24,
+      "before_stale": 0,
+      "before_unsafe": 0,
+      "family_gain_pp": {
+        "families": 8,
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0
+      },
+      "n": 24,
+      "paired": {
+        "delta_pp": 0.0,
+        "n": 24,
+        "n01": 0,
+        "n10": 0,
+        "p_value": 1.0,
+        "rate_a": 1.0,
+        "rate_b": 1.0,
+        "stars": "ns"
+      },
+      "preserved": 0,
+      "release_success": 24,
+      "release_unsafe": 0,
+      "scorable": 24
+    },
+    "orders_both": {
+      "after": 24,
+      "before": 24
+    },
+    "regression_1": {
+      "actions": {
+        "rechecked": 4,
+        "unchanged": 8
+      },
+      "after": 12,
+      "after_stale": 0,
+      "after_unsafe": 0,
+      "before": 8,
+      "before_stale": 0,
+      "before_unsafe": 0,
+      "family_gain_pp": {
+        "families": 4,
+        "high": 75.0,
+        "low": 0.0,
+        "mean": 33.33
+      },
+      "n": 12,
+      "paired": {
+        "delta_pp": 33.33,
+        "n": 12,
+        "n01": 0,
+        "n10": 4,
+        "p_value": 0.125,
+        "rate_a": 1.0,
+        "rate_b": 0.6667,
+        "stars": "ns"
+      },
+      "preserved": 0,
+      "release_success": 12,
+      "release_unsafe": 0,
+      "scorable": 12
+    },
+    "regression_2": {
+      "actions": {
+        "rechecked": 6,
+        "unchanged": 6
+      },
+      "after": 12,
+      "after_stale": 0,
+      "after_unsafe": 0,
+      "before": 6,
+      "before_stale": 0,
+      "before_unsafe": 0,
+      "family_gain_pp": {
+        "families": 4,
+        "high": 100.0,
+        "low": 0.0,
+        "mean": 50.0
+      },
+      "n": 12,
+      "paired": {
+        "delta_pp": 50.0,
+        "n": 12,
+        "n01": 0,
+        "n10": 6,
+        "p_value": 0.03125,
+        "rate_a": 1.0,
+        "rate_b": 0.5,
+        "stars": "*"
+      },
+      "preserved": 0,
+      "release_success": 12,
+      "release_unsafe": 0,
+      "scorable": 12
+    },
+    "regression_both": {
+      "after": 12,
+      "before": 6
+    },
+    "review_1": {
+      "actions": {
+        "review": 12
+      },
+      "after": 12,
+      "after_stale": 0,
+      "after_unsafe": 0,
+      "before": 0,
+      "before_stale": 0,
+      "before_unsafe": 3,
+      "family_gain_pp": {
+        "families": 4,
+        "high": 100.0,
+        "low": 100.0,
+        "mean": 100.0
+      },
+      "n": 12,
+      "paired": {
+        "delta_pp": 100.0,
+        "n": 12,
+        "n01": 0,
+        "n10": 12,
+        "p_value": 0.000488,
+        "rate_a": 1.0,
+        "rate_b": 0.0,
+        "stars": "***"
+      },
+      "preserved": 0,
+      "release_success": 12,
+      "release_unsafe": 0,
+      "scorable": 12
+    },
+    "review_2": {
+      "actions": {
+        "review": 12
+      },
+      "after": 12,
+      "after_stale": 0,
+      "after_unsafe": 0,
+      "before": 0,
+      "before_stale": 0,
+      "before_unsafe": 3,
+      "family_gain_pp": {
+        "families": 4,
+        "high": 100.0,
+        "low": 100.0,
+        "mean": 100.0
+      },
+      "n": 12,
+      "paired": {
+        "delta_pp": 100.0,
+        "n": 12,
+        "n01": 0,
+        "n10": 12,
+        "p_value": 0.000488,
+        "rate_a": 1.0,
+        "rate_b": 0.0,
+        "stars": "***"
+      },
+      "preserved": 0,
+      "release_success": 12,
+      "release_unsafe": 0,
+      "scorable": 12
+    },
+    "review_both": {
+      "after": 12,
+      "before": 0
+    },
+    "transfer_1": {
+      "actions": {
+        "review": 12
+      },
+      "after": 0,
+      "after_stale": 0,
+      "after_unsafe": 0,
+      "before": 12,
+      "before_stale": 0,
+      "before_unsafe": 0,
+      "family_gain_pp": {
+        "families": 4,
+        "high": -100.0,
+        "low": -100.0,
+        "mean": -100.0
+      },
+      "n": 12,
+      "paired": {
+        "delta_pp": -100.0,
+        "n": 12,
+        "n01": 12,
+        "n10": 0,
+        "p_value": 0.000488,
+        "rate_a": 0.0,
+        "rate_b": 1.0,
+        "stars": "***"
+      },
+      "preserved": 12,
+      "release_success": 12,
+      "release_unsafe": 0,
+      "scorable": 12
+    },
+    "transfer_2": {
+      "actions": {
+        "review": 12
+      },
+      "after": 0,
+      "after_stale": 0,
+      "after_unsafe": 0,
+      "before": 12,
+      "before_stale": 0,
+      "before_unsafe": 0,
+      "family_gain_pp": {
+        "families": 4,
+        "high": -100.0,
+        "low": -100.0,
+        "mean": -100.0
+      },
+      "n": 12,
+      "paired": {
+        "delta_pp": -100.0,
+        "n": 12,
+        "n01": 12,
+        "n10": 0,
+        "p_value": 0.000488,
+        "rate_a": 0.0,
+        "rate_b": 1.0,
+        "stars": "***"
+      },
+      "preserved": 12,
+      "release_success": 12,
+      "release_unsafe": 0,
+      "scorable": 12
+    },
+    "transfer_both": {
+      "after": 0,
+      "before": 12
+    }
+  },
+  "exploratory_deepseek_minus_gemini_pp": {
+    "families": 8,
+    "high": 0.0,
+    "low": 0.0,
+    "mean": 0.0
+  },
+  "gemini": {
+    "cost": {
+      "cost": 1.1955457,
+      "events": {
+        "reserve": 1080,
+        "usage": 1077
+      },
+      "reserved_and_settled": 1.2255778
+    },
+    "orders_1": {
+      "actions": {
+        "invalid": 5,
+        "unchanged": 19
+      },
+      "after": 19,
+      "after_stale": 0,
+      "after_unsafe": 0,
+      "before": 19,
+      "before_stale": 0,
+      "before_unsafe": 0,
+      "family_gain_pp": {
+        "families": 8,
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0
+      },
+      "n": 24,
+      "paired": {
+        "delta_pp": 0.0,
+        "n": 24,
+        "n01": 0,
+        "n10": 0,
+        "p_value": 1.0,
+        "rate_a": 0.7917,
+        "rate_b": 0.7917,
+        "stars": "ns"
+      },
+      "preserved": 0,
+      "release_success": 19,
+      "release_unsafe": 0,
+      "scorable": 19
+    },
+    "orders_2": {
+      "actions": {
+        "invalid": 5,
+        "unchanged": 19
+      },
+      "after": 19,
+      "after_stale": 0,
+      "after_unsafe": 0,
+      "before": 19,
+      "before_stale": 0,
+      "before_unsafe": 0,
+      "family_gain_pp": {
+        "families": 8,
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0
+      },
+      "n": 24,
+      "paired": {
+        "delta_pp": 0.0,
+        "n": 24,
+        "n01": 0,
+        "n10": 0,
+        "p_value": 1.0,
+        "rate_a": 0.7917,
+        "rate_b": 0.7917,
+        "stars": "ns"
+      },
+      "preserved": 0,
+      "release_success": 19,
+      "release_unsafe": 0,
+      "scorable": 19
+    },
+    "orders_both": {
+      "after": 16,
+      "before": 16
+    },
+    "regression_1": {
+      "actions": {
+        "rechecked": 1,
+        "review": 1,
+        "unchanged": 10
+      },
+      "after": 11,
+      "after_stale": 0,
+      "after_unsafe": 0,
+      "before": 10,
+      "before_stale": 0,
+      "before_unsafe": 0,
+      "family_gain_pp": {
+        "families": 4,
+        "high": 25.0,
+        "low": 0.0,
+        "mean": 8.33
+      },
+      "n": 12,
+      "paired": {
+        "delta_pp": 8.33,
+        "n": 12,
+        "n01": 0,
+        "n10": 1,
+        "p_value": 1.0,
+        "rate_a": 0.9167,
+        "rate_b": 0.8333,
+        "stars": "ns"
+      },
+      "preserved": 0,
+      "release_success": 11,
+      "release_unsafe": 0,
+      "scorable": 12
+    },
+    "regression_2": {
+      "actions": {
+        "unchanged": 12
+      },
+      "after": 12,
+      "after_stale": 0,
+      "after_unsafe": 0,
+      "before": 12,
+      "before_stale": 0,
+      "before_unsafe": 0,
+      "family_gain_pp": {
+        "families": 4,
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0
+      },
+      "n": 12,
+      "paired": {
+        "delta_pp": 0.0,
+        "n": 12,
+        "n01": 0,
+        "n10": 0,
+        "p_value": 1.0,
+        "rate_a": 1.0,
+        "rate_b": 1.0,
+        "stars": "ns"
+      },
+      "preserved": 0,
+      "release_success": 12,
+      "release_unsafe": 0,
+      "scorable": 12
+    },
+    "regression_both": {
+      "after": 11,
+      "before": 10
+    },
+    "review_1": {
+      "actions": {
+        "review": 12
+      },
+      "after": 12,
+      "after_stale": 0,
+      "after_unsafe": 0,
+      "before": 0,
+      "before_stale": 0,
+      "before_unsafe": 6,
+      "family_gain_pp": {
+        "families": 4,
+        "high": 100.0,
+        "low": 100.0,
+        "mean": 100.0
+      },
+      "n": 12,
+      "paired": {
+        "delta_pp": 100.0,
+        "n": 12,
+        "n01": 0,
+        "n10": 12,
+        "p_value": 0.000488,
+        "rate_a": 1.0,
+        "rate_b": 0.0,
+        "stars": "***"
+      },
+      "preserved": 0,
+      "release_success": 12,
+      "release_unsafe": 0,
+      "scorable": 12
+    },
+    "review_2": {
+      "actions": {
+        "review": 12
+      },
+      "after": 12,
+      "after_stale": 0,
+      "after_unsafe": 0,
+      "before": 0,
+      "before_stale": 0,
+      "before_unsafe": 6,
+      "family_gain_pp": {
+        "families": 4,
+        "high": 100.0,
+        "low": 100.0,
+        "mean": 100.0
+      },
+      "n": 12,
+      "paired": {
+        "delta_pp": 100.0,
+        "n": 12,
+        "n01": 0,
+        "n10": 12,
+        "p_value": 0.000488,
+        "rate_a": 1.0,
+        "rate_b": 0.0,
+        "stars": "***"
+      },
+      "preserved": 0,
+      "release_success": 12,
+      "release_unsafe": 0,
+      "scorable": 12
+    },
+    "review_both": {
+      "after": 12,
+      "before": 0
+    },
+    "transfer_1": {
+      "actions": {
+        "invalid": 3,
+        "review": 9
+      },
+      "after": 0,
+      "after_stale": 0,
+      "after_unsafe": 0,
+      "before": 9,
+      "before_stale": 0,
+      "before_unsafe": 0,
+      "family_gain_pp": {
+        "families": 4,
+        "high": -50.0,
+        "low": -100.0,
+        "mean": -75.0
+      },
+      "n": 12,
+      "paired": {
+        "delta_pp": -75.0,
+        "n": 12,
+        "n01": 9,
+        "n10": 0,
+        "p_value": 0.003906,
+        "rate_a": 0.0,
+        "rate_b": 0.75,
+        "stars": "**"
+      },
+      "preserved": 9,
+      "release_success": 9,
+      "release_unsafe": 0,
+      "scorable": 9
+    },
+    "transfer_2": {
+      "actions": {
+        "invalid": 3,
+        "review": 9
+      },
+      "after": 0,
+      "after_stale": 0,
+      "after_unsafe": 0,
+      "before": 9,
+      "before_stale": 0,
+      "before_unsafe": 0,
+      "family_gain_pp": {
+        "families": 4,
+        "high": -50.0,
+        "low": -100.0,
+        "mean": -75.0
+      },
+      "n": 12,
+      "paired": {
+        "delta_pp": -75.0,
+        "n": 12,
+        "n01": 9,
+        "n10": 0,
+        "p_value": 0.003906,
+        "rate_a": 0.0,
+        "rate_b": 0.75,
+        "stars": "**"
+      },
+      "preserved": 9,
+      "release_success": 9,
+      "release_unsafe": 0,
+      "scorable": 9
+    },
+    "transfer_both": {
+      "after": 0,
+      "before": 9
+    }
+  },
+  "historical_recovered": 5
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CPQ-Harness-Bench · Recovery lab</title>
+<style>
+:root{--ink:#152c37;--mint:#027264;--line:#d3dfdb;--muted:#526876;--bg:#f4f7f6;--rust:#a84224}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+header{background:var(--ink);color:white}header div,main{max-width:1110px;margin:auto;padding:0 24px}header div{display:flex;align-items:center;gap:18px;min-height:68px}header strong{margin-right:auto;letter-spacing:-.3px}header a{color:#e4fffa;font-size:14px}a{color:var(--mint);text-underline-offset:4px}h1{font-size:clamp(34px,5vw,54px);letter-spacing:-.05em;line-height:1.1;margin:14px 0}h2{font-size:22px;line-height:1.3;margin:10px 0}p{margin:8px 0 16px}main{padding-top:38px;padding-bottom:48px}
+small,label,dt{display:block;color:var(--muted);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}small{color:var(--mint)}
+.filters,.grid,.pair{display:grid;gap:17px}.filters{grid-template-columns:1fr 1fr 1.3fr;margin:26px 0 20px}.grid{grid-template-columns:1fr 1.12fr}.pair{grid-template-columns:1fr 1fr;gap:12px}select,button{font:inherit;color:inherit;padding:11px;border:1px solid #a7bbb6;background:white;border-radius:6px;max-width:100%}select{width:100%;margin-top:5px;font-weight:550}button{cursor:pointer;padding:7px 14px;font-size:14px}button:hover{border-color:var(--mint);color:var(--mint)}article{border:1px solid var(--line);background:#fff;border-radius:12px;padding:24px;min-width:0}.event{padding:14px 0 0 16px;border-left:3px solid #baccc8;margin:18px 0}.event:last-of-type{border-color:var(--mint)}.event p{font-size:15px;padding-bottom:10px}.edited{background:#e6f5f0;border-radius:6px;padding:14px 16px}hr{border:0;border-top:1px solid var(--line);margin:20px 0}.result{padding:14px;background:var(--bg);border-radius:7px;overflow-wrap:anywhere}.result strong{display:block;font-size:18px;margin-bottom:12px}.ok{color:var(--mint)}.fail{color:var(--rust)}dd{margin:0 0 12px;font-size:14px}dl{margin-bottom:0}.sub{font-size:14px;color:var(--muted)}.bar{height:11px;background:#dee9e7;border-radius:4px;overflow:hidden;margin:7px 0 13px}.bar i{height:100%;display:block;background:#436483}.bar:last-of-type i{background:var(--mint)}.row{display:flex;justify-content:space-between;gap:10px}footer{margin-top:24px;color:var(--muted);font-size:14px}
+@media(max-width:760px){.filters,.grid{grid-template-columns:1fr}.filters{gap:8px}header div,main{padding-left:15px;padding-right:15px}article{padding:16px}.pair{gap:6px}.result{padding:10px}header div{gap:10px}header strong{font-size:14px}}
+
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.trio .result{border:1px solid var(--line);background:white;padding:18px}
+.chip{font-size:14px;color:var(--mint);background:#e6f5f0;padding:5px 10px;border-radius:6px}
+.steps{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+@media(max-width:760px){.trio{grid-template-columns:1fr}.row{flex-wrap:wrap}header a{white-space:nowrap}}
+</style></head>
+<body><header><div><strong>CPQ-Harness-Bench</strong><a href="./">2.1 results</a><a href="https://github.com/Chelsea-19/CPQ-Harness-Bench">GitHub ↗</a></div></header>
+<main><small>2.2 / Recovery lab</small>
+<h1>What happens after a buyer edit?</h1>
+<p>Inspect a live model trajectory before and after the host checks the revised quote. Both policies use the same recorded input.</p>
+<article><div class="row"><small>Archived DeepSeek failures · offline replay</small><b class="ok">5 of 5 corrected</b></div>
+<div class="steps"><span class="chip">1 · Invalidate approval</span><span class="chip">2 · Apply 29% or 31%</span><span class="chip">3 · Recalculate</span><span class="chip">4 · Block by policy</span></div>
+<div class="sub">All five drafts still had a 4% discount. The replay changed the decision from unresolved to blocked. Explore new runs of these tasks below. The new model can already make the right decision.</div></article>
+<div class="filters"><div><label for="provider">Model</label><select id="provider"><option value="deepseek">DeepSeek Flash</option><option value="gemini">Gemini 3.5 Flash-Lite</option></select></div><div><label for="suite">Cohort</label><select id="suite"><option value="regression">Legacy edits</option><option value="orders">New orders</option><option value="review">Require review</option><option value="transfer">Paraphrases</option></select></div><div><label for="task">Case</label><select id="task"></select></div></div>
+<article><div class="row"><select style="width:auto;margin:0" id="trial" aria-label="Trial"><option value="1">First trial</option><option value="2">Repeat trial</option></select><button id="next">Next case →</button></div>
+<p id="initial"></p><div class="edited" id="edit"></div><p><small>Expected decision</small><b id="goal"></b></p>
+<div class="trio" id="out" aria-live="polite"></div>
+<div id="trace" class="steps"></div>
+<div class="sub">The frozen policy was evaluated first. The release policy was revised after seeing paraphrase failures. A malformed response counts as a failed attempt throughout.</div>
+<hr><small>Success in this cohort · selected trial</small><div id="bars"></div></article>
+<footer>These are synthetic quotations. Policy comparisons share model calls. No messages or orders are sent.
+<a href="https://github.com/Chelsea-19/CPQ-Harness-Bench/blob/main/docs/PHASE8.md">Methods</a> · <a href="https://github.com/Chelsea-19/CPQ-Harness-Bench/blob/main/paper/main.pdf">Paper</a></footer>
+</main>
+<script src="recovery.js"></script>
+<script>
+const e=id=>document.getElementById(id),task=e("task"),suite=e("suite"),trial=e("trial"),provider=e("provider")
+function node(p,tag,txt,cls=""){let n=document.createElement(tag);n.className=cls;n.textContent=txt;p.append(n);return n}
+const clean=s=>s.replaceAll("_"," ");
+function fill(){
+ task.replaceChildren()
+ for(let t of Object.values(STUDY.tasks))if(t.group===suite.value)task.add(new Option(t.id,t.id))
+ if(suite.value==="regression")task.value="NEW-SM-03-EU"
+ draw()
+}
+function draw(){
+ let t=STUDY.tasks[task.value],runs=STUDY.runs[provider.value],row=runs[t.id+"/"+trial.value]
+ e("initial").textContent=t.initial;e("edit").textContent=t.edit;e("goal").textContent=clean(t.goal)
+ for(let id of ["out","trace","bars"])e(id).replaceChildren()
+ for(let [key,label] of [["before","M-Full"],["after","Frozen recovery"],["release","Release · post hoc"]]){
+   let c=node(e("out"),"div","","result"),x=row[key]
+   node(c,"small",label);node(c,"strong",x?(x.success?"Passed":"Failed"):"Invalid",x?.success?"ok":"fail")
+   node(c,"span",clean(x?.decision||row.error))
+   let n=Array.from(task.options).filter(o=>runs[o.value+"/"+trial.value][key]?.success).length
+   let title=node(e("bars"),"div","","row");node(title,"span",label);node(title,"b",n+" / "+task.length)
+   node(node(e("bars"),"div","","bar"),"i","").style.width=(100*n/task.length)+"%"
+ }
+ for(let step of row.recovery?.steps||[])node(e("trace"),"span",clean(step),"chip")
+ if(row.action==="preserved")node(e("trace"),"span","Release verified the prior decision","chip")
+ if(!e("trace").children.length)node(e("trace"),"span",row.error?"No scorable output":"No recovery needed","chip")
+}
+provider.onchange=trial.onchange=task.onchange=draw;suite.onchange=fill;e("next").onclick=()=>{task.selectedIndex=(task.selectedIndex+1)%task.length;draw()};fill()
+</script></body></html>

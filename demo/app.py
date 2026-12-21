@@ -57,6 +57,13 @@ with tab_replay:
                     st.caption("This solver has no host revision ledger.")
 
 with tab_cross:
+    st.subheader("2.2 • Self-recovering orders")
+    st.markdown("[Inspect the paired runs](https://chelsea-19.github.io/CPQ-Harness-Bench/recovery.html)")
+    study = json.loads((ROOT/"results/phase8/report.json").read_text())
+    st.caption("First trial. Each row reuses one trajectory per case. Release adjustments are post hoc.")
+    st.table([{"Model":label, "Set":k, "N":x["n"], "Before":x["before"], "Frozen":x["after"],
+               "Release":x["release_success"]} for name,label in (("gemini","Gemini"),("deepseek","DeepSeek"))
+              for k in ("orders","review","regression","transfer") for x in [study[name][k+"_1"]]])
     new = json.loads((ROOT / "results/phase7/report.json").read_text())
     st.subheader("2.1 repair study")
     for provider in ("gemini", "deepseek"):

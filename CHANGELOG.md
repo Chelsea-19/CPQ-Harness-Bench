@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.2.0 · 2026-12-21
+
+- Add a bounded pre-delivery recovery harness and offline five-case replay.
+- Publish two paired trials per provider, including review controls, wording stress and the post hoc repair.
+- Add a browser recovery lab, deterministic injections and manuscript tables.
+
 ## 2.1.0 · 2026-12-21
 
 - Bind buyer revisions to live tools and invalidate approval evidence on edits.

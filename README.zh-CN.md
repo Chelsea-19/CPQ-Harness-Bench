@@ -6,6 +6,14 @@ CPQ-Harness-Bench 是一个开源的多领域 Configure-Price-Quote (CPQ) AI Age
 
 [英文说明](README.md) · [论文 PDF](paper/main.pdf) · [架构说明](docs/ARCHITECTURE.md) · [复现指南](docs/REPRODUCIBILITY.md)
 
+## 2.2 自恢复报价
+
+[在线浏览恢复流程](https://chelsea-19.github.io/CPQ-Harness-Bench/recovery.html) · [实验记录](results/phase8/report.json)
+
+对旧版 5 条 DeepSeek 失败轨迹进行离线回放，全部在更新折扣后正确触发政策阻断。运行 cpq-bench recover 即可复现。新实验共 240 条在线轨迹，包含两种模型和两次试验。每条轨迹共享同一次模型输出，对照恢复前后结果。
+
+首轮 24 个可执行新订单上，Gemini 成功 19 次、DeepSeek 成功 24 次，恢复前后没有提升。严格版会错误地将有效改写题转人工，发布版加入了二次验证。该调整使用已见题目，仍需外部验证。新增任务由项目内部重新设计，没有外部出题人。
+
 ## 2.1 修复复验
 
 [在线浏览 60 个报价案例](https://chelsea-19.github.io/CPQ-Harness-Bench/) · [实验汇总](results/phase7/report.json) · [方法与局限](docs/PHASE7.md)

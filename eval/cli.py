@@ -172,6 +172,12 @@ def main() -> int:
     p_est.add_argument("--output-rate", type=float, default=1.20)
     p_est.set_defaults(func=cmd_estimate_cost)
 
+    def recovery_demo(_):
+        from eval.report8 import historical
+        print("Recovered", historical(False), "of 5 archived failures. No API calls.")
+        return 0
+
+    sub.add_parser("recover", help="Replay the five revised-order failures offline").set_defaults(func=recovery_demo)
     args = parser.parse_args()
     return int(args.func(args))
 

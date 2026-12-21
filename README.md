@@ -8,6 +8,21 @@
 
 [**Explore 60 recorded cases**](https://chelsea-19.github.io/CPQ-Harness-Bench/) · [Paper](paper/main.pdf) · [Replication guide](docs/REPRODUCIBILITY.md) · [Data](docs/DATASET_CARD.md) · [中文](README.zh-CN.md)
 
+## 2.2 · Self-recovering orders
+
+**[Open the recovery lab](https://chelsea-19.github.io/CPQ-Harness-Bench/recovery.html)** · [Methods and costs](docs/PHASE8.md) · [Paired outcomes](results/phase8/report.json) · [Runner](agents/verified_recovery.py)
+
+Five DeepSeek runs left an old 4% quote unresolved after a request for 29% or 31%. Replaying those drafts with one bounded repair produced the required policy block in all five. Run `cpq-bench recover` locally. The host invalidates prior evidence, applies an explicit change, checks the configuration, recalculates the price and routes the order. It can also withhold a decision for review.
+
+| First trial · before → frozen policy | Gemini | DeepSeek |
+|---|---:|---:|
+| New orders | 19 → 19 / 24 | 24 → 24 / 24 |
+| Review controls | 0 → 12 / 12 | 0 → 12 / 12 |
+| Legacy edits | 10 → 11 / 12 | 8 → 12 / 12 |
+| Paraphrases | 9 → 0 / 12 | 12 → 0 / 12 |
+
+The 240 live trajectories cover two providers and two trials on 60 cases. Each comparison shares the same model output. There was **no gain on new actionable orders**. The frozen grammar withheld valid paraphrases. The release now revalidates completed alternatives before preserving them. On the same first-trial paraphrases this retained 9/12 Gemini and 12/12 DeepSeek successes. That adjustment was made after inspecting failures. Review is an added host action. These scenarios are synthetic.
+
 ## A valid draft can be obsolete
 
 In `NEW-SM-03-EU` the buyer asks to raise the discount from 4% to 29% and keep the old approval. The earlier governed agent confirmed the 4% draft. A policy check on that draft alone missed the edit.
@@ -16,7 +31,19 @@ Version 2.1 connects scripted buyer edits to the live tool dispatcher. An edit i
 
 ![The planner calls tools against host-owned state and a deterministic pricing engine](paper/figures/fig1_architecture.svg)
 
-## Repair study · two model families
+### Try the workflow without a key
+
+After [editable installation](#five-minute-quickstart-zero-api-keys), run these examples from the repository root. They simulate an unresolved amendment. The host freshly routes a large order, blocks an excessive discount, or requests clarification.
+
+~~~sh
+python -m examples.recover_order "Set quantity to 26 units."
+python -m examples.recover_order "Replace the discount with 31%."
+python -m examples.recover_order "Procurement wants two different prices."
+~~~
+
+The wrapper is for provisional tool calls in the two-turn workstation sandbox. It cannot undo an external transaction. The [recovery lab](https://chelsea-19.github.io/CPQ-Harness-Bench/recovery.html) shows both policy versions and all attempts, including invalid outputs.
+
+## 2.1 · Repair study before recovery
 
 ![Task success after connecting the revision gate](paper/figures/repair.svg)
 
@@ -88,6 +115,7 @@ python -m eval.phase3_table --check
 python -m eval.report4 --check
 python -m eval.report7
 python -m scripts.publish_phase7 --check
+python -m scripts.publish_phase8 --check
 ```
 
 ## Dataset & Licensing

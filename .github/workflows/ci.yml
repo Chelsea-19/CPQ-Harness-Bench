@@ -44,3 +44,7 @@ jobs:
           python -m eval.report4 --check
           python -m eval.report7
           python -m scripts.publish_phase7 --check
+          cpq-bench recover
+          python -m examples.recover_order
+          python -m eval.recovery_stress --check
+          python -m scripts.publish_phase8 --check

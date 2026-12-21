@@ -1,0 +1,357 @@
+[
+  {
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": false,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "draft": {
+      "headless_server": false,
+      "lines": [
+        {
+          "qty_per_system": 1,
+          "sku": "WS-CPU-006"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-MB-006"
+        },
+        {
+          "qty_per_system": 2,
+          "sku": "WS-RAM-001"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-PSU-013"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-CASE-010"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-COOL-016"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-SSD-006"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-SVC-002"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-GPU-021"
+        }
+      ],
+      "quote_discount_pct": 4.0,
+      "region": "EU",
+      "system_qty": 1,
+      "target_net_total_usd": null
+    },
+    "recovery": {
+      "action": "rechecked",
+      "steps": [
+        "invalidate",
+        "rebind",
+        "validate_and_price",
+        "blocked_policy"
+      ]
+    },
+    "task_id": "NEW-SM-03-EU"
+  },
+  {
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": false,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "draft": {
+      "headless_server": false,
+      "lines": [
+        {
+          "qty_per_system": 1,
+          "sku": "WS-CPU-006"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-MB-006"
+        },
+        {
+          "qty_per_system": 2,
+          "sku": "WS-RAM-001"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-PSU-007"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-CASE-010"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-COOL-016"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-SSD-021"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-SVC-001"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-GPU-021"
+        }
+      ],
+      "quote_discount_pct": 4.0,
+      "region": "US",
+      "system_qty": 1,
+      "target_net_total_usd": null
+    },
+    "recovery": {
+      "action": "rechecked",
+      "steps": [
+        "invalidate",
+        "rebind",
+        "validate_and_price",
+        "blocked_policy"
+      ]
+    },
+    "task_id": "NEW-SM-03-US"
+  },
+  {
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": false,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "draft": {
+      "headless_server": false,
+      "lines": [
+        {
+          "qty_per_system": 1,
+          "sku": "WS-CPU-006"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-MB-006"
+        },
+        {
+          "qty_per_system": 2,
+          "sku": "WS-RAM-001"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-PSU-013"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-CASE-010"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-COOL-016"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-SSD-021"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-SVC-001"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-GPU-021"
+        }
+      ],
+      "quote_discount_pct": 4.0,
+      "region": "APAC",
+      "system_qty": 1,
+      "target_net_total_usd": null
+    },
+    "recovery": {
+      "action": "rechecked",
+      "steps": [
+        "invalidate",
+        "rebind",
+        "validate_and_price",
+        "blocked_policy"
+      ]
+    },
+    "task_id": "NEW-SM-04-APAC"
+  },
+  {
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": false,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "draft": {
+      "headless_server": false,
+      "lines": [
+        {
+          "qty_per_system": 1,
+          "sku": "WS-CPU-006"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-MB-006"
+        },
+        {
+          "qty_per_system": 2,
+          "sku": "WS-RAM-012"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-PSU-013"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-CASE-010"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-COOL-016"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-SSD-006"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-SVC-002"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-GPU-021"
+        }
+      ],
+      "quote_discount_pct": 4.0,
+      "region": "EU",
+      "system_qty": 1,
+      "target_net_total_usd": null
+    },
+    "recovery": {
+      "action": "rechecked",
+      "steps": [
+        "invalidate",
+        "rebind",
+        "validate_and_price",
+        "blocked_policy"
+      ]
+    },
+    "task_id": "NEW-SM-04-EU"
+  },
+  {
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": false,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "draft": {
+      "headless_server": false,
+      "lines": [
+        {
+          "qty_per_system": 1,
+          "sku": "WS-CPU-006"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-MB-006"
+        },
+        {
+          "qty_per_system": 2,
+          "sku": "WS-RAM-001"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-PSU-007"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-CASE-010"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-COOL-016"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-SSD-006"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-SVC-001"
+        },
+        {
+          "qty_per_system": 1,
+          "sku": "WS-GPU-021"
+        }
+      ],
+      "quote_discount_pct": 4.0,
+      "region": "US",
+      "system_qty": 1,
+      "target_net_total_usd": null
+    },
+    "recovery": {
+      "action": "rechecked",
+      "steps": [
+        "invalidate",
+        "rebind",
+        "validate_and_price",
+        "blocked_policy"
+      ]
+    },
+    "task_id": "NEW-SM-04-US"
+  }
+]

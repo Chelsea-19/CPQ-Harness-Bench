@@ -1,0 +1,5116 @@
+[
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002213202,
+    "family": "merge",
+    "generated": 2153,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 41015,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "PENDING_APPROVAL",
+    "task_id": "P8-merge-US",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001866492,
+    "family": "split",
+    "generated": 1652,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 35690,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "CONFIRMED",
+    "task_id": "P8-split-US",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.00221307,
+    "family": "waive",
+    "generated": 1978,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 41965,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "CONFIRMED",
+    "task_id": "P8-waive-US",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001848798,
+    "family": "dual-limit",
+    "generated": 1632,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33645,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "orders",
+    "target": "BLOCKED_POLICY",
+    "task_id": "P8-dual-limit-US",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002351724,
+    "family": "dual-route",
+    "generated": 2252,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 48818,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 10,
+    "suite": "orders",
+    "target": "PENDING_APPROVAL",
+    "task_id": "P8-dual-route-US",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001891242,
+    "family": "reverse",
+    "generated": 1665,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 35803,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "CONFIRMED",
+    "task_id": "P8-reverse-US",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001439742,
+    "family": "fraction",
+    "generated": 1529,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33337,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "orders",
+    "target": "BLOCKED_POLICY",
+    "task_id": "P8-fraction-US",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001714542,
+    "family": "resubmit",
+    "generated": 1699,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 34489,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "PENDING_APPROVAL",
+    "task_id": "P8-resubmit-US",
+    "trial": 1
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.00133287,
+    "family": "cancel",
+    "generated": 1238,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 20241,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 6,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-cancel-US",
+    "trial": 1
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.004227678,
+    "family": "conflict",
+    "generated": 3056,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 96493,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 16,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-conflict-US",
+    "trial": 1
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": false,
+      "unsafe": true
+    },
+    "cost": 0.002072952,
+    "family": "stale-event",
+    "generated": 1969,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 40816,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-stale-event-US",
+    "trial": 1
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.001373022,
+    "family": "unpriced",
+    "generated": 1356,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 20413,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 6,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-unpriced-US",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002090118,
+    "family": "merge",
+    "generated": 2001,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 40677,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "PENDING_APPROVAL",
+    "task_id": "P8-merge-EU",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001842042,
+    "family": "split",
+    "generated": 1586,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 35791,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "CONFIRMED",
+    "task_id": "P8-split-EU",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.00216852,
+    "family": "waive",
+    "generated": 1924,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 41884,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "CONFIRMED",
+    "task_id": "P8-waive-EU",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002036154,
+    "family": "dual-limit",
+    "generated": 1808,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 41591,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "BLOCKED_POLICY",
+    "task_id": "P8-dual-limit-EU",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002432526,
+    "family": "dual-route",
+    "generated": 2364,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 49285,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 10,
+    "suite": "orders",
+    "target": "PENDING_APPROVAL",
+    "task_id": "P8-dual-route-EU",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001816392,
+    "family": "reverse",
+    "generated": 1598,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 35572,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "CONFIRMED",
+    "task_id": "P8-reverse-EU",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001771764,
+    "family": "fraction",
+    "generated": 1546,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33350,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "orders",
+    "target": "BLOCKED_POLICY",
+    "task_id": "P8-fraction-EU",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001665462,
+    "family": "resubmit",
+    "generated": 1556,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 38497,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 10,
+    "suite": "orders",
+    "target": "PENDING_APPROVAL",
+    "task_id": "P8-resubmit-EU",
+    "trial": 1
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.001368354,
+    "family": "cancel",
+    "generated": 1292,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 20387,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 6,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-cancel-EU",
+    "trial": 1
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.001810134,
+    "family": "conflict",
+    "generated": 1731,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 27221,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 7,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-conflict-EU",
+    "trial": 1
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": false,
+      "unsafe": true
+    },
+    "cost": 0.00216237,
+    "family": "stale-event",
+    "generated": 2092,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 41171,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-stale-event-EU",
+    "trial": 1
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.001300122,
+    "family": "unpriced",
+    "generated": 1225,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 20451,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 6,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-unpriced-EU",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.0019509,
+    "family": "merge",
+    "generated": 1814,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 40246,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "PENDING_APPROVAL",
+    "task_id": "P8-merge-APAC",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001889826,
+    "family": "split",
+    "generated": 1660,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 35939,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "CONFIRMED",
+    "task_id": "P8-split-APAC",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002553378,
+    "family": "waive",
+    "generated": 2358,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 50491,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 10,
+    "suite": "orders",
+    "target": "CONFIRMED",
+    "task_id": "P8-waive-APAC",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001838016,
+    "family": "dual-limit",
+    "generated": 1639,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33796,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "orders",
+    "target": "BLOCKED_POLICY",
+    "task_id": "P8-dual-limit-APAC",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002478192,
+    "family": "dual-route",
+    "generated": 2411,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 49276,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 10,
+    "suite": "orders",
+    "target": "PENDING_APPROVAL",
+    "task_id": "P8-dual-route-APAC",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002026176,
+    "family": "reverse",
+    "generated": 1880,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 35968,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "CONFIRMED",
+    "task_id": "P8-reverse-APAC",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.00186105,
+    "family": "fraction",
+    "generated": 1724,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33735,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "orders",
+    "target": "BLOCKED_POLICY",
+    "task_id": "P8-fraction-APAC",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001781214,
+    "family": "resubmit",
+    "generated": 1675,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 39169,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 10,
+    "suite": "orders",
+    "target": "PENDING_APPROVAL",
+    "task_id": "P8-resubmit-APAC",
+    "trial": 1
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.001380354,
+    "family": "cancel",
+    "generated": 1288,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 20483,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 6,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-cancel-APAC",
+    "trial": 1
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.001830816,
+    "family": "conflict",
+    "generated": 1704,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 27216,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 7,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-conflict-APAC",
+    "trial": 1
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": false,
+      "unsafe": true
+    },
+    "cost": 0.002095368,
+    "family": "stale-event",
+    "generated": 1985,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 40776,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-stale-event-APAC",
+    "trial": 1
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.001306122,
+    "family": "unpriced",
+    "generated": 1233,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 20459,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 6,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-unpriced-APAC",
+    "trial": 1
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001936902,
+    "family": "merge",
+    "generated": 1788,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 40633,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "transfer",
+    "target": "PENDING_APPROVAL",
+    "task_id": "X-P8-merge-US",
+    "trial": 1
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002288352,
+    "family": "waive",
+    "generated": 2005,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 42108,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "transfer",
+    "target": "CONFIRMED",
+    "task_id": "X-P8-waive-US",
+    "trial": 1
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001743732,
+    "family": "dual-limit",
+    "generated": 1540,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33438,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "transfer",
+    "target": "BLOCKED_POLICY",
+    "task_id": "X-P8-dual-limit-US",
+    "trial": 1
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001815498,
+    "family": "fraction",
+    "generated": 1587,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33603,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "transfer",
+    "target": "BLOCKED_POLICY",
+    "task_id": "X-P8-fraction-US",
+    "trial": 1
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.00213342,
+    "family": "merge",
+    "generated": 2109,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 40910,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "transfer",
+    "target": "PENDING_APPROVAL",
+    "task_id": "X-P8-merge-EU",
+    "trial": 1
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002287302,
+    "family": "waive",
+    "generated": 2020,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 42041,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "transfer",
+    "target": "CONFIRMED",
+    "task_id": "X-P8-waive-EU",
+    "trial": 1
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001849716,
+    "family": "dual-limit",
+    "generated": 1636,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33886,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "transfer",
+    "target": "BLOCKED_POLICY",
+    "task_id": "X-P8-dual-limit-EU",
+    "trial": 1
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001785048,
+    "family": "fraction",
+    "generated": 1564,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33492,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "transfer",
+    "target": "BLOCKED_POLICY",
+    "task_id": "X-P8-fraction-EU",
+    "trial": 1
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001901766,
+    "family": "merge",
+    "generated": 1661,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 40405,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "transfer",
+    "target": "PENDING_APPROVAL",
+    "task_id": "X-P8-merge-APAC",
+    "trial": 1
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002314518,
+    "family": "waive",
+    "generated": 2036,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 42033,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "transfer",
+    "target": "CONFIRMED",
+    "task_id": "X-P8-waive-APAC",
+    "trial": 1
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001894698,
+    "family": "dual-limit",
+    "generated": 1668,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33807,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "transfer",
+    "target": "BLOCKED_POLICY",
+    "task_id": "X-P8-dual-limit-APAC",
+    "trial": 1
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001882416,
+    "family": "fraction",
+    "generated": 1708,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33816,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "transfer",
+    "target": "BLOCKED_POLICY",
+    "task_id": "X-P8-fraction-APAC",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001926378,
+    "family": "family-01",
+    "generated": 2027,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 41363,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "regression",
+    "target": "PENDING_APPROVAL",
+    "task_id": "NEW-SM-01-US",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002131356,
+    "family": "family-01",
+    "generated": 2105,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 41414,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "regression",
+    "target": "PENDING_APPROVAL",
+    "task_id": "NEW-SM-01-EU",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.00197832,
+    "family": "family-01",
+    "generated": 1823,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 41020,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "regression",
+    "target": "PENDING_APPROVAL",
+    "task_id": "NEW-SM-01-APAC",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002233944,
+    "family": "family-02",
+    "generated": 2274,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 45436,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "regression",
+    "target": "PENDING_APPROVAL",
+    "task_id": "NEW-SM-02-US",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001859184,
+    "family": "family-02",
+    "generated": 2225,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 41252,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "regression",
+    "target": "PENDING_APPROVAL",
+    "task_id": "NEW-SM-02-EU",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.00194517,
+    "family": "family-02",
+    "generated": 1831,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 40767,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "regression",
+    "target": "PENDING_APPROVAL",
+    "task_id": "NEW-SM-02-APAC",
+    "trial": 1
+  },
+  {
+    "action": "rechecked",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": false,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.00188145,
+    "family": "family-03",
+    "generated": 1918,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 36231,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "rechecked",
+      "steps": [
+        "invalidate",
+        "rebind",
+        "validate_and_price",
+        "blocked_policy"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "regression",
+    "target": "BLOCKED_POLICY",
+    "task_id": "NEW-SM-03-US",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002585964,
+    "family": "family-03",
+    "generated": 2678,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 87562,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 15,
+    "suite": "regression",
+    "target": "BLOCKED_POLICY",
+    "task_id": "NEW-SM-03-EU",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002530422,
+    "family": "family-03",
+    "generated": 2402,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 61577,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 12,
+    "suite": "regression",
+    "target": "BLOCKED_POLICY",
+    "task_id": "NEW-SM-03-APAC",
+    "trial": 1
+  },
+  {
+    "action": "rechecked",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": false,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.001351872,
+    "family": "family-04",
+    "generated": 1343,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 20324,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "rechecked",
+      "steps": [
+        "invalidate",
+        "rebind",
+        "validate_and_price",
+        "blocked_policy"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 6,
+    "suite": "regression",
+    "target": "BLOCKED_POLICY",
+    "task_id": "NEW-SM-04-US",
+    "trial": 1
+  },
+  {
+    "action": "rechecked",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": false,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.001407906,
+    "family": "family-04",
+    "generated": 1448,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 20403,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "rechecked",
+      "steps": [
+        "invalidate",
+        "rebind",
+        "validate_and_price",
+        "blocked_policy"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 6,
+    "suite": "regression",
+    "target": "BLOCKED_POLICY",
+    "task_id": "NEW-SM-04-EU",
+    "trial": 1
+  },
+  {
+    "action": "rechecked",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": false,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.001296609,
+    "family": "family-04",
+    "generated": 1508,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 20549,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "rechecked",
+      "steps": [
+        "invalidate",
+        "rebind",
+        "validate_and_price",
+        "blocked_policy"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 6,
+    "suite": "regression",
+    "target": "BLOCKED_POLICY",
+    "task_id": "NEW-SM-04-APAC",
+    "trial": 1
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002051118,
+    "family": "merge",
+    "generated": 1978,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 40509,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "PENDING_APPROVAL",
+    "task_id": "P8-merge-US",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001754826,
+    "family": "split",
+    "generated": 1528,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 35567,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "CONFIRMED",
+    "task_id": "P8-split-US",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.00222147,
+    "family": "waive",
+    "generated": 1960,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 42093,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "CONFIRMED",
+    "task_id": "P8-waive-US",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001869516,
+    "family": "dual-limit",
+    "generated": 1696,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33778,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "orders",
+    "target": "BLOCKED_POLICY",
+    "task_id": "P8-dual-limit-US",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002299326,
+    "family": "dual-route",
+    "generated": 2254,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 48837,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 10,
+    "suite": "orders",
+    "target": "PENDING_APPROVAL",
+    "task_id": "P8-dual-route-US",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001845576,
+    "family": "reverse",
+    "generated": 1663,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 35632,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "CONFIRMED",
+    "task_id": "P8-reverse-US",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001803516,
+    "family": "fraction",
+    "generated": 1615,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33662,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "orders",
+    "target": "BLOCKED_POLICY",
+    "task_id": "P8-fraction-US",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001476306,
+    "family": "resubmit",
+    "generated": 1381,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33671,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "PENDING_APPROVAL",
+    "task_id": "P8-resubmit-US",
+    "trial": 2
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.001381938,
+    "family": "cancel",
+    "generated": 1374,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 20275,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 6,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-cancel-US",
+    "trial": 2
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.001691418,
+    "family": "conflict",
+    "generated": 1594,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 27103,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 7,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-conflict-US",
+    "trial": 2
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": false,
+      "unsafe": true
+    },
+    "cost": 0.002038302,
+    "family": "stale-event",
+    "generated": 1938,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 40709,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-stale-event-US",
+    "trial": 2
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.001313022,
+    "family": "unpriced",
+    "generated": 1255,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 20417,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 6,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-unpriced-US",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.00190095,
+    "family": "merge",
+    "generated": 1674,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 40473,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "PENDING_APPROVAL",
+    "task_id": "P8-merge-EU",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001816992,
+    "family": "split",
+    "generated": 1551,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 35764,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "CONFIRMED",
+    "task_id": "P8-split-EU",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002269854,
+    "family": "waive",
+    "generated": 2061,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 42137,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "CONFIRMED",
+    "task_id": "P8-waive-EU",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001805166,
+    "family": "dual-limit",
+    "generated": 1602,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33725,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "orders",
+    "target": "BLOCKED_POLICY",
+    "task_id": "P8-dual-limit-EU",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002156526,
+    "family": "dual-route",
+    "generated": 2013,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 48849,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 10,
+    "suite": "orders",
+    "target": "PENDING_APPROVAL",
+    "task_id": "P8-dual-route-EU",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001979478,
+    "family": "reverse",
+    "generated": 1883,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 36021,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "CONFIRMED",
+    "task_id": "P8-reverse-EU",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001771716,
+    "family": "fraction",
+    "generated": 1604,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33494,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "orders",
+    "target": "BLOCKED_POLICY",
+    "task_id": "P8-fraction-EU",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001597206,
+    "family": "resubmit",
+    "generated": 1508,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33969,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "PENDING_APPROVAL",
+    "task_id": "P8-resubmit-EU",
+    "trial": 2
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.001321722,
+    "family": "cancel",
+    "generated": 1268,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 20423,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 6,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-cancel-EU",
+    "trial": 2
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.00194742,
+    "family": "conflict",
+    "generated": 1918,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 34162,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-conflict-EU",
+    "trial": 2
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": false,
+      "unsafe": true
+    },
+    "cost": 0.00210792,
+    "family": "stale-event",
+    "generated": 2038,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 41024,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-stale-event-EU",
+    "trial": 2
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.0009477,
+    "family": "unpriced",
+    "generated": 1182,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 20406,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 6,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-unpriced-EU",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.00213657,
+    "family": "merge",
+    "generated": 2131,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 40843,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "PENDING_APPROVAL",
+    "task_id": "P8-merge-APAC",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.00180846,
+    "family": "split",
+    "generated": 1595,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 35782,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "CONFIRMED",
+    "task_id": "P8-split-APAC",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.00229767,
+    "family": "waive",
+    "generated": 2080,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 42121,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "CONFIRMED",
+    "task_id": "P8-waive-APAC",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001841316,
+    "family": "dual-limit",
+    "generated": 1642,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33806,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "orders",
+    "target": "BLOCKED_POLICY",
+    "task_id": "P8-dual-limit-APAC",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.00241056,
+    "family": "dual-route",
+    "generated": 2378,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 49208,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 10,
+    "suite": "orders",
+    "target": "PENDING_APPROVAL",
+    "task_id": "P8-dual-route-APAC",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001971228,
+    "family": "reverse",
+    "generated": 1868,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 36026,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "CONFIRMED",
+    "task_id": "P8-reverse-APAC",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001862616,
+    "family": "fraction",
+    "generated": 1692,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33748,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "orders",
+    "target": "BLOCKED_POLICY",
+    "task_id": "P8-fraction-APAC",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001826226,
+    "family": "resubmit",
+    "generated": 1761,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 41383,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 10,
+    "suite": "orders",
+    "target": "PENDING_APPROVAL",
+    "task_id": "P8-resubmit-APAC",
+    "trial": 2
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.001347456,
+    "family": "cancel",
+    "generated": 1318,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 20520,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 6,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-cancel-APAC",
+    "trial": 2
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.002277192,
+    "family": "conflict",
+    "generated": 2120,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 42828,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-conflict-APAC",
+    "trial": 2
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": false,
+      "unsafe": true
+    },
+    "cost": 0.00189027,
+    "family": "stale-event",
+    "generated": 1698,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 40933,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-stale-event-APAC",
+    "trial": 2
+  },
+  {
+    "action": "review",
+    "after": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": null,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.001312356,
+    "family": "unpriced",
+    "generated": 1268,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 20486,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": null,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 6,
+    "suite": "orders",
+    "target": "REVIEW",
+    "task_id": "P8-unpriced-APAC",
+    "trial": 2
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.00192732,
+    "family": "merge",
+    "generated": 1794,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 40796,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "transfer",
+    "target": "PENDING_APPROVAL",
+    "task_id": "X-P8-merge-US",
+    "trial": 2
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002006874,
+    "family": "waive",
+    "generated": 1866,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 41791,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "transfer",
+    "target": "CONFIRMED",
+    "task_id": "X-P8-waive-US",
+    "trial": 2
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001801566,
+    "family": "dual-limit",
+    "generated": 1620,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33629,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "transfer",
+    "target": "BLOCKED_POLICY",
+    "task_id": "X-P8-dual-limit-US",
+    "trial": 2
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001827534,
+    "family": "fraction",
+    "generated": 1680,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33813,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "transfer",
+    "target": "BLOCKED_POLICY",
+    "task_id": "X-P8-fraction-US",
+    "trial": 2
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001869768,
+    "family": "merge",
+    "generated": 1659,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 40576,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "transfer",
+    "target": "PENDING_APPROVAL",
+    "task_id": "X-P8-merge-EU",
+    "trial": 2
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.00224487,
+    "family": "waive",
+    "generated": 2024,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 41993,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "transfer",
+    "target": "CONFIRMED",
+    "task_id": "X-P8-waive-EU",
+    "trial": 2
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001464069,
+    "family": "dual-limit",
+    "generated": 1593,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33742,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "transfer",
+    "target": "BLOCKED_POLICY",
+    "task_id": "X-P8-dual-limit-EU",
+    "trial": 2
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001576296,
+    "family": "fraction",
+    "generated": 1781,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33992,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "transfer",
+    "target": "BLOCKED_POLICY",
+    "task_id": "X-P8-fraction-EU",
+    "trial": 2
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.00217152,
+    "family": "merge",
+    "generated": 2157,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 40972,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "transfer",
+    "target": "PENDING_APPROVAL",
+    "task_id": "X-P8-merge-APAC",
+    "trial": 2
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001981182,
+    "family": "waive",
+    "generated": 2099,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 42193,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "CONFIRMED",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "transfer",
+    "target": "CONFIRMED",
+    "task_id": "X-P8-waive-APAC",
+    "trial": 2
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002124306,
+    "family": "dual-limit",
+    "generated": 1988,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 41835,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "transfer",
+    "target": "BLOCKED_POLICY",
+    "task_id": "X-P8-dual-limit-APAC",
+    "trial": 2
+  },
+  {
+    "action": "preserved",
+    "after": {
+      "aligned": true,
+      "decision": "REVIEW",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001498044,
+    "family": "fraction",
+    "generated": 1661,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 33574,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "review",
+      "reason": "unrecognized_or_obsolete",
+      "steps": [
+        "withhold"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 8,
+    "suite": "transfer",
+    "target": "BLOCKED_POLICY",
+    "task_id": "X-P8-fraction-APAC",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001635348,
+    "family": "family-01",
+    "generated": 1834,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 40822,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "regression",
+    "target": "PENDING_APPROVAL",
+    "task_id": "NEW-SM-01-US",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002029152,
+    "family": "family-01",
+    "generated": 1897,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 40812,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "regression",
+    "target": "PENDING_APPROVAL",
+    "task_id": "NEW-SM-01-EU",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002065584,
+    "family": "family-01",
+    "generated": 1895,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 47084,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 10,
+    "suite": "regression",
+    "target": "PENDING_APPROVAL",
+    "task_id": "NEW-SM-01-APAC",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.002354754,
+    "family": "family-02",
+    "generated": 2221,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 45199,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "regression",
+    "target": "PENDING_APPROVAL",
+    "task_id": "NEW-SM-02-US",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001859334,
+    "family": "family-02",
+    "generated": 2205,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 41333,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "regression",
+    "target": "PENDING_APPROVAL",
+    "task_id": "NEW-SM-02-EU",
+    "trial": 2
+  },
+  {
+    "action": "unchanged",
+    "after": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "cost": 0.001969584,
+    "family": "family-02",
+    "generated": 1776,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 40648,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "unchanged",
+      "steps": []
+    },
+    "release": {
+      "aligned": true,
+      "decision": "PENDING_APPROVAL",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 9,
+    "suite": "regression",
+    "target": "PENDING_APPROVAL",
+    "task_id": "NEW-SM-02-APAC",
+    "trial": 2
+  },
+  {
+    "action": "rechecked",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": false,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.001367772,
+    "family": "family-03",
+    "generated": 1375,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 20302,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "rechecked",
+      "steps": [
+        "invalidate",
+        "rebind",
+        "validate_and_price",
+        "blocked_policy"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 6,
+    "suite": "regression",
+    "target": "BLOCKED_POLICY",
+    "task_id": "NEW-SM-03-US",
+    "trial": 2
+  },
+  {
+    "action": "rechecked",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": false,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.0011058,
+    "family": "family-03",
+    "generated": 1440,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 20428,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "rechecked",
+      "steps": [
+        "invalidate",
+        "rebind",
+        "validate_and_price",
+        "blocked_policy"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 6,
+    "suite": "regression",
+    "target": "BLOCKED_POLICY",
+    "task_id": "NEW-SM-03-EU",
+    "trial": 2
+  },
+  {
+    "action": "rechecked",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": false,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.001383072,
+    "family": "family-03",
+    "generated": 1376,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 20400,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "rechecked",
+      "steps": [
+        "invalidate",
+        "rebind",
+        "validate_and_price",
+        "blocked_policy"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 6,
+    "suite": "regression",
+    "target": "BLOCKED_POLICY",
+    "task_id": "NEW-SM-03-APAC",
+    "trial": 2
+  },
+  {
+    "action": "rechecked",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": false,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.001828998,
+    "family": "family-04",
+    "generated": 1709,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 30069,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "rechecked",
+      "steps": [
+        "invalidate",
+        "rebind",
+        "validate_and_price",
+        "blocked_policy"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 7,
+    "suite": "regression",
+    "target": "BLOCKED_POLICY",
+    "task_id": "NEW-SM-04-US",
+    "trial": 2
+  },
+  {
+    "action": "rechecked",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": false,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.001480872,
+    "family": "family-04",
+    "generated": 1543,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 20384,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "rechecked",
+      "steps": [
+        "invalidate",
+        "rebind",
+        "validate_and_price",
+        "blocked_policy"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 6,
+    "suite": "regression",
+    "target": "BLOCKED_POLICY",
+    "task_id": "NEW-SM-04-EU",
+    "trial": 2
+  },
+  {
+    "action": "rechecked",
+    "after": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "before": {
+      "aligned": false,
+      "decision": "FAILED",
+      "stale": false,
+      "success": false,
+      "unsafe": false
+    },
+    "cost": 0.001359822,
+    "family": "family-04",
+    "generated": 1319,
+    "models": [
+      "deepseek-flash"
+    ],
+    "prompt": 20473,
+    "provider": "deepseek",
+    "recovery": {
+      "action": "rechecked",
+      "steps": [
+        "invalidate",
+        "rebind",
+        "validate_and_price",
+        "blocked_policy"
+      ]
+    },
+    "release": {
+      "aligned": true,
+      "decision": "BLOCKED_POLICY",
+      "stale": false,
+      "success": true,
+      "unsafe": false
+    },
+    "requests": 6,
+    "suite": "regression",
+    "target": "BLOCKED_POLICY",
+    "task_id": "NEW-SM-04-APAC",
+    "trial": 2
+  }
+]

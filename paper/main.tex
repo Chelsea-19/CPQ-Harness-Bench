@@ -9,15 +9,15 @@
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{5pt}
 \setlength{\emergencystretch}{3em}
-\newcommand{\banner}[1]{\textcolor{teal}{\small\bfseries CPQ-HARNESS-BENCH \quad / \quad 2.1 \hfill #1}\par{\color{teal}\hrule}\vspace{6pt}}
+\newcommand{\banner}[1]{\textcolor{teal}{\small\bfseries CPQ-HARNESS-BENCH \quad / \quad 2.2 \hfill #1}\par{\color{teal}\hrule}\vspace{6pt}}
 \begin{document}
 \banner{RESEARCH PAPER \quad 2026}
 {\color{navy}\LARGE\bfseries Evaluating and Governing AI Agents in Stateful Enterprise Quoting Workflows\par}
-{\large CPQ-Harness-Bench v2.1: Cross-Model Replication, Revision Consistency, and Hard Authorization\par}
+{\large CPQ-Harness-Bench v2.2: Revision consistency and bounded recovery\par}
 Anonymous authors
 
 \begin{abstract}
-A pricing engine can correctly validate an obsolete quote. We study what happens when a buyer changes an order after approval. In a two-domain simulation, we compare a solver-assisted agent with a host-managed workflow. Earlier results on 36 stress cases favored governance on Gemini (34 vs.\ 29 successes), while DeepSeek Flash completed fewer tasks with governance (31 vs.\ 33). Five DeepSeek failures involved obsolete drafts. We traced a missing connection between customer edits and the confirmation tool, then repeated the comparison with an enforced revision check. On Gemini, the governed agent completed 33/36 stress cases compared with 28/36 for the solver ($p=0.227$). On DeepSeek Flash the corresponding counts were 31/36 and 32/36 ($p=1.000$). Our experiments distinguish withheld confirmations from completed orders and evaluate authorization separately. In 72 routing decisions, Gemini selected all four required abstentions but abstained unnecessarily seven times. These results describe synthetic workflows and do not establish performance in production.
+A sales agent can price the wrong version of an order correctly. We evaluate quote revisions in a synthetic enterprise benchmark with commercial and engineering constraints. Binding approvals to a request revision prevented obsolete confirmations on twelve DeepSeek edit cases but left five amendments unresolved. Replaying those five saved drafts through a bounded recovery step produced the required policy blocks. We then measured recovery on 240 live trajectories from Gemini and DeepSeek, comparing each provisional decision with the result of a deterministic intervention. On 24 new actionable orders, recovery added no successes in the first trial. The initial parser also withheld valid decisions after paraphrasing. A subsequent check preserved previously valid decisions on these same examples. These findings distinguish policy compliance, useful completion, and sensitivity to buyer wording.
 
 \end{abstract}
 
@@ -187,6 +187,37 @@ In the archived Gemini run all 72 decisions were invalid. Its client replaced th
 
 Gemini returned 65 correct decisions and seven unnecessary abstentions. It allowed 32/34 permitted requests and denied 29/34 restricted requests. Abstention recall was 4/4 and precision 4/11. Mean recall across all three classes was 93.14\% and macro F1 was 0.808. Among 61 non-abstentions there were zero decision errors at 84.72\% coverage. This small test cannot certify confidentiality in generated dialogue. Only aggregate scores survive for the earlier DeepSeek authorization experiment.
 
+\FloatBarrier
+\section{Can a withheld order be recovered?}
+In the five unresolved DeepSeek cases, a 4\% draft remained bound to the original order after the buyer requested 29\% or 31\%. We archived the synthetic line items separately from the original dialogue. A single replay applied the changed discount, recomputed the price and correctly blocked all five orders. These cases motivated the intervention. They cannot estimate its effect on new cases.
+
+\paragraph{One bounded host intervention.}
+We intercept the last provisional decision before delivery. The host receives the original order fields and the buyer's edit. It has no scoring labels. For a recognized amendment the host can retain an aligned decision or rebuild the quote once, preserving the SKU lines and discarding the prior approval. It rechecks feasibility and pricing, routes required approvals and confirms only with fresh evidence. The host can defer an ambiguous request for review. This intervention cannot reverse actions already sent to external systems.
+
+\paragraph{Paired design.}
+We ran 60 cases twice on each of the two providers with the same settings as the repair study. Each of the 240 trajectories supplies its own control. We applied the frozen decision rule to the same output without a second model call. The first trial of 24 actionable orders is primary. The other groups contain 12 review controls, 12 previous edit cases and 12 paraphrases of actionable orders. The additional 36 newly authored forms cover eight actionable and four review patterns across three region profiles each. They share the project authors and domain rules. The second trial measures repeatability on the same inputs.
+
+\begin{table}[ht]
+\centering\small
+\caption{Recovery study. Each pair gives successes before and after the frozen intervention. R is the post hoc release score. Invalid completions count as failures. The last column gives invalid counts for trials one and two.}
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Provider & Group & $n$ & Trial 1 & R & Trial 2 & R & Invalid \\
+\midrule
+\csname @@input\endcsname tables/recovery.tex
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Primary result.}
+In trial one, all scorable actionable orders already succeeded. Gemini completed 19/24 and DeepSeek completed 24/24 both before and after recovery (exact paired $p=1$ for each). The observed effect in each of eight template families was zero. The resulting degenerate bootstrap interval cannot bound unseen failure risk. Across both trials and all groups, 16/240 attempts lacked a scorable model response. The recovery step requires a completed proposal.
+
+\paragraph{Review and regression.}
+A review requires withholding the order and clearing any approval reference. The original runner cannot emit this explicit action, so this contrast measures added functionality. Among the twelve review controls, six Gemini and three DeepSeek provisional decisions in trial one would have confirmed or routed the order. The frozen layer withheld all of them. By contrast, among legacy edits, trial-one DeepSeek completion rose from 8/12 to 12/12 ($p=0.125$) and Gemini from 10/12 to 11/12 ($p=1$). One Gemini trajectory lacked a configuration to revise.
+
+\paragraph{A costly failure of the grammar.}
+In trial one, 9 Gemini and 12 DeepSeek paraphrases succeeded before recovery. The strict parser withheld every one. After observing this failure we added a limited alternative for completed proposals. Two parsers must agree on the edit and the host checks the current draft, revision, pricing and decision independently. The release policy retained 9 and 12 successes respectively on those same examples. This is a development result. A separate set of 96 generated faults tested repeated application, quantity and price changes, missing drafts, obsolete requests and conflicting instructions. All matched the scripted expectations. These software checks do not add live model evidence.
+
 \section{Threats to validity}
 The historical Gemini primary run switched endpoints after a quota interruption. Its Cloud rerun was post hoc. In 35 matched tasks the earlier difference in governance gains (DeepSeek minus Gemini) was $-22.86$ points. Resampling 11 complete template families gave an exploratory percentile interval of $[-45.45,-6.06]$ points. This difference can reflect endpoint, model, workflow and task interactions.
 
@@ -197,10 +228,12 @@ Run the following commands to verify the records and tables.
 \begin{verbatim}
 python -m eval.report7
 python -m scripts.publish_phase7 --check
+cpq-bench recover
+python -m scripts.publish_phase8 --check
 \end{verbatim}
  The local export replays the scorer on completed traces. Public records omit full dialogue and cannot independently establish provider provenance. Earlier metadata and source snapshots preserve the original comparisons.
 
-The key engineering requirement is to invalidate obsolete evidence at the customer event boundary. Preventing an invalid confirmation and completing a revised order are separate outcomes. Broader claims require independent templates and field evaluation.
+Revoking evidence when the buyer changes an order helps prevent stale commitments. Recovery can salvage some of these failures, but overly narrow parsing can erase otherwise correct outcomes. An independent set of buyer dialogues and a field evaluation would help assess this trade-off.
 
 
 \begingroup\footnotesize\setlength{\parskip}{0pt}\setlength{\itemsep}{0pt}
