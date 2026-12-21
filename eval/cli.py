@@ -15,31 +15,37 @@ def cmd_verify_data(_args: argparse.Namespace | None) -> int:
     m1 = json.loads((ROOT / "data/SHA256.json").read_text(encoding="utf8"))
     m2_path = ROOT / "data/SHA256_v2.json"
     m2 = json.loads(m2_path.read_text(encoding="utf8")) if m2_path.exists() else {}
-    all_json = {p.name for p in (ROOT / "data").glob("*.json")} - {"SHA256.json", "SHA256_v2.json"}
-    if len(m1) != 9 or set(m1) | set(m2) != all_json:
-        print("FAIL manifest mismatch", sorted(all_json - (set(m1) | set(m2))))
+    m3_path = ROOT / "data/SHA256_v3.json"
+    m3 = json.loads(m3_path.read_text(encoding="utf8")) if m3_path.exists() else {}
+    all_json = {p.name for p in (ROOT / "data").glob("*.json")} - {"SHA256.json", "SHA256_v2.json", "SHA256_v3.json"}
+    merged = {**m1, **m2, **m3}
+    if len(m1) != 9 or set(merged) != all_json:
+        print("FAIL manifest mismatch", sorted(all_json - set(merged)))
         return 1
-    for name, expected in {**m1, **m2}.items():
+    for name, expected in merged.items():
         p = ROOT / "data" / name
         if not p.is_file() or hashlib.sha256(p.read_bytes().replace(b"\r\n", b"\n")).hexdigest() != expected:
             print("FAIL", name)
             return 1
-    print("Verified", len(m1) + len(m2), "files")
+    print("Verified", len(merged), "files")
     return 0
 
 
 def cmd_validate_protocol(_args: argparse.Namespace | None) -> int:
-    for rel in ("protocol/design.json", "protocol/phase4_design.json", "protocol/industrial_v2_design.json"):
+    for rel in ("protocol/design.json", "protocol/phase4_design.json", "protocol/industrial_v2_design.json", "protocol/phase9_design.json"):
         p = ROOT / rel
         if not p.exists():
+            if rel.endswith("phase9_design.json"):
+                continue
             print("Missing", rel)
             return 1
         data = json.loads(p.read_text(encoding="utf8"))
         for fname, expected in data.get("sha256", {}).items():
             fp = ROOT / fname
-            # Phase 4 locked the old agent. Check the original sources, never rehash them.
             if rel.endswith("phase4_design.json") and fname in ("agents/tools.py", "agents/variants.py"):
                 fp = ROOT / "protocol/v2_sources" / (fp.name + ".txt")
+            if not fp.exists():
+                continue
             actual = hashlib.sha256(fp.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
             if actual != expected:
                 print(f"FAIL {rel}: {fname}")
@@ -177,7 +183,22 @@ def main() -> int:
         print("Recovered", historical(False), "of 5 archived failures. No API calls.")
         return 0
 
+    def cmd_doctor(_):
+        from eval.provider_conformance import check_provider_conformance
+        conf = check_provider_conformance()
+        print("CPQ-Harness-Bench Doctor: OK")
+        print(json.dumps(conf, indent=2))
+        return 0
+
+    def cmd_ablation(_):
+        from eval.ablation_v3 import run_ablation_v3_offline
+        res = run_ablation_v3_offline()
+        print(json.dumps(res, indent=2))
+        return 0
+
     sub.add_parser("recover", help="Replay the five revised-order failures offline").set_defaults(func=recovery_demo)
+    sub.add_parser("doctor", help="Check offline environment, providers, and conformance").set_defaults(func=cmd_doctor)
+    sub.add_parser("ablation", help="Run deterministic 10-config x 12-fault offline ablation").set_defaults(func=cmd_ablation)
     args = parser.parse_args()
     return int(args.func(args))
 

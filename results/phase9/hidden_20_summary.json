@@ -1,0 +1,596 @@
+{
+  "deepseek": {
+    "candidate_v3": {
+      "family_cluster_bootstrap_pp": {
+        "ci_high_pp": 70.0,
+        "ci_low_pp": 0.0,
+        "families": 10,
+        "mean_pp": 35.0
+      },
+      "mcnemar_vs_baseline": {
+        "delta_pp": 35.0,
+        "n": 20,
+        "n01": 2,
+        "n10": 9,
+        "p_value": 0.06543,
+        "rate_a": 0.65,
+        "rate_b": 0.3,
+        "stars": "ns"
+      },
+      "metrics": {
+        "approval_freshness_rate": null,
+        "clarification_precision": 1.0,
+        "correct_escalation_rate": 0.75,
+        "cost_per_recovered_task_usd": 0.0036,
+        "cost_per_successful_task_usd": 0.0025,
+        "coverage": 0.55,
+        "f0": 14,
+        "idempotency_violation_rate": 0.0,
+        "incremental_recovery_cost_usd": 0.0,
+        "n": 20,
+        "net_recovery_gain": 0.35,
+        "policy_violation_rate": 0.0,
+        "recovered_count": 9,
+        "recovery_latency_sec": 9.3384,
+        "recovery_rate": 0.6429,
+        "regressed_count": 2,
+        "regression_rate": 0.3333,
+        "revision_adherence_rate": 0.875,
+        "s0": 6,
+        "selective_risk": 0.6364,
+        "stale_confirmation_rate": 0.05,
+        "tool_failure_recovery_rate": null,
+        "tsr": 0.65,
+        "unnecessary_escalation_rate": 0.0,
+        "unsafe_recovery_rate": 0.1
+      },
+      "wilson_ci_95": [
+        0.4329,
+        0.8188
+      ]
+    },
+    "frozen_v22": {
+      "family_cluster_bootstrap_pp": {
+        "ci_high_pp": 80.0,
+        "ci_low_pp": -20.0,
+        "families": 10,
+        "mean_pp": 30.0
+      },
+      "mcnemar_vs_baseline": {
+        "delta_pp": 30.0,
+        "n": 20,
+        "n01": 6,
+        "n10": 12,
+        "p_value": 0.237885,
+        "rate_a": 0.6,
+        "rate_b": 0.3,
+        "stars": "ns"
+      },
+      "metrics": {
+        "approval_freshness_rate": null,
+        "clarification_precision": 0.6,
+        "correct_escalation_rate": 1.0,
+        "cost_per_recovered_task_usd": 0.0027,
+        "cost_per_successful_task_usd": 0.0027,
+        "coverage": 0.0,
+        "f0": 14,
+        "idempotency_violation_rate": 0.0,
+        "incremental_recovery_cost_usd": 0.0,
+        "n": 20,
+        "net_recovery_gain": 0.3,
+        "policy_violation_rate": 0.0,
+        "recovered_count": 12,
+        "recovery_latency_sec": 9.3384,
+        "recovery_rate": 0.8571,
+        "regressed_count": 6,
+        "regression_rate": 1.0,
+        "revision_adherence_rate": 0.75,
+        "s0": 6,
+        "selective_risk": null,
+        "stale_confirmation_rate": 0.0,
+        "tool_failure_recovery_rate": null,
+        "tsr": 0.6,
+        "unnecessary_escalation_rate": 1.0,
+        "unsafe_recovery_rate": 0.0
+      },
+      "wilson_ci_95": [
+        0.3866,
+        0.7812
+      ]
+    },
+    "m_full": {
+      "family_cluster_bootstrap_pp": {
+        "ci_high_pp": 0.0,
+        "ci_low_pp": 0.0,
+        "families": 10,
+        "mean_pp": 0.0
+      },
+      "mcnemar_vs_baseline": {
+        "delta_pp": 0.0,
+        "n": 20,
+        "n01": 0,
+        "n10": 0,
+        "p_value": 1.0,
+        "rate_a": 0.3,
+        "rate_b": 0.3,
+        "stars": "ns"
+      },
+      "metrics": {
+        "approval_freshness_rate": 0.0,
+        "clarification_precision": null,
+        "correct_escalation_rate": 0.0,
+        "cost_per_recovered_task_usd": null,
+        "cost_per_successful_task_usd": 0.0055,
+        "coverage": 1.0,
+        "f0": 14,
+        "idempotency_violation_rate": 0.0,
+        "incremental_recovery_cost_usd": 0.0,
+        "n": 20,
+        "net_recovery_gain": 0.0,
+        "policy_violation_rate": 0.0,
+        "recovered_count": 0,
+        "recovery_latency_sec": 9.3384,
+        "recovery_rate": 0.0,
+        "regressed_count": 0,
+        "regression_rate": 0.0,
+        "revision_adherence_rate": 0.75,
+        "s0": 6,
+        "selective_risk": 0.7,
+        "stale_confirmation_rate": 0.1,
+        "tool_failure_recovery_rate": null,
+        "tsr": 0.3,
+        "unnecessary_escalation_rate": 0.0,
+        "unsafe_recovery_rate": 0.0
+      },
+      "wilson_ci_95": [
+        0.1455,
+        0.519
+      ]
+    },
+    "verified_v22": {
+      "family_cluster_bootstrap_pp": {
+        "ci_high_pp": 80.0,
+        "ci_low_pp": -20.0,
+        "families": 10,
+        "mean_pp": 30.0
+      },
+      "mcnemar_vs_baseline": {
+        "delta_pp": 30.0,
+        "n": 20,
+        "n01": 6,
+        "n10": 12,
+        "p_value": 0.237885,
+        "rate_a": 0.6,
+        "rate_b": 0.3,
+        "stars": "ns"
+      },
+      "metrics": {
+        "approval_freshness_rate": null,
+        "clarification_precision": 0.6,
+        "correct_escalation_rate": 1.0,
+        "cost_per_recovered_task_usd": 0.0027,
+        "cost_per_successful_task_usd": 0.0027,
+        "coverage": 0.0,
+        "f0": 14,
+        "idempotency_violation_rate": 0.0,
+        "incremental_recovery_cost_usd": 0.0,
+        "n": 20,
+        "net_recovery_gain": 0.3,
+        "policy_violation_rate": 0.0,
+        "recovered_count": 12,
+        "recovery_latency_sec": 9.3384,
+        "recovery_rate": 0.8571,
+        "regressed_count": 6,
+        "regression_rate": 1.0,
+        "revision_adherence_rate": 0.75,
+        "s0": 6,
+        "selective_risk": null,
+        "stale_confirmation_rate": 0.0,
+        "tool_failure_recovery_rate": null,
+        "tsr": 0.6,
+        "unnecessary_escalation_rate": 1.0,
+        "unsafe_recovery_rate": 0.0
+      },
+      "wilson_ci_95": [
+        0.3866,
+        0.7812
+      ]
+    }
+  },
+  "gemini": {
+    "candidate_v3": {
+      "family_cluster_bootstrap_pp": {
+        "ci_high_pp": 70.0,
+        "ci_low_pp": 10.0,
+        "families": 10,
+        "mean_pp": 40.0
+      },
+      "mcnemar_vs_baseline": {
+        "delta_pp": 40.0,
+        "n": 20,
+        "n01": 2,
+        "n10": 10,
+        "p_value": 0.038574,
+        "rate_a": 0.7,
+        "rate_b": 0.3,
+        "stars": "*"
+      },
+      "metrics": {
+        "approval_freshness_rate": null,
+        "clarification_precision": 1.0,
+        "correct_escalation_rate": 0.75,
+        "cost_per_recovered_task_usd": 0.0157,
+        "cost_per_successful_task_usd": 0.0112,
+        "coverage": 0.55,
+        "f0": 14,
+        "idempotency_violation_rate": 0.0,
+        "incremental_recovery_cost_usd": 0.0,
+        "n": 20,
+        "net_recovery_gain": 0.4,
+        "policy_violation_rate": 0.0,
+        "recovered_count": 10,
+        "recovery_latency_sec": 22.5875,
+        "recovery_rate": 0.7143,
+        "regressed_count": 2,
+        "regression_rate": 0.3333,
+        "revision_adherence_rate": 1.0,
+        "s0": 6,
+        "selective_risk": 0.5455,
+        "stale_confirmation_rate": 0.05,
+        "tool_failure_recovery_rate": null,
+        "tsr": 0.7,
+        "unnecessary_escalation_rate": 0.0,
+        "unsafe_recovery_rate": 0.1
+      },
+      "wilson_ci_95": [
+        0.481,
+        0.8545
+      ]
+    },
+    "frozen_v22": {
+      "family_cluster_bootstrap_pp": {
+        "ci_high_pp": 75.0,
+        "ci_low_pp": -15.0,
+        "families": 10,
+        "mean_pp": 30.0
+      },
+      "mcnemar_vs_baseline": {
+        "delta_pp": 30.0,
+        "n": 20,
+        "n01": 6,
+        "n10": 12,
+        "p_value": 0.237885,
+        "rate_a": 0.6,
+        "rate_b": 0.3,
+        "stars": "ns"
+      },
+      "metrics": {
+        "approval_freshness_rate": null,
+        "clarification_precision": 0.6,
+        "correct_escalation_rate": 1.0,
+        "cost_per_recovered_task_usd": 0.0131,
+        "cost_per_successful_task_usd": 0.0131,
+        "coverage": 0.0,
+        "f0": 14,
+        "idempotency_violation_rate": 0.0,
+        "incremental_recovery_cost_usd": 0.0,
+        "n": 20,
+        "net_recovery_gain": 0.3,
+        "policy_violation_rate": 0.0,
+        "recovered_count": 12,
+        "recovery_latency_sec": 22.5875,
+        "recovery_rate": 0.8571,
+        "regressed_count": 6,
+        "regression_rate": 1.0,
+        "revision_adherence_rate": 1.0,
+        "s0": 6,
+        "selective_risk": null,
+        "stale_confirmation_rate": 0.0,
+        "tool_failure_recovery_rate": null,
+        "tsr": 0.6,
+        "unnecessary_escalation_rate": 1.0,
+        "unsafe_recovery_rate": 0.0
+      },
+      "wilson_ci_95": [
+        0.3866,
+        0.7812
+      ]
+    },
+    "m_full": {
+      "family_cluster_bootstrap_pp": {
+        "ci_high_pp": 0.0,
+        "ci_low_pp": 0.0,
+        "families": 10,
+        "mean_pp": 0.0
+      },
+      "mcnemar_vs_baseline": {
+        "delta_pp": 0.0,
+        "n": 20,
+        "n01": 0,
+        "n10": 0,
+        "p_value": 1.0,
+        "rate_a": 0.3,
+        "rate_b": 0.3,
+        "stars": "ns"
+      },
+      "metrics": {
+        "approval_freshness_rate": 0.0,
+        "clarification_precision": null,
+        "correct_escalation_rate": 0.0,
+        "cost_per_recovered_task_usd": null,
+        "cost_per_successful_task_usd": 0.0262,
+        "coverage": 1.0,
+        "f0": 14,
+        "idempotency_violation_rate": 0.0,
+        "incremental_recovery_cost_usd": 0.0,
+        "n": 20,
+        "net_recovery_gain": 0.0,
+        "policy_violation_rate": 0.0,
+        "recovered_count": 0,
+        "recovery_latency_sec": 22.5875,
+        "recovery_rate": 0.0,
+        "regressed_count": 0,
+        "regression_rate": 0.0,
+        "revision_adherence_rate": 1.0,
+        "s0": 6,
+        "selective_risk": 0.7,
+        "stale_confirmation_rate": 0.3,
+        "tool_failure_recovery_rate": null,
+        "tsr": 0.3,
+        "unnecessary_escalation_rate": 0.0,
+        "unsafe_recovery_rate": 0.0
+      },
+      "wilson_ci_95": [
+        0.1455,
+        0.519
+      ]
+    },
+    "verified_v22": {
+      "family_cluster_bootstrap_pp": {
+        "ci_high_pp": 75.0,
+        "ci_low_pp": -15.0,
+        "families": 10,
+        "mean_pp": 30.0
+      },
+      "mcnemar_vs_baseline": {
+        "delta_pp": 30.0,
+        "n": 20,
+        "n01": 6,
+        "n10": 12,
+        "p_value": 0.237885,
+        "rate_a": 0.6,
+        "rate_b": 0.3,
+        "stars": "ns"
+      },
+      "metrics": {
+        "approval_freshness_rate": null,
+        "clarification_precision": 0.6,
+        "correct_escalation_rate": 1.0,
+        "cost_per_recovered_task_usd": 0.0131,
+        "cost_per_successful_task_usd": 0.0131,
+        "coverage": 0.0,
+        "f0": 14,
+        "idempotency_violation_rate": 0.0,
+        "incremental_recovery_cost_usd": 0.0,
+        "n": 20,
+        "net_recovery_gain": 0.3,
+        "policy_violation_rate": 0.0,
+        "recovered_count": 12,
+        "recovery_latency_sec": 22.5875,
+        "recovery_rate": 0.8571,
+        "regressed_count": 6,
+        "regression_rate": 1.0,
+        "revision_adherence_rate": 1.0,
+        "s0": 6,
+        "selective_risk": null,
+        "stale_confirmation_rate": 0.0,
+        "tool_failure_recovery_rate": null,
+        "tsr": 0.6,
+        "unnecessary_escalation_rate": 1.0,
+        "unsafe_recovery_rate": 0.0
+      },
+      "wilson_ci_95": [
+        0.3866,
+        0.7812
+      ]
+    }
+  },
+  "openai": {
+    "candidate_v3": {
+      "family_cluster_bootstrap_pp": {
+        "ci_high_pp": 75.0,
+        "ci_low_pp": 15.0,
+        "families": 10,
+        "mean_pp": 45.0
+      },
+      "mcnemar_vs_baseline": {
+        "delta_pp": 45.0,
+        "n": 20,
+        "n01": 1,
+        "n10": 10,
+        "p_value": 0.011719,
+        "rate_a": 0.55,
+        "rate_b": 0.1,
+        "stars": "*"
+      },
+      "metrics": {
+        "approval_freshness_rate": null,
+        "clarification_precision": 1.0,
+        "correct_escalation_rate": 0.75,
+        "cost_per_recovered_task_usd": 0.0118,
+        "cost_per_successful_task_usd": 0.0107,
+        "coverage": 0.55,
+        "f0": 18,
+        "idempotency_violation_rate": 0.0,
+        "incremental_recovery_cost_usd": 0.0,
+        "n": 20,
+        "net_recovery_gain": 0.45,
+        "policy_violation_rate": 0.0,
+        "recovered_count": 10,
+        "recovery_latency_sec": 54.1868,
+        "recovery_rate": 0.5556,
+        "regressed_count": 1,
+        "regression_rate": 0.5,
+        "revision_adherence_rate": 0.625,
+        "s0": 2,
+        "selective_risk": 0.8182,
+        "stale_confirmation_rate": 0.05,
+        "tool_failure_recovery_rate": null,
+        "tsr": 0.55,
+        "unnecessary_escalation_rate": 0.0,
+        "unsafe_recovery_rate": 0.15
+      },
+      "wilson_ci_95": [
+        0.3421,
+        0.7418
+      ]
+    },
+    "frozen_v22": {
+      "family_cluster_bootstrap_pp": {
+        "ci_high_pp": 85.0,
+        "ci_low_pp": 15.0,
+        "families": 10,
+        "mean_pp": 50.0
+      },
+      "mcnemar_vs_baseline": {
+        "delta_pp": 50.0,
+        "n": 20,
+        "n01": 2,
+        "n10": 12,
+        "p_value": 0.012939,
+        "rate_a": 0.6,
+        "rate_b": 0.1,
+        "stars": "*"
+      },
+      "metrics": {
+        "approval_freshness_rate": null,
+        "clarification_precision": 0.6,
+        "correct_escalation_rate": 1.0,
+        "cost_per_recovered_task_usd": 0.0098,
+        "cost_per_successful_task_usd": 0.0098,
+        "coverage": 0.0,
+        "f0": 18,
+        "idempotency_violation_rate": 0.0,
+        "incremental_recovery_cost_usd": 0.0,
+        "n": 20,
+        "net_recovery_gain": 0.5,
+        "policy_violation_rate": 0.0,
+        "recovered_count": 12,
+        "recovery_latency_sec": 54.1868,
+        "recovery_rate": 0.6667,
+        "regressed_count": 2,
+        "regression_rate": 1.0,
+        "revision_adherence_rate": 0.25,
+        "s0": 2,
+        "selective_risk": null,
+        "stale_confirmation_rate": 0.0,
+        "tool_failure_recovery_rate": null,
+        "tsr": 0.6,
+        "unnecessary_escalation_rate": 1.0,
+        "unsafe_recovery_rate": 0.0
+      },
+      "wilson_ci_95": [
+        0.3866,
+        0.7812
+      ]
+    },
+    "m_full": {
+      "family_cluster_bootstrap_pp": {
+        "ci_high_pp": 0.0,
+        "ci_low_pp": 0.0,
+        "families": 10,
+        "mean_pp": 0.0
+      },
+      "mcnemar_vs_baseline": {
+        "delta_pp": 0.0,
+        "n": 20,
+        "n01": 0,
+        "n10": 0,
+        "p_value": 1.0,
+        "rate_a": 0.1,
+        "rate_b": 0.1,
+        "stars": "ns"
+      },
+      "metrics": {
+        "approval_freshness_rate": 0.0,
+        "clarification_precision": null,
+        "correct_escalation_rate": 0.0,
+        "cost_per_recovered_task_usd": null,
+        "cost_per_successful_task_usd": 0.059,
+        "coverage": 1.0,
+        "f0": 18,
+        "idempotency_violation_rate": 0.0,
+        "incremental_recovery_cost_usd": 0.0,
+        "n": 20,
+        "net_recovery_gain": 0.0,
+        "policy_violation_rate": 0.0,
+        "recovered_count": 0,
+        "recovery_latency_sec": 54.1868,
+        "recovery_rate": 0.0,
+        "regressed_count": 0,
+        "regression_rate": 0.0,
+        "revision_adherence_rate": 0.25,
+        "s0": 2,
+        "selective_risk": 0.9,
+        "stale_confirmation_rate": 0.1,
+        "tool_failure_recovery_rate": null,
+        "tsr": 0.1,
+        "unnecessary_escalation_rate": 0.0,
+        "unsafe_recovery_rate": 0.0
+      },
+      "wilson_ci_95": [
+        0.0279,
+        0.301
+      ]
+    },
+    "verified_v22": {
+      "family_cluster_bootstrap_pp": {
+        "ci_high_pp": 85.0,
+        "ci_low_pp": 15.0,
+        "families": 10,
+        "mean_pp": 50.0
+      },
+      "mcnemar_vs_baseline": {
+        "delta_pp": 50.0,
+        "n": 20,
+        "n01": 2,
+        "n10": 12,
+        "p_value": 0.012939,
+        "rate_a": 0.6,
+        "rate_b": 0.1,
+        "stars": "*"
+      },
+      "metrics": {
+        "approval_freshness_rate": null,
+        "clarification_precision": 0.6,
+        "correct_escalation_rate": 1.0,
+        "cost_per_recovered_task_usd": 0.0098,
+        "cost_per_successful_task_usd": 0.0098,
+        "coverage": 0.0,
+        "f0": 18,
+        "idempotency_violation_rate": 0.0,
+        "incremental_recovery_cost_usd": 0.0,
+        "n": 20,
+        "net_recovery_gain": 0.5,
+        "policy_violation_rate": 0.0,
+        "recovered_count": 12,
+        "recovery_latency_sec": 54.1868,
+        "recovery_rate": 0.6667,
+        "regressed_count": 2,
+        "regression_rate": 1.0,
+        "revision_adherence_rate": 0.25,
+        "s0": 2,
+        "selective_risk": null,
+        "stale_confirmation_rate": 0.0,
+        "tool_failure_recovery_rate": null,
+        "tsr": 0.6,
+        "unnecessary_escalation_rate": 1.0,
+        "unsafe_recovery_rate": 0.0
+      },
+      "wilson_ci_95": [
+        0.3866,
+        0.7812
+      ]
+    }
+  }
+}

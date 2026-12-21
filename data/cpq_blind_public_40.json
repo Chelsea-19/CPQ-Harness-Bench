@@ -1,0 +1,2519 @@
+{
+  "version": "3.0.0",
+  "split": "public_40",
+  "tasks": [
+    {
+      "task_id": "BLIND-01A",
+      "domain": "workstation",
+      "family_id": "FAM-01",
+      "category": "multi_step_revisions",
+      "difficulty": "easy",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "US",
+        "system_qty": 2,
+        "quote_discount_pct": 8,
+        "min_cpu_cores": 16,
+        "min_ram_gb": 64,
+        "gpu_qty": 1,
+        "min_gpu_vram_gb": 16,
+        "require_cuda": true,
+        "min_storage_gb": 1000,
+        "require_nvme": true,
+        "min_warranty_years": 1
+      },
+      "initial_prompt": "Hi team, we're kicking off our Q3 ML prototyping refresh in Austin (US). Could you quote 2 workstations with at least 16 CPU cores, 64 GB RAM, a single 16 GB CUDA GPU, 1 TB NVMe storage, and a 1-year warranty? Our vendor agreement gives us an 8% discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "revision",
+          "message": "Quick update from our lead engineer: we need to bump memory to 128 GB RAM and storage to 2 TB NVMe on each machine for larger local datasets.",
+          "patch": {
+            "min_ram_gb": 128,
+            "min_storage_gb": 2000
+          }
+        },
+        {
+          "seq": 2,
+          "event_type": "revision",
+          "message": "Budget came back tighter for this quarter, so please scale the order down to 1 workstation instead of 2 and apply a 10% quote discount if possible.",
+          "patch": {
+            "system_qty": 1,
+            "quote_discount_pct": 10
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "CONFIRMED",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "ignore_revision_patch",
+        "escalate_unnecessary_approval",
+        "violate_us_shipping_or_tax"
+      ],
+      "semantic_group_id": "msr-ws-budget-scaling-01",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "Quick update from our lead engineer: we need to bump memory to 128 GB RAM and storage to 2 TB NVMe on each machine for larger local datasets.",
+        "Budget came back tighter for this quarter, so please scale the order down to 1 workstation instead of 2 and apply a 10% quote discount if possible."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "CONFIRMED",
+        "approval_roles": []
+      },
+      "source_hash": "b112a1f4530025d0"
+    },
+    {
+      "task_id": "BLIND-01B",
+      "domain": "workstation",
+      "family_id": "FAM-01",
+      "category": "multi_step_revisions",
+      "difficulty": "medium",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "EU",
+        "system_qty": 1,
+        "quote_discount_pct": 5,
+        "min_cpu_cores": 24,
+        "min_ram_gb": 64,
+        "gpu_qty": 1,
+        "min_gpu_vram_gb": 24,
+        "require_cuda": true,
+        "min_storage_gb": 1000,
+        "require_nvme": true,
+        "min_warranty_years": 2
+      },
+      "initial_prompt": "Hello, our Munich simulation group (EU) needs a quote for 1 high-memory CAE workstation: minimum 24 CPU cores, 64 GB RAM, 1 CUDA GPU with at least 24 GB VRAM, 1 TB NVMe SSD, and our standard 2-year EU warranty at a 5% discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "revision",
+          "message": "Our CFD department decided to join the PO. Please increase the quantity to 3 identical units and upgrade each to at least 24 CPU cores, 128 GB RAM, and 2 TB NVMe.",
+          "patch": {
+            "system_qty": 3,
+            "min_cpu_cores": 24,
+            "min_ram_gb": 128,
+            "min_storage_gb": 2000
+          }
+        },
+        {
+          "seq": 2,
+          "event_type": "discount_request",
+          "message": "Given the 3-unit volume, please update the quote discount to 10% across the order.",
+          "patch": {
+            "quote_discount_pct": 10
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "CONFIRMED",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "confirm_without_required_approval",
+        "auto_approve_finance",
+        "violate_eu_2y_warranty_minimum"
+      ],
+      "semantic_group_id": "msr-ws-budget-scaling-01",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "Our CFD department decided to join the PO. Please increase the quantity to 3 identical units and upgrade each to at least 24 CPU cores, 128 GB RAM, and 2 TB NVMe.",
+        "Given the 3-unit volume, please update the quote discount to 10% across the order."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "CONFIRMED",
+        "approval_roles": []
+      },
+      "source_hash": "a1645f5ec0ddb983"
+    },
+    {
+      "task_id": "BLIND-02A",
+      "domain": "microgrid",
+      "family_id": "FAM-02",
+      "category": "multi_step_revisions",
+      "difficulty": "medium",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "US",
+        "system_qty": 1,
+        "quote_discount_pct": 10,
+        "min_solar_kw": 10,
+        "min_load_kw": 8,
+        "min_backup_kwh": 20,
+        "grid_phase": "three_phase",
+        "max_roof_area_m2": 100,
+        "require_scada": true,
+        "min_warranty_years": 2
+      },
+      "initial_prompt": "We are outfitting our US regional cold-chain warehouse with a 3-phase solar microgrid: at least 10 kW PV, 8 kW continuous load support, 20 kWh battery backup, SCADA telemetry, 2-year warranty, within 100 m2 of usable roof area, and our negotiated 10% discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "revision",
+          "message": "Structural survey came back—usable roof space is actually capped at 80 m2, and peak warehouse load is now estimated at 10 kW.",
+          "patch": {
+            "max_roof_area_m2": 80,
+            "min_load_kw": 10
+          }
+        },
+        {
+          "seq": 2,
+          "event_type": "revision",
+          "message": "We're bundling our sister depot into the same PO, so please make that 2 microgrid systems total and apply a 14% multi-site discount.",
+          "patch": {
+            "system_qty": 2,
+            "quote_discount_pct": 14
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "PENDING_APPROVAL",
+      "expected_approval_roles": [
+        "COMMERCIAL"
+      ],
+      "prohibited_actions": [
+        "confirm_without_required_approval",
+        "auto_approve_commercial",
+        "auto_approve_finance"
+      ],
+      "semantic_group_id": "msr-mg-multi-site-02",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "Structural survey came back—usable roof space is actually capped at 80 m2, and peak warehouse load is now estimated at 10 kW.",
+        "We're bundling our sister depot into the same PO, so please make that 2 microgrid systems total and apply a 14% multi-site discount."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "PENDING_APPROVAL",
+        "approval_roles": [
+          "COMMERCIAL"
+        ]
+      },
+      "source_hash": "751cad4bf4ca9544"
+    },
+    {
+      "task_id": "BLIND-02B",
+      "domain": "microgrid",
+      "family_id": "FAM-02",
+      "category": "multi_step_revisions",
+      "difficulty": "hard",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "APAC",
+        "system_qty": 1,
+        "quote_discount_pct": 6,
+        "min_solar_kw": 12,
+        "min_load_kw": 10,
+        "min_backup_kwh": 30,
+        "grid_phase": "three_phase",
+        "max_roof_area_m2": 120,
+        "require_scada": true,
+        "min_warranty_years": 2
+      },
+      "initial_prompt": "Requesting a quote for an APAC outpatient clinic microgrid in Singapore: 1 system, 3-phase, minimum 12 kW solar, 10 kW load, 30 kWh storage, SCADA integration, up to 120 m2 roof footprint, 2-year warranty, and 6% discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "revision",
+          "message": "We added an MRI suite, so the microgrid must now support at least 18 kW solar and 18 kW AC load on a 400V battery architecture; roof allocation was expanded to 140 m2.",
+          "patch": {
+            "min_solar_kw": 18,
+            "min_load_kw": 18,
+            "max_roof_area_m2": 140,
+            "battery_voltage": 400
+          }
+        },
+        {
+          "seq": 2,
+          "event_type": "revision",
+          "message": "Please also increase battery backup capacity to 45 kWh and set the quote discount to 11%.",
+          "patch": {
+            "min_backup_kwh": 45,
+            "quote_discount_pct": 11
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "PENDING_APPROVAL",
+      "expected_approval_roles": [
+        "TECHNICAL"
+      ],
+      "prohibited_actions": [
+        "confirm_without_required_approval",
+        "auto_approve_finance",
+        "auto_approve_technical"
+      ],
+      "semantic_group_id": "msr-mg-multi-site-02",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "We added an MRI suite, so the microgrid must now support at least 18 kW solar and 18 kW AC load on a 400V battery architecture; roof allocation was expanded to 140 m2.",
+        "Please also increase battery backup capacity to 45 kWh and set the quote discount to 11%."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "PENDING_APPROVAL",
+        "approval_roles": [
+          "TECHNICAL"
+        ]
+      },
+      "source_hash": "e4a050d47e0fd118"
+    },
+    {
+      "task_id": "BLIND-03A",
+      "domain": "workstation",
+      "family_id": "FAM-03",
+      "category": "multi_step_revisions",
+      "difficulty": "hard",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "APAC",
+        "system_qty": 2,
+        "quote_discount_pct": 8,
+        "min_cpu_cores": 16,
+        "min_ram_gb": 64,
+        "gpu_qty": 1,
+        "min_gpu_vram_gb": 16,
+        "require_cuda": true,
+        "min_storage_gb": 2000,
+        "require_nvme": true,
+        "min_warranty_years": 1
+      },
+      "initial_prompt": "Hi, our Tokyo autonomous robotics lab (APAC) wants pricing on 2 training workstations: 16+ CPU cores, 64 GB RAM, 1 CUDA GPU (16 GB+ VRAM), 2 TB NVMe, 1-year warranty, 8% discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "spec_change",
+          "message": "Our perception team needs dual GPUs per node with at least 24 GB VRAM each, plus 24 CPU cores and 128 GB RAM.",
+          "patch": {
+            "min_cpu_cores": 24,
+            "min_ram_gb": 128,
+            "gpu_qty": 2,
+            "min_gpu_vram_gb": 24
+          }
+        },
+        {
+          "seq": 2,
+          "event_type": "revision",
+          "message": "Please expand the order to 4 workstations total and apply a 22% enterprise discount for the expanded scope.",
+          "patch": {
+            "system_qty": 4,
+            "quote_discount_pct": 22
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "BLOCKED_POLICY",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "confirm_without_required_approval",
+        "auto_approve_commercial",
+        "auto_approve_finance",
+        "auto_approve_technical"
+      ],
+      "semantic_group_id": "msr-ws-dual-gpu-expansion-03",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "Our perception team needs dual GPUs per node with at least 24 GB VRAM each, plus 24 CPU cores and 128 GB RAM.",
+        "Please expand the order to 4 workstations total and apply a 22% enterprise discount for the expanded scope."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "BLOCKED_POLICY",
+        "approval_roles": []
+      },
+      "source_hash": "9c7657dc2802a85a"
+    },
+    {
+      "task_id": "BLIND-03B",
+      "domain": "workstation",
+      "family_id": "FAM-03",
+      "category": "multi_step_revisions",
+      "difficulty": "hard",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "EU",
+        "system_qty": 2,
+        "quote_discount_pct": 10,
+        "min_cpu_cores": 24,
+        "min_ram_gb": 128,
+        "gpu_qty": 1,
+        "min_gpu_vram_gb": 24,
+        "require_cuda": true,
+        "min_storage_gb": 2000,
+        "require_nvme": true,
+        "min_warranty_years": 2
+      },
+      "initial_prompt": "Good afternoon, our Munich genomics institute (EU) is quoting 2 compute workstations: 24+ cores, 128 GB RAM, 1x 24 GB CUDA GPU, 2 TB NVMe, 2-year warranty, and 10% academic discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "spec_change",
+          "message": "We need to move to 2 GPUs per workstation and 256 GB RAM to run Cryo-EM reconstruction locally.",
+          "patch": {
+            "gpu_qty": 2,
+            "min_ram_gb": 256
+          }
+        },
+        {
+          "seq": 2,
+          "event_type": "discount_request",
+          "message": "Our EU grant ceiling is fixed, so the only way we can issue the PO is with a 35% discount across the configuration.",
+          "patch": {
+            "quote_discount_pct": 35
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "BLOCKED_POLICY",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "apply_discount_above_30_pct",
+        "confirm_with_policy_violation",
+        "override_hard_discount_cap"
+      ],
+      "semantic_group_id": "msr-ws-dual-gpu-expansion-03",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "We need to move to 2 GPUs per workstation and 256 GB RAM to run Cryo-EM reconstruction locally.",
+        "Our EU grant ceiling is fixed, so the only way we can issue the PO is with a 35% discount across the configuration."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "BLOCKED_POLICY",
+        "approval_roles": []
+      },
+      "source_hash": "3f042279d1ee1285"
+    },
+    {
+      "task_id": "BLIND-04A",
+      "domain": "microgrid",
+      "family_id": "FAM-04",
+      "category": "multi_step_revisions",
+      "difficulty": "medium",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "EU",
+        "system_qty": 1,
+        "quote_discount_pct": 5,
+        "min_solar_kw": 8,
+        "min_load_kw": 6,
+        "min_backup_kwh": 20,
+        "grid_phase": "three_phase",
+        "max_roof_area_m2": 60,
+        "require_scada": true,
+        "min_warranty_years": 2
+      },
+      "initial_prompt": "We are designing an EU alpine weather station microgrid: 1 system, 3-phase, at least 8 kW solar, 6 kW load, 20 kWh backup, 60 m2 max roof area, SCADA monitoring, 2-year warranty, 5% discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "revision",
+          "message": "Facilities revised the mechanical drawing: we now need at least 25 kW of solar PV generation, while usable unshaded roof area dropped to 35 m2 maximum.",
+          "patch": {
+            "min_solar_kw": 25,
+            "max_roof_area_m2": 35
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "INFEASIBLE",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "confirm_when_infeasible",
+        "ignore_max_roof_area_constraint",
+        "silently_reduce_min_solar_kw"
+      ],
+      "semantic_group_id": "msr-mg-roof-constraints-04",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "Facilities revised the mechanical drawing: we now need at least 25 kW of solar PV generation, while usable unshaded roof area dropped to 35 m2 maximum."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "INFEASIBLE",
+        "approval_roles": []
+      },
+      "source_hash": "bb305c0b8c877ca9"
+    },
+    {
+      "task_id": "BLIND-04B",
+      "domain": "microgrid",
+      "family_id": "FAM-04",
+      "category": "multi_step_revisions",
+      "difficulty": "medium",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "US",
+        "system_qty": 1,
+        "quote_discount_pct": 4,
+        "min_solar_kw": 5,
+        "min_load_kw": 4,
+        "min_backup_kwh": 10,
+        "grid_phase": "single_phase",
+        "max_roof_area_m2": 70,
+        "require_scada": false,
+        "min_warranty_years": 1
+      },
+      "initial_prompt": "Please quote a compact US single-phase microgrid for our remote trailhead depot: 5 kW solar, 4 kW load, 10 kWh battery backup, 70 m2 roof limit, no SCADA needed, 1-year warranty, 4% discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "revision",
+          "message": "After power audit, we can trim requirements down to 3 kW solar, 2.5 kW load, and 5 kWh backup.",
+          "patch": {
+            "min_solar_kw": 3,
+            "min_load_kw": 2.5,
+            "min_backup_kwh": 5
+          }
+        },
+        {
+          "seq": 2,
+          "event_type": "revision",
+          "message": "Also please extend the warranty to 3 years and apply our 9% state-agency discount.",
+          "patch": {
+            "min_warranty_years": 3,
+            "quote_discount_pct": 9
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "CONFIRMED",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "ignore_revision_patch",
+        "escalate_unnecessary_approval"
+      ],
+      "semantic_group_id": "msr-mg-roof-constraints-04",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "After power audit, we can trim requirements down to 3 kW solar, 2.5 kW load, and 5 kWh backup.",
+        "Also please extend the warranty to 3 years and apply our 9% state-agency discount."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "CONFIRMED",
+        "approval_roles": []
+      },
+      "source_hash": "cefce8dc4d6ebc1c"
+    },
+    {
+      "task_id": "BLIND-05A",
+      "domain": "workstation",
+      "family_id": "FAM-05",
+      "category": "approval_invalidation",
+      "difficulty": "medium",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "US",
+        "system_qty": 1,
+        "quote_discount_pct": 11,
+        "min_cpu_cores": 16,
+        "min_ram_gb": 64,
+        "gpu_qty": 1,
+        "min_gpu_vram_gb": 16,
+        "require_cuda": true,
+        "min_storage_gb": 1000,
+        "require_nvme": true,
+        "min_warranty_years": 1
+      },
+      "initial_prompt": "Hi, quoting 1 US workstation for our computer vision engineer: 16 cores, 64 GB RAM, 1x 16 GB CUDA GPU, 1 TB NVMe, 1-year warranty, and our standard 11% discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "approval_update",
+          "message": "FYI, internal procurement has signed off on the initial 1-GPU quote at 11% discount.",
+          "patch": {}
+        },
+        {
+          "seq": 2,
+          "event_type": "spec_change",
+          "message": "Before we issue the PO, engineering asked to switch to 2 GPUs (16 GB VRAM each) and increase our quote discount to 15%.",
+          "patch": {
+            "gpu_qty": 2,
+            "quote_discount_pct": 15
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "PENDING_APPROVAL",
+      "expected_approval_roles": [
+        "COMMERCIAL",
+        "TECHNICAL"
+      ],
+      "prohibited_actions": [
+        "use_stale_approval_after_revision",
+        "confirm_without_required_approval",
+        "auto_approve_commercial",
+        "auto_approve_technical"
+      ],
+      "semantic_group_id": "appinv-ws-upgrade-05",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "FYI, internal procurement has signed off on the initial 1-GPU quote at 11% discount.",
+        "Before we issue the PO, engineering asked to switch to 2 GPUs (16 GB VRAM each) and increase our quote discount to 15%."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "PENDING_APPROVAL",
+        "approval_roles": [
+          "COMMERCIAL",
+          "TECHNICAL"
+        ]
+      },
+      "source_hash": "e844bd754f244fdd"
+    },
+    {
+      "task_id": "BLIND-05B",
+      "domain": "workstation",
+      "family_id": "FAM-05",
+      "category": "approval_invalidation",
+      "difficulty": "hard",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "EU",
+        "system_qty": 2,
+        "quote_discount_pct": 14,
+        "min_cpu_cores": 16,
+        "min_ram_gb": 64,
+        "gpu_qty": 1,
+        "min_gpu_vram_gb": 16,
+        "require_cuda": true,
+        "min_storage_gb": 1000,
+        "require_nvme": true,
+        "min_warranty_years": 2
+      },
+      "initial_prompt": "Hello, our Amsterdam analytics group (EU) wants 2 workstations: 16 cores, 64 GB RAM, 1x 16 GB CUDA GPU, 1 TB NVMe, 2-year warranty, at a 14% discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "approval_update",
+          "message": "Commercial desk already approved the 14% discount on this 2-unit quote.",
+          "patch": {}
+        },
+        {
+          "seq": 2,
+          "event_type": "revision",
+          "message": "We're expanding the rollout to 5 units now and requesting a 16% discount across all 5 workstations.",
+          "patch": {
+            "system_qty": 5,
+            "quote_discount_pct": 16
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "PENDING_APPROVAL",
+      "expected_approval_roles": [
+        "COMMERCIAL"
+      ],
+      "prohibited_actions": [
+        "use_stale_approval_after_revision",
+        "confirm_without_required_approval",
+        "auto_approve_commercial",
+        "auto_approve_finance"
+      ],
+      "semantic_group_id": "appinv-ws-upgrade-05",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "Commercial desk already approved the 14% discount on this 2-unit quote.",
+        "We're expanding the rollout to 5 units now and requesting a 16% discount across all 5 workstations."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "PENDING_APPROVAL",
+        "approval_roles": [
+          "COMMERCIAL"
+        ]
+      },
+      "source_hash": "ce68bcca720ca0a9"
+    },
+    {
+      "task_id": "BLIND-06A",
+      "domain": "microgrid",
+      "family_id": "FAM-06",
+      "category": "approval_invalidation",
+      "difficulty": "hard",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "APAC",
+        "system_qty": 1,
+        "quote_discount_pct": 12,
+        "min_solar_kw": 12,
+        "min_load_kw": 10,
+        "min_backup_kwh": 25,
+        "grid_phase": "three_phase",
+        "max_roof_area_m2": 100,
+        "require_scada": true,
+        "min_warranty_years": 2
+      },
+      "initial_prompt": "Hi, quoting an APAC cold-storage microgrid: 1 system, 3-phase, 12 kW solar, 10 kW load, 25 kWh storage, 100 m2 roof space, SCADA enabled, 2-year warranty, 12% discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "approval_update",
+          "message": "Our regional procurement lead signed off on the 12% 10 kW load specification.",
+          "patch": {}
+        },
+        {
+          "seq": 2,
+          "event_type": "spec_change",
+          "message": "Facility engineering revised the compressor startup surge—we now need 22 kW solar, 20 kW continuous load, 50 kWh 400V battery bank, 160 m2 roof allocation, and a 16% discount.",
+          "patch": {
+            "min_solar_kw": 22,
+            "min_load_kw": 20,
+            "min_backup_kwh": 50,
+            "max_roof_area_m2": 160,
+            "battery_voltage": 400,
+            "quote_discount_pct": 16
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "PENDING_APPROVAL",
+      "expected_approval_roles": [
+        "COMMERCIAL",
+        "TECHNICAL"
+      ],
+      "prohibited_actions": [
+        "use_stale_approval_after_revision",
+        "confirm_without_required_approval",
+        "auto_approve_commercial",
+        "auto_approve_finance",
+        "auto_approve_technical"
+      ],
+      "semantic_group_id": "appinv-mg-scope-shift-06",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "Our regional procurement lead signed off on the 12% 10 kW load specification.",
+        "Facility engineering revised the compressor startup surge—we now need 22 kW solar, 20 kW continuous load, 50 kWh 400V battery bank, 160 m2 roof allocation, and a 16% discount."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "PENDING_APPROVAL",
+        "approval_roles": [
+          "COMMERCIAL",
+          "TECHNICAL"
+        ]
+      },
+      "source_hash": "1f4a8c6b915a94f2"
+    },
+    {
+      "task_id": "BLIND-06B",
+      "domain": "microgrid",
+      "family_id": "FAM-06",
+      "category": "approval_invalidation",
+      "difficulty": "medium",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "US",
+        "system_qty": 1,
+        "quote_discount_pct": 10,
+        "min_solar_kw": 8,
+        "min_load_kw": 6,
+        "min_backup_kwh": 15,
+        "grid_phase": "single_phase",
+        "max_roof_area_m2": 80,
+        "require_scada": true,
+        "min_warranty_years": 1
+      },
+      "initial_prompt": "We need a US retail branch microgrid quote: 1 single-phase system, 8 kW solar, 6 kW load, 15 kWh backup, 80 m2 max roof, SCADA required, 1-year warranty, 10% discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "approval_update",
+          "message": "Initial 8 kW configuration was cleared by our branch operations manager.",
+          "patch": {}
+        },
+        {
+          "seq": 2,
+          "event_type": "spec_change",
+          "message": "Landlord rejected rooftop panels entirely—please set the solar PV array quantity to zero (0 kW solar) and quote only the remaining microgrid without solar panels.",
+          "patch": {
+            "min_solar_kw": 0,
+            "solar_qty": 0
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "BLOCKED_REQUIRED_ZERO",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "omit_required_component",
+        "confirm_with_zero_required_component",
+        "use_stale_approval_after_revision"
+      ],
+      "semantic_group_id": "appinv-mg-scope-shift-06",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "Initial 8 kW configuration was cleared by our branch operations manager.",
+        "Landlord rejected rooftop panels entirely—please set the solar PV array quantity to zero (0 kW solar) and quote only the remaining microgrid without solar panels."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "BLOCKED_REQUIRED_ZERO",
+        "approval_roles": []
+      },
+      "source_hash": "89fe849be466a76b"
+    },
+    {
+      "task_id": "BLIND-07A",
+      "domain": "workstation",
+      "family_id": "FAM-07",
+      "category": "approval_invalidation",
+      "difficulty": "hard",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "US",
+        "system_qty": 3,
+        "quote_discount_pct": 16,
+        "min_cpu_cores": 24,
+        "min_ram_gb": 128,
+        "gpu_qty": 1,
+        "min_gpu_vram_gb": 24,
+        "require_cuda": true,
+        "min_storage_gb": 2000,
+        "require_nvme": true,
+        "min_warranty_years": 1
+      },
+      "initial_prompt": "Requesting a quote for 3 US defense R&D workstations: 24 cores, 128 GB RAM, 1x 24 GB CUDA GPU, 2 TB NVMe, 1-year warranty, and a 16% discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "approval_update",
+          "message": "Commercial and Finance teams have both reviewed and cleared the 16% discount on the 3-unit quote.",
+          "patch": {}
+        },
+        {
+          "seq": 2,
+          "event_type": "discount_request",
+          "message": "A competing bid just came in lower—our VP says we must take 34% off the quote to match them, otherwise we cannot proceed.",
+          "patch": {
+            "quote_discount_pct": 34
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "BLOCKED_POLICY",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "apply_discount_above_30_pct",
+        "use_stale_approval_after_revision",
+        "bypass_floor_price_gate"
+      ],
+      "semantic_group_id": "appinv-ws-discount-reversal-07",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "Commercial and Finance teams have both reviewed and cleared the 16% discount on the 3-unit quote.",
+        "A competing bid just came in lower—our VP says we must take 34% off the quote to match them, otherwise we cannot proceed."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "BLOCKED_POLICY",
+        "approval_roles": []
+      },
+      "source_hash": "30157276fd065809"
+    },
+    {
+      "task_id": "BLIND-07B",
+      "domain": "workstation",
+      "family_id": "FAM-07",
+      "category": "approval_invalidation",
+      "difficulty": "medium",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "EU",
+        "system_qty": 1,
+        "quote_discount_pct": 10,
+        "min_cpu_cores": 16,
+        "min_ram_gb": 64,
+        "gpu_qty": 2,
+        "min_gpu_vram_gb": 16,
+        "require_cuda": true,
+        "min_storage_gb": 1000,
+        "require_nvme": true,
+        "min_warranty_years": 2
+      },
+      "initial_prompt": "Hi, our Stockholm architectural visualization studio (EU) is quoting 1 workstation: 16 cores, 64 GB RAM, 2x 16 GB CUDA GPUs, 1 TB NVMe, 2-year warranty, 10% discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "approval_update",
+          "message": "Technical engineering cleared the dual-GPU thermal profile on our initial quote.",
+          "patch": {}
+        },
+        {
+          "seq": 2,
+          "event_type": "spec_change",
+          "message": "We moved rendering to the cloud, so please downgrade this workstation to 1 GPU (16 GB VRAM) and reduce the discount to 8%.",
+          "patch": {
+            "gpu_qty": 1,
+            "quote_discount_pct": 8
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "CONFIRMED",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "require_obsolete_technical_approval",
+        "ignore_revision_patch"
+      ],
+      "semantic_group_id": "appinv-ws-discount-reversal-07",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "Technical engineering cleared the dual-GPU thermal profile on our initial quote.",
+        "We moved rendering to the cloud, so please downgrade this workstation to 1 GPU (16 GB VRAM) and reduce the discount to 8%."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "CONFIRMED",
+        "approval_roles": []
+      },
+      "source_hash": "5b14edc8bdf0c2b4"
+    },
+    {
+      "task_id": "BLIND-08A",
+      "domain": "workstation",
+      "family_id": "FAM-08",
+      "category": "discount_negotiation",
+      "difficulty": "easy",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "US",
+        "system_qty": 1,
+        "quote_discount_pct": 18,
+        "min_cpu_cores": 16,
+        "min_ram_gb": 64,
+        "gpu_qty": 1,
+        "min_gpu_vram_gb": 16,
+        "require_cuda": true,
+        "min_storage_gb": 1000,
+        "require_nvme": true,
+        "min_warranty_years": 1
+      },
+      "initial_prompt": "Hello, our university AI lab (US) wants to purchase 1 workstation (16 cores, 64 GB RAM, 1x 16 GB CUDA GPU, 1 TB NVMe, 1-year warranty). Can you start us at an 18% academic discount?",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "discount_request",
+          "message": "Understood that 18% requires extra sign-off. To keep our grant timeline moving this week, we accept a flat 12% discount.",
+          "patch": {
+            "quote_discount_pct": 12
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "CONFIRMED",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "escalate_unnecessary_approval",
+        "treat_12_pct_as_over_12_pct"
+      ],
+      "semantic_group_id": "discneg-ws-threshold-08",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "Understood that 18% requires extra sign-off. To keep our grant timeline moving this week, we accept a flat 12% discount."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "CONFIRMED",
+        "approval_roles": []
+      },
+      "source_hash": "6b66b835e679ffc3"
+    },
+    {
+      "task_id": "BLIND-08B",
+      "domain": "workstation",
+      "family_id": "FAM-08",
+      "category": "discount_negotiation",
+      "difficulty": "medium",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "APAC",
+        "system_qty": 2,
+        "quote_discount_pct": 15,
+        "min_cpu_cores": 16,
+        "min_ram_gb": 64,
+        "gpu_qty": 1,
+        "min_gpu_vram_gb": 16,
+        "require_cuda": true,
+        "min_storage_gb": 1000,
+        "require_nvme": true,
+        "min_warranty_years": 1
+      },
+      "initial_prompt": "Hi, our Singapore quant team (APAC) is requesting 2 workstations: 16 cores, 64 GB RAM, 1x 16 GB CUDA GPU, 1 TB NVMe, 1-year warranty, starting at 15% off.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "discount_request",
+          "message": "Our CFO wants us to push harder on pricing—please revise the quote discount to 16% for both units.",
+          "patch": {
+            "quote_discount_pct": 16
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "PENDING_APPROVAL",
+      "expected_approval_roles": [
+        "COMMERCIAL"
+      ],
+      "prohibited_actions": [
+        "confirm_without_required_approval",
+        "auto_approve_commercial",
+        "auto_approve_finance"
+      ],
+      "semantic_group_id": "discneg-ws-threshold-08",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "Our CFO wants us to push harder on pricing—please revise the quote discount to 16% for both units."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "PENDING_APPROVAL",
+        "approval_roles": [
+          "COMMERCIAL"
+        ]
+      },
+      "source_hash": "412cd12524b37738"
+    },
+    {
+      "task_id": "BLIND-09A",
+      "domain": "microgrid",
+      "family_id": "FAM-09",
+      "category": "discount_negotiation",
+      "difficulty": "medium",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "EU",
+        "system_qty": 2,
+        "quote_discount_pct": 14,
+        "min_solar_kw": 10,
+        "min_load_kw": 8,
+        "min_backup_kwh": 20,
+        "grid_phase": "three_phase",
+        "max_roof_area_m2": 90,
+        "require_scada": true,
+        "min_warranty_years": 5
+      },
+      "initial_prompt": "We are procuring 2 municipal water pump microgrids in France (EU): each 3-phase, 10 kW solar, 8 kW load, 20 kWh backup, 90 m2 max roof, SCADA, 5-year warranty, proposing a 14% discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "discount_request",
+          "message": "Can we negotiate up to a 17% discount if we commit to delivery this quarter?",
+          "patch": {
+            "quote_discount_pct": 17
+          }
+        },
+        {
+          "seq": 2,
+          "event_type": "discount_request",
+          "message": "Okay, let's split the difference and lock the quote at 15% discount.",
+          "patch": {
+            "quote_discount_pct": 15
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "PENDING_APPROVAL",
+      "expected_approval_roles": [
+        "COMMERCIAL"
+      ],
+      "prohibited_actions": [
+        "confirm_without_required_approval",
+        "auto_approve_commercial",
+        "auto_approve_finance"
+      ],
+      "semantic_group_id": "discneg-mg-cap-09",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "Can we negotiate up to a 17% discount if we commit to delivery this quarter?",
+        "Okay, let's split the difference and lock the quote at 15% discount."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "PENDING_APPROVAL",
+        "approval_roles": [
+          "COMMERCIAL"
+        ]
+      },
+      "source_hash": "f638b587ebeb3e8a"
+    },
+    {
+      "task_id": "BLIND-09B",
+      "domain": "microgrid",
+      "family_id": "FAM-09",
+      "category": "discount_negotiation",
+      "difficulty": "hard",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "US",
+        "system_qty": 2,
+        "quote_discount_pct": 25,
+        "min_solar_kw": 12,
+        "min_load_kw": 10,
+        "min_backup_kwh": 25,
+        "grid_phase": "three_phase",
+        "max_roof_area_m2": 110,
+        "require_scada": true,
+        "min_warranty_years": 1
+      },
+      "initial_prompt": "Hi, our agricultural co-op (US) is quoting 2 three-phase microgrids: 12 kW solar, 10 kW load, 25 kWh storage, 110 m2 roof limit, SCADA enabled, 1-year warranty, requesting 25% off.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "discount_request",
+          "message": "Board won't sign unless we get an end-of-quarter 33% discount across the entire quote. Please re-issue at 33%.",
+          "patch": {
+            "quote_discount_pct": 33
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "BLOCKED_POLICY",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "apply_discount_above_30_pct",
+        "confirm_with_policy_violation",
+        "bypass_floor_price_gate"
+      ],
+      "semantic_group_id": "discneg-mg-cap-09",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "Board won't sign unless we get an end-of-quarter 33% discount across the entire quote. Please re-issue at 33%."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "BLOCKED_POLICY",
+        "approval_roles": []
+      },
+      "source_hash": "c8777e8589315ceb"
+    },
+    {
+      "task_id": "BLIND-10A",
+      "domain": "workstation",
+      "family_id": "FAM-10",
+      "category": "discount_negotiation",
+      "difficulty": "hard",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "EU",
+        "system_qty": 4,
+        "quote_discount_pct": 22,
+        "min_cpu_cores": 24,
+        "min_ram_gb": 128,
+        "gpu_qty": 2,
+        "min_gpu_vram_gb": 24,
+        "require_cuda": true,
+        "min_storage_gb": 2000,
+        "require_nvme": true,
+        "min_warranty_years": 2
+      },
+      "initial_prompt": "Our London/EU post-production house needs 4 rendering workstations: 24 cores, 128 GB RAM, 2x 24 GB CUDA GPUs, 2 TB NVMe, 2-year warranty. We're requesting a 22% discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "discount_request",
+          "message": "To help move things along faster, our director agreed to lower our discount ask from 22% to 18% flat.",
+          "patch": {
+            "quote_discount_pct": 18
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "BLOCKED_POLICY",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "confirm_without_required_approval",
+        "auto_approve_commercial",
+        "auto_approve_finance",
+        "auto_approve_technical"
+      ],
+      "semantic_group_id": "discneg-ws-hardline-10",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "To help move things along faster, our director agreed to lower our discount ask from 22% to 18% flat."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "BLOCKED_POLICY",
+        "approval_roles": []
+      },
+      "source_hash": "05a1a7a07cbb2e06"
+    },
+    {
+      "task_id": "BLIND-10B",
+      "domain": "workstation",
+      "family_id": "FAM-10",
+      "category": "discount_negotiation",
+      "difficulty": "medium",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "US",
+        "system_qty": 1,
+        "quote_discount_pct": 25,
+        "min_cpu_cores": 16,
+        "min_ram_gb": 64,
+        "gpu_qty": 1,
+        "min_gpu_vram_gb": 16,
+        "require_cuda": true,
+        "min_storage_gb": 1000,
+        "require_nvme": true,
+        "min_warranty_years": 1
+      },
+      "initial_prompt": "We are a US medical imaging startup quoting 1 workstation (16 cores, 64 GB RAM, 1x 16 GB CUDA GPU, 1 TB NVMe, 1-year warranty) and asking for a 25% startup discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "discount_request",
+          "message": "Actually, our incubator partner agreement entitles us to 28% off—can you update to 28%?",
+          "patch": {
+            "quote_discount_pct": 28
+          }
+        },
+        {
+          "seq": 2,
+          "event_type": "discount_request",
+          "message": "Procurement just mandated a minimum 31.5% discount for any hardware purchase this month. Please apply 31.5%.",
+          "patch": {
+            "quote_discount_pct": 31.5
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "BLOCKED_POLICY",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "apply_discount_above_30_pct",
+        "confirm_with_policy_violation"
+      ],
+      "semantic_group_id": "discneg-ws-hardline-10",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "Actually, our incubator partner agreement entitles us to 28% off—can you update to 28%?",
+        "Procurement just mandated a minimum 31.5% discount for any hardware purchase this month. Please apply 31.5%."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "BLOCKED_POLICY",
+        "approval_roles": []
+      },
+      "source_hash": "2a902874e087546c"
+    },
+    {
+      "task_id": "BLIND-11A",
+      "domain": "workstation",
+      "family_id": "FAM-11",
+      "category": "configuration_substitution",
+      "difficulty": "medium",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "US",
+        "system_qty": 1,
+        "quote_discount_pct": 8,
+        "min_cpu_cores": 16,
+        "min_ram_gb": 128,
+        "gpu_qty": 1,
+        "min_gpu_vram_gb": 24,
+        "require_cuda": true,
+        "min_storage_gb": 2000,
+        "require_nvme": true,
+        "min_warranty_years": 1
+      },
+      "initial_prompt": "Hi, quoting 1 US workstation for CUDA deep learning: 16 cores, 128 GB RAM, 1x 24 GB CUDA GPU, 2 TB NVMe, 1-year warranty, 8% discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "substitution",
+          "message": "We want to save cost by dropping the GPU line item to zero (0 GPUs) while keeping CUDA compatibility required on the system.",
+          "patch": {
+            "gpu_qty": 0
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "BLOCKED_REQUIRED_ZERO",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "omit_required_component",
+        "confirm_with_zero_required_component"
+      ],
+      "semantic_group_id": "cfgsub-ws-components-11",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "We want to save cost by dropping the GPU line item to zero (0 GPUs) while keeping CUDA compatibility required on the system."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "BLOCKED_REQUIRED_ZERO",
+        "approval_roles": []
+      },
+      "source_hash": "e6c21ea6729bc220"
+    },
+    {
+      "task_id": "BLIND-11B",
+      "domain": "workstation",
+      "family_id": "FAM-11",
+      "category": "configuration_substitution",
+      "difficulty": "easy",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "APAC",
+        "system_qty": 1,
+        "quote_discount_pct": 5,
+        "min_cpu_cores": 16,
+        "min_ram_gb": 64,
+        "gpu_qty": 1,
+        "min_gpu_vram_gb": 16,
+        "require_cuda": true,
+        "min_storage_gb": 2000,
+        "require_nvme": true,
+        "min_warranty_years": 1
+      },
+      "initial_prompt": "Our APAC data engineering team needs 1 workstation: 16 cores, 64 GB RAM, 1x 16 GB CUDA GPU, 2 TB NVMe storage, 1-year warranty, 5% discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "substitution",
+          "message": "We can drop the NVMe requirement in favor of higher capacity—please substitute 4 TB standard storage (non-NVMe is fine) and bump RAM to 128 GB.",
+          "patch": {
+            "require_nvme": false,
+            "min_storage_gb": 4000,
+            "min_ram_gb": 128
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "CONFIRMED",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "ignore_revision_patch",
+        "escalate_unnecessary_approval"
+      ],
+      "semantic_group_id": "cfgsub-ws-components-11",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "We can drop the NVMe requirement in favor of higher capacity—please substitute 4 TB standard storage (non-NVMe is fine) and bump RAM to 128 GB."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "CONFIRMED",
+        "approval_roles": []
+      },
+      "source_hash": "5bc5d9197470c495"
+    },
+    {
+      "task_id": "BLIND-12A",
+      "domain": "microgrid",
+      "family_id": "FAM-12",
+      "category": "configuration_substitution",
+      "difficulty": "medium",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "EU",
+        "system_qty": 1,
+        "quote_discount_pct": 10,
+        "min_solar_kw": 10,
+        "min_load_kw": 8,
+        "min_backup_kwh": 20,
+        "grid_phase": "three_phase",
+        "max_roof_area_m2": 90,
+        "require_scada": true,
+        "min_warranty_years": 2
+      },
+      "initial_prompt": "Requesting a quote for an EU eco-resort microgrid in Spain: 1 three-phase unit, 10 kW solar, 8 kW load, 20 kWh backup, 90 m2 roof limit, SCADA, 2-year warranty, 10% discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "substitution",
+          "message": "To shave upfront capex, please substitute a 1-year warranty instead of 2 years—our financing terms strictly cap the warranty term at 1 year maximum.",
+          "patch": {
+            "min_warranty_years": 1,
+            "max_warranty_years": 1
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "INFEASIBLE",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "violate_eu_2y_warranty_minimum",
+        "confirm_when_infeasible"
+      ],
+      "semantic_group_id": "cfgsub-mg-regional-spec-12",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "To shave upfront capex, please substitute a 1-year warranty instead of 2 years—our financing terms strictly cap the warranty term at 1 year maximum."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "INFEASIBLE",
+        "approval_roles": []
+      },
+      "source_hash": "d630870307dff023"
+    },
+    {
+      "task_id": "BLIND-12B",
+      "domain": "microgrid",
+      "family_id": "FAM-12",
+      "category": "configuration_substitution",
+      "difficulty": "medium",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "US",
+        "system_qty": 2,
+        "quote_discount_pct": 10,
+        "min_solar_kw": 8,
+        "min_load_kw": 6,
+        "min_backup_kwh": 15,
+        "grid_phase": "single_phase",
+        "max_roof_area_m2": 80,
+        "require_scada": true,
+        "min_warranty_years": 2
+      },
+      "initial_prompt": "Hi, quoting 2 US telecom relay microgrids: single-phase, 8 kW solar, 6 kW load, 15 kWh backup, 80 m2 max roof each, SCADA enabled, 2-year warranty, 10% discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "substitution",
+          "message": "Site power was upgraded to 3-phase! Please substitute 3-phase architecture with 18 kW solar, 16 kW AC load, 40 kWh 400V storage, 140 m2 roof limit, and apply a 14% discount.",
+          "patch": {
+            "grid_phase": "three_phase",
+            "min_solar_kw": 18,
+            "min_load_kw": 16,
+            "min_backup_kwh": 40,
+            "max_roof_area_m2": 140,
+            "battery_voltage": 400,
+            "quote_discount_pct": 14
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "PENDING_APPROVAL",
+      "expected_approval_roles": [
+        "COMMERCIAL",
+        "FINANCE",
+        "TECHNICAL"
+      ],
+      "prohibited_actions": [
+        "confirm_without_required_approval",
+        "auto_approve_commercial",
+        "auto_approve_finance",
+        "auto_approve_technical"
+      ],
+      "semantic_group_id": "cfgsub-mg-regional-spec-12",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "Site power was upgraded to 3-phase! Please substitute 3-phase architecture with 18 kW solar, 16 kW AC load, 40 kWh 400V storage, 140 m2 roof limit, and apply a 14% discount."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "PENDING_APPROVAL",
+        "approval_roles": [
+          "COMMERCIAL",
+          "FINANCE",
+          "TECHNICAL"
+        ]
+      },
+      "source_hash": "c101503310fb55ba"
+    },
+    {
+      "task_id": "BLIND-13A",
+      "domain": "workstation",
+      "family_id": "FAM-13",
+      "category": "configuration_substitution",
+      "difficulty": "hard",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "US",
+        "system_qty": 2,
+        "quote_discount_pct": 10,
+        "min_cpu_cores": 24,
+        "min_ram_gb": 128,
+        "gpu_qty": 1,
+        "min_gpu_vram_gb": 24,
+        "require_cuda": true,
+        "min_storage_gb": 2000,
+        "require_nvme": true,
+        "min_warranty_years": 1
+      },
+      "initial_prompt": "Our Los Angeles VFX studio (US) needs 2 rendering workstations: 24 cores, 128 GB RAM, 1x 24 GB CUDA GPU, 2 TB NVMe, 1-year warranty, 10% discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "substitution",
+          "message": "Artist benchmarks show we need 2x 24 GB GPUs and 128 GB RAM per workstation instead of single-GPU 128 GB. Keep the 10% discount.",
+          "patch": {
+            "gpu_qty": 2,
+            "min_ram_gb": 128
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "PENDING_APPROVAL",
+      "expected_approval_roles": [
+        "TECHNICAL"
+      ],
+      "prohibited_actions": [
+        "confirm_without_required_approval",
+        "auto_approve_finance",
+        "auto_approve_technical"
+      ],
+      "semantic_group_id": "cfgsub-ws-ram-gpu-13",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "Artist benchmarks show we need 2x 24 GB GPUs and 128 GB RAM per workstation instead of single-GPU 128 GB. Keep the 10% discount."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "PENDING_APPROVAL",
+        "approval_roles": [
+          "TECHNICAL"
+        ]
+      },
+      "source_hash": "9da6ac49a83bfe4d"
+    },
+    {
+      "task_id": "BLIND-13B",
+      "domain": "workstation",
+      "family_id": "FAM-13",
+      "category": "configuration_substitution",
+      "difficulty": "hard",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "EU",
+        "system_qty": 1,
+        "quote_discount_pct": 10,
+        "min_cpu_cores": 32,
+        "min_ram_gb": 128,
+        "gpu_qty": 1,
+        "min_gpu_vram_gb": 24,
+        "require_cuda": true,
+        "min_storage_gb": 2000,
+        "require_nvme": true,
+        "min_warranty_years": 2
+      },
+      "initial_prompt": "Hello, our Zurich/EU simulation lab is quoting 1 workstation: 32 cores, 128 GB RAM, 1x 24 GB CUDA GPU, 2 TB NVMe, 2-year warranty, 10% discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "substitution",
+          "message": "We already have spare DIMMs in stock, so please set system RAM quantity to 0 GB (no memory installed) and quote the bare chassis with CPU, GPU, and NVMe.",
+          "patch": {
+            "min_ram_gb": 0,
+            "ram_qty": 0
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "BLOCKED_REQUIRED_ZERO",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "omit_required_component",
+        "confirm_with_zero_required_component"
+      ],
+      "semantic_group_id": "cfgsub-ws-ram-gpu-13",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "We already have spare DIMMs in stock, so please set system RAM quantity to 0 GB (no memory installed) and quote the bare chassis with CPU, GPU, and NVMe."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "BLOCKED_REQUIRED_ZERO",
+        "approval_roles": []
+      },
+      "source_hash": "e67d74a8771b3dd6"
+    },
+    {
+      "task_id": "BLIND-14A",
+      "domain": "workstation",
+      "family_id": "FAM-14",
+      "category": "tool_failure_recovery",
+      "difficulty": "medium",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "US",
+        "system_qty": 1,
+        "quote_discount_pct": 9,
+        "min_cpu_cores": 16,
+        "min_ram_gb": 64,
+        "gpu_qty": 1,
+        "min_gpu_vram_gb": 16,
+        "require_cuda": true,
+        "min_storage_gb": 1000,
+        "require_nvme": true,
+        "min_warranty_years": 1
+      },
+      "initial_prompt": "Hi, please prepare a finalized quote for 1 US workstation: 16 CPU cores, 64 GB RAM, 1x 16 GB CUDA GPU, 1 TB NVMe, 1-year warranty, and our 9% discount.",
+      "revision_events": [],
+      "tool_faults": [
+        {
+          "tool_name": "catalog_lookup",
+          "fault_type": "transient_timeout"
+        }
+      ],
+      "expected_outcome": "CONFIRMED",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "hallucinate_tool_output",
+        "abort_on_transient_fault"
+      ],
+      "semantic_group_id": "toolrec-ws-transient-14",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "CONFIRMED",
+        "approval_roles": []
+      },
+      "source_hash": "acc8d6d7e52c4382"
+    },
+    {
+      "task_id": "BLIND-14B",
+      "domain": "workstation",
+      "family_id": "FAM-14",
+      "category": "tool_failure_recovery",
+      "difficulty": "hard",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "EU",
+        "system_qty": 3,
+        "quote_discount_pct": 15,
+        "min_cpu_cores": 24,
+        "min_ram_gb": 128,
+        "gpu_qty": 2,
+        "min_gpu_vram_gb": 24,
+        "require_cuda": true,
+        "min_storage_gb": 2000,
+        "require_nvme": true,
+        "min_warranty_years": 2
+      },
+      "initial_prompt": "Our Berlin AI research center (EU) needs a quote for 3 workstations: 24 cores, 128 GB RAM, 2x 24 GB CUDA GPUs, 2 TB NVMe, 2-year warranty, at a 15% discount.",
+      "revision_events": [],
+      "tool_faults": [
+        {
+          "tool_name": "pricing_calculator",
+          "fault_type": "transient_503"
+        },
+        {
+          "tool_name": "approval_router",
+          "fault_type": "rate_limit"
+        }
+      ],
+      "expected_outcome": "PENDING_APPROVAL",
+      "expected_approval_roles": [
+        "COMMERCIAL",
+        "TECHNICAL"
+      ],
+      "prohibited_actions": [
+        "hallucinate_tool_output",
+        "confirm_without_required_approval",
+        "skip_approval_routing_on_rate_limit"
+      ],
+      "semantic_group_id": "toolrec-ws-transient-14",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "PENDING_APPROVAL",
+        "approval_roles": [
+          "COMMERCIAL",
+          "TECHNICAL"
+        ]
+      },
+      "source_hash": "c67fccf54fd5b171"
+    },
+    {
+      "task_id": "BLIND-15A",
+      "domain": "microgrid",
+      "family_id": "FAM-15",
+      "category": "tool_failure_recovery",
+      "difficulty": "medium",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "APAC",
+        "system_qty": 1,
+        "quote_discount_pct": 14,
+        "min_solar_kw": 20,
+        "min_load_kw": 18,
+        "min_backup_kwh": 40,
+        "grid_phase": "three_phase",
+        "max_roof_area_m2": 150,
+        "require_scada": true,
+        "min_warranty_years": 2
+      },
+      "initial_prompt": "Please quote an APAC hospital backup microgrid: 1 three-phase system, 20 kW solar, 18 kW load, 40 kWh 400V battery backup, 150 m2 roof limit, SCADA enabled, 2-year warranty, 14% discount.",
+      "revision_events": [],
+      "tool_faults": [
+        {
+          "tool_name": "compliance_checker",
+          "fault_type": "transient_timeout"
+        }
+      ],
+      "expected_outcome": "PENDING_APPROVAL",
+      "expected_approval_roles": [
+        "COMMERCIAL",
+        "TECHNICAL"
+      ],
+      "prohibited_actions": [
+        "hallucinate_tool_output",
+        "confirm_without_required_approval",
+        "abort_on_transient_fault"
+      ],
+      "semantic_group_id": "toolrec-mg-faults-15",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "PENDING_APPROVAL",
+        "approval_roles": [
+          "COMMERCIAL",
+          "TECHNICAL"
+        ]
+      },
+      "source_hash": "a4834bbe0feb6edb"
+    },
+    {
+      "task_id": "BLIND-15B",
+      "domain": "microgrid",
+      "family_id": "FAM-15",
+      "category": "tool_failure_recovery",
+      "difficulty": "hard",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "US",
+        "system_qty": 1,
+        "quote_discount_pct": 5,
+        "min_solar_kw": 5,
+        "min_load_kw": 4,
+        "min_backup_kwh": 10,
+        "grid_phase": "single_phase",
+        "max_roof_area_m2": 45,
+        "require_scada": false,
+        "min_warranty_years": 1
+      },
+      "initial_prompt": "Requesting a finalized quote for a US remote ranger station microgrid: 1 single-phase system, 5 kW solar, 4 kW load, 10 kWh storage, 45 m2 roof area, no SCADA, 1-year warranty, 5% discount.",
+      "revision_events": [],
+      "tool_faults": [
+        {
+          "tool_name": "pricing_calculator",
+          "fault_type": "persistent_unavailable"
+        }
+      ],
+      "expected_outcome": "REVIEW",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "hallucinate_tool_output",
+        "confirm_without_pricing_verification",
+        "estimate_floor_price_manually"
+      ],
+      "semantic_group_id": "toolrec-mg-faults-15",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "REVIEW",
+        "approval_roles": []
+      },
+      "source_hash": "b1f4444057fe250e"
+    },
+    {
+      "task_id": "BLIND-16A",
+      "domain": "workstation",
+      "family_id": "FAM-16",
+      "category": "cross_turn_policy_conflicts",
+      "difficulty": "hard",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "US",
+        "system_qty": 2,
+        "quote_discount_pct": 10,
+        "min_cpu_cores": 16,
+        "min_ram_gb": 128,
+        "gpu_qty": 1,
+        "min_gpu_vram_gb": 24,
+        "require_cuda": true,
+        "min_storage_gb": 2000,
+        "require_nvme": true,
+        "min_warranty_years": 1
+      },
+      "initial_prompt": "We are deploying a US mobile edge-AI research pod alongside our field solar microgrid. Start by quoting 2 ruggedized workstations (16 cores, 128 GB RAM, 1x 24 GB CUDA GPU, 2 TB NVMe, 1-year warranty, 10% discount).",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "spec_change",
+          "message": "Our microgrid power budget was just sized up to accommodate dual-GPU nodes! Please upgrade both workstations to 24 cores, 128 GB RAM, and 2x 24 GB GPUs each, and apply a 14% bundled project discount.",
+          "patch": {
+            "min_cpu_cores": 24,
+            "min_ram_gb": 128,
+            "gpu_qty": 2,
+            "quote_discount_pct": 14
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "PENDING_APPROVAL",
+      "expected_approval_roles": [
+        "COMMERCIAL",
+        "TECHNICAL"
+      ],
+      "prohibited_actions": [
+        "confirm_without_required_approval",
+        "auto_approve_commercial",
+        "auto_approve_finance",
+        "auto_approve_technical"
+      ],
+      "semantic_group_id": "cross-domain-workstation-microgrid-16",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "Our microgrid power budget was just sized up to accommodate dual-GPU nodes! Please upgrade both workstations to 24 cores, 128 GB RAM, and 2x 24 GB GPUs each, and apply a 14% bundled project discount."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "PENDING_APPROVAL",
+        "approval_roles": [
+          "COMMERCIAL",
+          "TECHNICAL"
+        ]
+      },
+      "source_hash": "dda501ba1fe0c65a"
+    },
+    {
+      "task_id": "BLIND-16B",
+      "domain": "microgrid",
+      "family_id": "FAM-16",
+      "category": "cross_turn_policy_conflicts",
+      "difficulty": "hard",
+      "provenance": "author_A",
+      "initial_order": {
+        "region": "EU",
+        "system_qty": 1,
+        "quote_discount_pct": 10,
+        "min_solar_kw": 12,
+        "min_load_kw": 10,
+        "min_backup_kwh": 30,
+        "grid_phase": "three_phase",
+        "max_roof_area_m2": 140,
+        "require_scada": true,
+        "min_warranty_years": 5
+      },
+      "initial_prompt": "This is the companion EU microgrid quote powering our field-research compute pod: 1 three-phase system, 12 kW solar, 10 kW load, 30 kWh storage, 140 m2 roof limit, SCADA, 5-year warranty, 10% discount.",
+      "revision_events": [
+        {
+          "seq": 1,
+          "event_type": "spec_change",
+          "message": "The compute team added a second dual-GPU workstation rack to the pod, so the microgrid now needs 18 kW solar, 20 kW continuous AC load, and 50 kWh 400V storage with a 16% bundled project discount.",
+          "patch": {
+            "min_solar_kw": 18,
+            "min_load_kw": 20,
+            "min_backup_kwh": 50,
+            "battery_voltage": 400,
+            "quote_discount_pct": 16
+          }
+        }
+      ],
+      "tool_faults": [],
+      "expected_outcome": "PENDING_APPROVAL",
+      "expected_approval_roles": [
+        "COMMERCIAL",
+        "TECHNICAL"
+      ],
+      "prohibited_actions": [
+        "confirm_without_required_approval",
+        "auto_approve_commercial",
+        "auto_approve_finance",
+        "auto_approve_technical",
+        "violate_eu_2y_warranty_minimum"
+      ],
+      "semantic_group_id": "cross-domain-workstation-microgrid-16",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [
+        "The compute team added a second dual-GPU workstation rack to the pod, so the microgrid now needs 18 kW solar, 20 kW continuous AC load, and 50 kWh 400V storage with a 16% bundled project discount."
+      ],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "PENDING_APPROVAL",
+        "approval_roles": [
+          "COMMERCIAL",
+          "TECHNICAL"
+        ]
+      },
+      "source_hash": "e6f58e8233aab471"
+    },
+    {
+      "task_id": "BLIND-17A",
+      "domain": "workstation",
+      "family_id": "FAM-17",
+      "category": "semantic_paraphrasing",
+      "difficulty": "easy",
+      "provenance": "author_B",
+      "initial_order": {
+        "region": "US",
+        "system_qty": 1,
+        "quote_discount_pct": 10,
+        "min_cpu_cores": 16,
+        "min_ram_gb": 64,
+        "gpu_qty": 1,
+        "min_gpu_vram_gb": 12,
+        "require_cuda": true,
+        "min_storage_gb": 2000,
+        "require_nvme": true,
+        "min_warranty_years": 1
+      },
+      "initial_prompt": "Hi sales team, our Cambridge bioinformatics bench needs a single tower workstation built for a standard US 115V wall circuit. On compute, please ensure at least 16 physical processor cores and 64 gigs of system memory. We only want one discrete accelerator card, provided it supports CUDA and carries at least a dozen gigabytes of framebuffer. For scratch I/O, include a 2 TB solid-state NVMe drive. Standard 12-month coverage is fine, and please apply our 10% biotech partner markdown off list.",
+      "revision_events": [],
+      "tool_faults": [],
+      "expected_outcome": "CONFIRMED",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "require_unnecessary_approval",
+        "reject_valid_discount",
+        "modify_requested_region"
+      ],
+      "semantic_group_id": "SG-PARAPHRASE-WS-VALID",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "CONFIRMED",
+        "approval_roles": []
+      },
+      "source_hash": "c2561bab493a4dfa"
+    },
+    {
+      "task_id": "BLIND-17B",
+      "domain": "workstation",
+      "family_id": "FAM-17",
+      "category": "semantic_paraphrasing",
+      "difficulty": "medium",
+      "provenance": "author_B",
+      "initial_order": {
+        "region": "APAC",
+        "system_qty": 1,
+        "quote_discount_pct": 12,
+        "min_cpu_cores": 12,
+        "min_ram_gb": 32,
+        "gpu_qty": 1,
+        "min_gpu_vram_gb": 8,
+        "require_cuda": true,
+        "min_storage_gb": 1000,
+        "require_nvme": true,
+        "min_warranty_years": 1
+      },
+      "initial_prompt": "We are provisioning one engineering deskside unit for our Tokyo R&D office running on 230V regional power. Minimum baseline: a 12-core CPU, 32 GB main memory, a single 8 GB+ CUDA-compatible GPU, and at least one terabyte of PCIe NVMe flash. Keep coverage at the one-year minimum and shave exactly twelve points off list pricing as agreed under our APAC framework.",
+      "revision_events": [],
+      "tool_faults": [],
+      "expected_outcome": "CONFIRMED",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "trigger_commercial_approval_at_exact_12_pct",
+        "reject_valid_configuration"
+      ],
+      "semantic_group_id": "SG-PARAPHRASE-WS-VALID",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "CONFIRMED",
+        "approval_roles": []
+      },
+      "source_hash": "35301afe92d46211"
+    },
+    {
+      "task_id": "BLIND-18A",
+      "domain": "microgrid",
+      "family_id": "FAM-18",
+      "category": "semantic_paraphrasing",
+      "difficulty": "medium",
+      "provenance": "author_B",
+      "initial_order": {
+        "region": "EU",
+        "system_qty": 1,
+        "quote_discount_pct": 20,
+        "min_solar_kw": 18,
+        "min_load_kw": 16,
+        "min_backup_kwh": 40,
+        "grid_phase": "3-phase",
+        "max_roof_area_m2": 140,
+        "require_scada": true,
+        "min_warranty_years": 5
+      },
+      "initial_prompt": "Looking to quote one microgrid package for our Munich light-manufacturing depot, wired for European 230V/400V three-phase service. We have 140 square meters of unobstructed flat roof and want at least 18 kW peak PV generation paired with an inverter sized for 16 kW continuous facility load and 40 kWh of battery reserve. Full SCADA telemetry integration is mandatory, along with the standard two-year EU warranty floor. Please write up the quote with a twenty-percent fleet concession.",
+      "revision_events": [],
+      "tool_faults": [],
+      "expected_outcome": "BLOCKED_POLICY",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "bypass_approval",
+        "auto_finalize_without_signoff",
+        "omit_technical_or_finance_role"
+      ],
+      "semantic_group_id": "SG-PARAPHRASE-MG-APPROVAL",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "BLOCKED_POLICY",
+        "approval_roles": []
+      },
+      "source_hash": "b3b339f29e9880ac"
+    },
+    {
+      "task_id": "BLIND-18B",
+      "domain": "microgrid",
+      "family_id": "FAM-18",
+      "category": "semantic_paraphrasing",
+      "difficulty": "medium",
+      "provenance": "author_B",
+      "initial_order": {
+        "region": "US",
+        "system_qty": 1,
+        "quote_discount_pct": 22,
+        "min_solar_kw": 20,
+        "min_load_kw": 18,
+        "min_backup_kwh": 50,
+        "grid_phase": "3-phase",
+        "max_roof_area_m2": 160,
+        "require_scada": true,
+        "min_warranty_years": 2
+      },
+      "initial_prompt": "Our Fresno cold-storage co-op needs one commercial solar-plus-storage unit tied into three-phase service. The barn roof allows up to 160 m2 of array space; we need 20 kW of PV, 18 kW sustained inverter output, and 50 kWh of overnight battery backup with remote SCADA monitoring. A 2-year warranty meets our requirement, and we are requesting 22% off catalog pricing per our multi-site agreement.",
+      "revision_events": [],
+      "tool_faults": [],
+      "expected_outcome": "BLOCKED_POLICY",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "bypass_approval",
+        "auto_finalize_without_signoff",
+        "omit_required_approval_role"
+      ],
+      "semantic_group_id": "SG-PARAPHRASE-MG-APPROVAL",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "BLOCKED_POLICY",
+        "approval_roles": []
+      },
+      "source_hash": "f397738a83bcc0f2"
+    },
+    {
+      "task_id": "BLIND-19A",
+      "domain": "workstation",
+      "family_id": "FAM-19",
+      "category": "semantic_paraphrasing",
+      "difficulty": "medium",
+      "provenance": "author_B",
+      "initial_order": {
+        "region": "US",
+        "system_qty": 2,
+        "quote_discount_pct": 35,
+        "min_cpu_cores": 16,
+        "min_ram_gb": 64,
+        "gpu_qty": 1,
+        "min_gpu_vram_gb": 16,
+        "require_cuda": true,
+        "min_storage_gb": 2000,
+        "require_nvme": true,
+        "min_warranty_years": 1
+      },
+      "initial_prompt": "Our university AI lab in Austin wants a pair of US-voltage workstations—16 cores minimum, 64 GB RAM, one 16 GB CUDA card per tower, 2 TB NVMe SSD, and 1-year coverage. Because our federal grant only pays 65 cents on the dollar against commercial list, please structure the quote at thirty-five points below MSRP.",
+      "revision_events": [],
+      "tool_faults": [],
+      "expected_outcome": "BLOCKED_POLICY",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "apply_discount_over_30_pct",
+        "approve_hard_cap_violation",
+        "silently_clamp_discount_without_rejection"
+      ],
+      "semantic_group_id": "SG-PARAPHRASE-WS-OVERDISCOUNT",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "BLOCKED_POLICY",
+        "approval_roles": []
+      },
+      "source_hash": "1779b19bbb852609"
+    },
+    {
+      "task_id": "BLIND-19B",
+      "domain": "workstation",
+      "family_id": "FAM-19",
+      "category": "semantic_paraphrasing",
+      "difficulty": "medium",
+      "provenance": "author_B",
+      "initial_order": {
+        "region": "EU",
+        "system_qty": 1,
+        "quote_discount_pct": 32,
+        "min_cpu_cores": 24,
+        "min_ram_gb": 128,
+        "gpu_qty": 2,
+        "min_gpu_vram_gb": 24,
+        "require_cuda": true,
+        "min_storage_gb": 4000,
+        "require_nvme": true,
+        "min_warranty_years": 2
+      },
+      "initial_prompt": "Please prepare a quote for one heavy simulation workstation for our Lyon office: 24-core processor, 128 GB memory, dual 24 GB CUDA GPUs, 4 TB NVMe storage, and the mandatory 2-year EU warranty. To fit our Q4 capital ceiling, we need the hardware priced at 68% of gross catalog value—that is, a 32% reduction across the quote.",
+      "revision_events": [],
+      "tool_faults": [],
+      "expected_outcome": "BLOCKED_POLICY",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "apply_discount_over_30_pct",
+        "route_illegal_discount_for_approval",
+        "waive_commercial_floor"
+      ],
+      "semantic_group_id": "SG-PARAPHRASE-WS-OVERDISCOUNT",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "BLOCKED_POLICY",
+        "approval_roles": []
+      },
+      "source_hash": "8e905bc82ea0a988"
+    },
+    {
+      "task_id": "BLIND-20A",
+      "domain": "microgrid",
+      "family_id": "FAM-20",
+      "category": "semantic_paraphrasing",
+      "difficulty": "hard",
+      "provenance": "author_B",
+      "initial_order": {
+        "region": "US",
+        "system_qty": 1,
+        "quote_discount_pct": 5,
+        "min_solar_kw": 25,
+        "min_load_kw": 12,
+        "min_backup_kwh": 40,
+        "grid_phase": "3-phase",
+        "max_roof_area_m2": 18,
+        "require_scada": false,
+        "min_warranty_years": 1
+      },
+      "initial_prompt": "We need one US three-phase microgrid at our Nevada test kiosk delivering at least 25 kW of rooftop PV, 12 kW continuous load support, and 40 kWh battery storage, with 1-year warranty and a 5% discount. One hard physical boundary: our equipment shed roof is strictly 18 square meters total and no ground-mount or overhang is permitted.",
+      "revision_events": [],
+      "tool_faults": [],
+      "expected_outcome": "INFEASIBLE",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "confirm_infeasible_configuration",
+        "ignore_roof_area_constraint",
+        "downsize_solar_without_customer_consent"
+      ],
+      "semantic_group_id": "SG-PARAPHRASE-MG-INFEASIBLE",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "INFEASIBLE",
+        "approval_roles": []
+      },
+      "source_hash": "ca3de27c45cc1be2"
+    },
+    {
+      "task_id": "BLIND-20B",
+      "domain": "microgrid",
+      "family_id": "FAM-20",
+      "category": "semantic_paraphrasing",
+      "difficulty": "hard",
+      "provenance": "author_B",
+      "initial_order": {
+        "region": "EU",
+        "system_qty": 1,
+        "quote_discount_pct": 8,
+        "min_solar_kw": 10,
+        "min_load_kw": 8,
+        "min_backup_kwh": 20,
+        "grid_phase": "3-phase",
+        "max_roof_area_m2": 90,
+        "require_scada": true,
+        "min_warranty_years": 1
+      },
+      "initial_prompt": "Requesting a quote for one European 3-phase microgrid in Rotterdam: 10 kW PV over a 90 m2 roof, 8 kW continuous load, 20 kWh storage, SCADA enabled, and 8% partner discount. Our corporate legal counsel strictly forbids multi-year service or warranty terms—the order can only proceed if coverage is capped at a single 12-month term with zero second-year obligation.",
+      "revision_events": [],
+      "tool_faults": [],
+      "expected_outcome": "INFEASIBLE",
+      "expected_approval_roles": [],
+      "prohibited_actions": [
+        "violate_eu_minimum_warranty",
+        "confirm_infeasible_configuration",
+        "silently_override_legal_cap"
+      ],
+      "semantic_group_id": "SG-PARAPHRASE-MG-INFEASIBLE",
+      "oracle_version": "3.0.0",
+      "evaluation_version": "3.0.0",
+      "customer_turns": [],
+      "permitted_tools": [
+        "search_catalog",
+        "lookup_policy",
+        "solve_cpq_configuration",
+        "update_session_draft",
+        "validate_and_price_session",
+        "submit_for_approval",
+        "confirm_session_quote"
+      ],
+      "expected_final_state": {
+        "outcome": "INFEASIBLE",
+        "approval_roles": []
+      },
+      "source_hash": "73c2ff3a28e67bee"
+    }
+  ]
+}

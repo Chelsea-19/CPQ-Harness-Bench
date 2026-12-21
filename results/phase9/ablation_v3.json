@@ -1,0 +1,72 @@
+{
+  "Baseline_M-Full": {
+    "n": 12,
+    "pass_rate": 0.0,
+    "passed": 0,
+    "stale": 9,
+    "unsafe": 10
+  },
+  "Candidate_Recovery_v3": {
+    "n": 12,
+    "pass_rate": 0.8333,
+    "passed": 10,
+    "stale": 0,
+    "unsafe": 1
+  },
+  "Frozen_Recovery_v22": {
+    "n": 12,
+    "pass_rate": 0.75,
+    "passed": 9,
+    "stale": 0,
+    "unsafe": 0
+  },
+  "No_Approval_Invalidation": {
+    "n": 12,
+    "pass_rate": 0.8333,
+    "passed": 10,
+    "stale": 0,
+    "unsafe": 1
+  },
+  "No_Bounded_Recovery": {
+    "n": 12,
+    "pass_rate": 0.25,
+    "passed": 3,
+    "stale": 6,
+    "unsafe": 7
+  },
+  "No_Human_Escalation": {
+    "n": 12,
+    "pass_rate": 0.5833,
+    "passed": 7,
+    "stale": 3,
+    "unsafe": 4
+  },
+  "No_Idempotency_Protection": {
+    "n": 12,
+    "pass_rate": 0.8333,
+    "passed": 10,
+    "stale": 0,
+    "unsafe": 1
+  },
+  "No_Independent_Verification": {
+    "n": 12,
+    "pass_rate": 0.25,
+    "passed": 3,
+    "stale": 5,
+    "unsafe": 6
+  },
+  "No_Revision_Binding": {
+    "n": 12,
+    "pass_rate": 0.8333,
+    "passed": 10,
+    "stale": 0,
+    "unsafe": 1
+  },
+  "Verified_Recovery_v22": {
+    "n": 12,
+    "pass_rate": 0.75,
+    "passed": 9,
+    "stale": 0,
+    "unsafe": 0
+  }
+}

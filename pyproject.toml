@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cpq-harness-bench"
-version = "2.2.0"
+version = "3.0.0"
 description = "Open-source multi-domain benchmark and Governed Neuro-Symbolic Harness for enterprise Configure-Price-Quote (CPQ) LLM agents."
 readme = "README.md"
 license = { file = "LICENSE" }
@@ -39,6 +39,8 @@ cloud = ["google-auth>=2.25"]
 dev = [
     "pytest>=8.0",
     "ruff>=0.4",
+    "openai>=1.0",
+    "hypothesis>=6.0",
 ]
 
 [project.scripts]

@@ -30,13 +30,23 @@ jobs:
           python -m pip install --upgrade pip
           pip install -e ".[dev,demo]"
 
-      - name: Run full deterministic unit, cross-domain, and v2 test suite
+      - name: Run Ruff lint check on Phase 9 modules
+        run: python -m ruff check --select F eval/report9.py eval/ablation_v3.py eval/recovery_metrics_v3.py eval/statistical_analysis_v3.py eval/provider_registry.py eval/provider_conformance.py scripts/generate_figures_v3.py scripts/publish_phase9.py
+
+      - name: Build wheel and source distribution
+        run: |
+          pip install build
+          python -m build
+
+      - name: Run full deterministic unit, cross-domain, v2, and v3 test suite
         run: python -m pytest -v
 
       - name: Verify dataset hashes, protocol manifests, CLI, and artifact reproducibility
         run: |
           cpq-bench verify-data
           cpq-bench validate-protocol
+          cpq-bench doctor
+          cpq-bench ablation
           cpq-bench quickstart
           cpq-bench artifacts --check-only
           python -m eval.report3
@@ -48,3 +58,5 @@ jobs:
           python -m examples.recover_order
           python -m eval.recovery_stress --check
           python -m scripts.publish_phase8 --check
+          python -m eval.report9 --check
+          python -m scripts.publish_phase9 --check

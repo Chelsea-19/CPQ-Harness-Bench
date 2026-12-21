@@ -1,0 +1,10 @@
+{
+  "frozen": true,
+  "public_tasks": 40,
+  "hidden_tasks": 20,
+  "providers": [
+    "gemini",
+    "deepseek",
+    "openai"
+  ]
+}

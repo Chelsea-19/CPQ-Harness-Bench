@@ -1,0 +1,12 @@
+{
+  "hard_cap_usd": 8.00,
+  "preferred_range_usd": [4.00, 6.50],
+  "thresholds_usd": {
+    "pause_exploratory": 5.50,
+    "stop_repeats": 6.50,
+    "essential_only": 7.25,
+    "stop_new_requests": 7.50,
+    "hard_cap": 8.00
+  },
+  "ledger": "SQLite WAL (BEGIN IMMEDIATE) + append-only JSONL"
+}

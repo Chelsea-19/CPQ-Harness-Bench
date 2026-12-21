@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CPQ-Harness-Bench v3.0 — Phase 9 Cross-Model Generalization</title>
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --fg: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; --ok: #22c55e; --bad: #ef4444; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.5; }
+    header { padding: 1.5rem 2rem; border-bottom: 1px solid #334155; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; }
+    nav a { color: var(--accent); text-decoration: none; margin-right: 1rem; font-weight: 600; }
+    main { max-width: 1120px; margin: 0 auto; padding: 1.5rem; display: grid; gap: 1.5rem; }
+    .card { background: var(--card); border-radius: 10px; padding: 1.25rem; border: 1px solid #334155; }
+    .controls { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
+    select { background: var(--bg); color: var(--fg); border: 1px solid #475569; padding: 0.45rem 0.75rem; border-radius: 6px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th, td { text-align: left; padding: 0.55rem 0.75rem; border-bottom: 1px solid #334155; }
+    .badge-ok { color: var(--ok); font-weight: 700; }
+    .badge-bad { color: var(--bad); font-weight: 700; }
+    .muted { color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1 style="margin:0;font-size:1.4rem;">CPQ-Harness-Bench v3.0 — Independent Blind Generalization</h1>
+      <div class="muted">Zero API keys • Sanitized Public-40 + Aggregate Summaries • No Hidden Tasks Exposed</div>
+    </div>
+    <nav>
+      <a href="index.html">Overview</a>
+      <a href="recovery.html">Recovery Lab (v2.2)</a>
+      <a href="generalization.html">Phase 9 Generalization (v3.0)</a>
+    </nav>
+  </header>
+  <main>
+    <section class="card">
+      <div class="controls">
+        <label>Provider:
+          <select id="providerSelect">
+            <option value="gemini">Gemini 3.5 Flash-Lite</option>
+            <option value="deepseek">DeepSeek Flash (Non-thinking)</option>
+            <option value="openai">GPT-5.4 mini (ModelGo)</option>
+          </select>
+        </label>
+        <label>Split:
+          <select id="splitSelect">
+            <option value="combined_60">Combined 60 (Aggregates)</option>
+            <option value="public_40">Public 40</option>
+            <option value="hidden_20">Hidden 20 (Aggregates Only)</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 style="margin-top:0;">Cross-Model Recovery vs. Regression Leaderboard (Maintainer Results)</h2>
+      <p class="muted">External community submissions: <strong>None yet</strong> (see <code>docs/RESULT_SUBMISSION.md</code>).</p>
+      <div style="overflow-x:auto;">
+        <table id="leaderboardTable">
+          <thead>
+            <tr><th>Arm</th><th>TSR</th><th>95% Wilson CI</th><th>Recovery Rate</th><th>Regression Rate</th><th>Net Gain</th><th>McNemar p</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 style="margin-top:0;">Public Blind-40 Case Explorer</h2>
+      <div style="overflow-x:auto;">
+        <table id="casesTable">
+          <thead>
+            <tr><th>Task ID</th><th>Category</th><th>Expected</th><th>M-Full</th><th>Frozen v2.2</th><th>Verified v2.2</th><th>Candidate v3</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="phase9.js"></script>
+</body>
+</html>

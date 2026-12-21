@@ -1,0 +1,27 @@
+{
+  "version": "3.0.0",
+  "providers": {
+    "gemini": {
+      "model_id": "gemini-3.5-flash-lite",
+      "endpoint": "Vertex AI global",
+      "reasoning_mode": "minimal",
+      "temperature": 0.2,
+      "max_tool_calls_per_turn": 10
+    },
+    "deepseek": {
+      "model_id": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com",
+      "reasoning_mode": "disabled",
+      "temperature": 0.2,
+      "max_tool_calls_per_turn": 10
+    },
+    "openai": {
+      "model_id": "gpt-5.4-mini-2026-03-17",
+      "fallback_models": ["gpt-5.4-mini", "gpt-5-mini", "gpt-4o-mini"],
+      "endpoint": "https://api.modelgo.ai/v1",
+      "reasoning_mode": "none",
+      "temperature": 0.2,
+      "max_tool_calls_per_turn": 10
+    }
+  }
+}
