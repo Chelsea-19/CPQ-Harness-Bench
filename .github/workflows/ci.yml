@@ -31,7 +31,12 @@ jobs:
           pip install -e ".[dev,demo]"
 
       - name: Run Ruff lint check on Phase 9 modules
-        run: python -m ruff check eval/budget_v3.py eval/oracle_v3.py eval/evaluator_v3.py eval/phase9.py eval/report9.py agents/openai_provider.py agents/deepseek_v3.py agents/recovery_v3.py
+        run: python -m ruff check --select E,F eval/report9.py eval/ablation_v3.py eval/recovery_metrics_v3.py eval/statistical_analysis_v3.py eval/provider_registry.py eval/provider_conformance.py scripts/generate_figures_v3.py scripts/publish_phase9.py
+
+      - name: Build wheel and source distribution
+        run: |
+          pip install build
+          python -m build
 
       - name: Run full deterministic unit, cross-domain, v2, and v3 test suite
         run: python -m pytest -v

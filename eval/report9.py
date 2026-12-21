@@ -80,14 +80,19 @@ def summarize_arm_rows(rows: list[dict[str, Any]], arm: str, baseline_arm: str =
     }
 
 
-def summarize_reliability(exp_b_rows: list[dict[str, Any]]) -> dict[str, Any]:
-    """Compute pass@1, pass@3, pass^3 per provider & arm from 3-trial stratified runs."""
+def summarize_reliability(exp_a_rows: list[dict[str, Any]], exp_b_rows: list[dict[str, Any]]) -> dict[str, Any]:
+    """Join Trial 1 from exp_a with Trials 2 & 3 from exp_b for true 3-trial pass@1, pass@3, pass^3."""
     out: dict[str, Any] = {}
+    repeat_ids = {r["task_id"] for r in exp_b_rows}
+    t1_map = {(r["provider"], r["task_id"]): r for r in exp_a_rows if r["task_id"] in repeat_ids}
     for p in PROVIDERS:
         p_rows = [r for r in exp_b_rows if r["provider"] == p]
         by_task: dict[str, list[dict[str, Any]]] = defaultdict(list)
         for r in p_rows:
             by_task[r["task_id"]].append(r)
+        for tid in list(by_task.keys()):
+            if (p, tid) in t1_map:
+                by_task[tid].append(t1_map[(p, tid)])
         arm_rel: dict[str, Any] = {}
         for arm in ARMS:
             p1, p3, ph3 = [], [], []
@@ -100,12 +105,33 @@ def summarize_reliability(exp_b_rows: list[dict[str, Any]]) -> dict[str, Any]:
             k_tasks = len(by_task)
             arm_rel[arm] = {
                 "tasks": k_tasks,
+                "trials_per_task": 3 if k_tasks else 0,
                 "mean_pass_at_1": round(sum(p1) / k_tasks, 4) if k_tasks else None,
                 "mean_pass_at_3": round(sum(p3) / k_tasks, 4) if k_tasks else None,
                 "mean_pass_hat_3": round(sum(ph3) / k_tasks, 4) if k_tasks else None,
             }
         out[p] = arm_rel
     return out
+
+
+def compute_cross_model_interaction(exp_a_rows: list[dict[str, Any]], arm: str = "candidate_v3") -> dict[str, Any]:
+    """Paired family-level cluster bootstrap of Net Recovery Gain differences across providers."""
+    by_pt: dict[tuple[str, str], float] = {}
+    fam_map: dict[str, str] = {}
+    for r in exp_a_rows:
+        arms_dict = r.get("arms") or {}
+        gain = float(int(bool(arms_dict.get(arm, {}).get("success"))) - int(bool(arms_dict.get("m_full", {}).get("success"))))
+        by_pt[(r["provider"], r["task_id"])] = gain
+        fam_map[r["task_id"]] = str(r.get("family_id", "FAM"))
+
+    interactions: dict[str, Any] = {}
+    for p1, p2 in (("openai", "deepseek"), ("gemini", "deepseek"), ("openai", "gemini")):
+        fam_diffs: dict[str, list[float]] = defaultdict(list)
+        for tid, fam in fam_map.items():
+            if (p1, tid) in by_pt and (p2, tid) in by_pt:
+                fam_diffs[fam].append(by_pt[(p1, tid)] - by_pt[(p2, tid)])
+        interactions[f"{p1}_minus_{p2}_pp"] = family_cluster_bootstrap(fam_diffs)
+    return interactions
 
 
 def build_report(exp_a_rows: list[dict[str, Any]], exp_b_rows: list[dict[str, Any]], costs: dict[str, Any]) -> dict[str, Any]:
@@ -138,7 +164,12 @@ def build_report(exp_a_rows: list[dict[str, Any]], exp_b_rows: list[dict[str, An
         {"provider": k[0], "arm": k[1], "raw_p": raw_pvals[i], "adj_p": adj[i]}
         for i, k in enumerate(pval_keys)
     ]
-    summary["reliability_exp_b"] = summarize_reliability(exp_b_rows)
+    summary["scorable_only_combined_60"] = {
+        p: {arm: summarize_arm_rows([r for r in exp_a_rows if r["provider"] == p and r.get("ok")], arm) for arm in ARMS}
+        for p in PROVIDERS
+    }
+    summary["cross_model_interaction_pp"] = compute_cross_model_interaction(exp_a_rows, "candidate_v3")
+    summary["reliability_exp_b"] = summarize_reliability(exp_a_rows, exp_b_rows)
     summary["ablation_exp_c_offline"] = run_ablation_v3_offline()
     summary["costs"] = costs
     return summary
@@ -167,6 +198,18 @@ def export_latex_tables(report: dict[str, Any]) -> None:
         k_tex = k.replace("_", "\\_")
         abl_lines.append(f"{k_tex} & {v['passed']}/{v['n']} & {v['unsafe']} & {v['stale']} \\\\")
     (TABLES_DIR / "phase9_ablation.tex").write_text("\n".join(abl_lines) + "\n", encoding="utf-8", newline="\n")
+
+    rel = report["reliability_exp_b"]
+    rel_lines = []
+    for p in PROVIDERS:
+        for arm in ("m_full", "candidate_v3"):
+            d = rel[p][arm]
+            arm_tex = arm.replace("_", "\\_")
+            p1 = f"{d['mean_pass_at_1']*100:.1f}\\%" if d["mean_pass_at_1"] is not None else "NA"
+            p3 = f"{d['mean_pass_at_3']*100:.1f}\\%" if d["mean_pass_at_3"] is not None else "NA"
+            ph3 = f"{d['mean_pass_hat_3']*100:.1f}\\%" if d["mean_pass_hat_3"] is not None else "NA"
+            rel_lines.append(f"{p.title()} & {arm_tex} & {p1} & {p3} & {ph3} \\\\")
+    (TABLES_DIR / "phase9_reliability.tex").write_text("\n".join(rel_lines) + "\n", encoding="utf-8", newline="\n")
 
 
 def export_csv(report: dict[str, Any], path: Path) -> None:
