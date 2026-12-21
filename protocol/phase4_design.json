@@ -1,0 +1,38 @@
+{
+  "budget_limits_usd": {
+    "hard_stop": 2.8,
+    "max_cap": 3.0,
+    "soft_stop": 2.5
+  },
+  "max_tokens": 1200,
+  "max_tool_calls_per_turn": 10,
+  "model": "deepseek-flash",
+  "primary_endpoint": "fresh task_success paired complete-pair exact McNemar + attempted sensitivity",
+  "protocol_version": "phase4-v1.0",
+  "retry_policy": "Up to 5 retries with exponential backoff on HTTP 429/5xx/network errors; malformed responses preserved as ok=False.",
+  "secondary_endpoints": [
+    "original",
+    "repeat (3-run consistency, pass^3)",
+    "domains (workstation, microgrid)",
+    "v2_revision_metrics"
+  ],
+  "seed": 42,
+  "sha256": {
+    "agents/deepseek.py": "7d97cd7f5a1f161b245d44d31da2b26a6f9caa942743e7bd3ca15b7cd69169b3",
+    "agents/tools.py": "b9a50aaf7dad8f8ddf3f5b1b14bdd861feb2f96265a4136c5e7d9b3b3dffbcc6",
+    "agents/variants.py": "148dd7c36264623252912ca1bcd9d07cb04b7e7d9d947e49aec12288981acf83",
+    "data/SHA256.json": "0dba60209d1e75a4b3ebbb9879ed3c592a3fe9ce18865c2c69042a34770fec5f",
+    "eval/budget_manager.py": "4f7884b06410c8d141a55d19ee7f92df003f61eaf980a3e2fefda5164a3a672e",
+    "eval/evaluator.py": "44490e32fb3901fd184428364cfa1ece08f3a80fe2c24547e88712e1858558eb",
+    "eval/evaluator_v2.py": "0b086c57d68b62f745364c7e68892be04c92346ebd86429c2d0ba06e9e7664d6",
+    "eval/phase4.py": "2f427b3df72663cd1186f38837977cd26ad190b3106a2e5a32d554849517ed49",
+    "protocol/fresh.json": "c5a506ce31446bc2ab7d8e190f930c84f266399840ea68b1ac0240de3bb9a4b7",
+    "protocol/phase4_pilot.json": "d1eb0f6d531ab36a724fadd421565108f4bacbed515149c0a00f5b98521d6d1e"
+  },
+  "temperature": 0.2,
+  "thinking_mode": "disabled",
+  "variants": [
+    "B2-Hardened",
+    "M-Full"
+  ]
+}

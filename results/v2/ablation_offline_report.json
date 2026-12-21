@@ -1,0 +1,128 @@
+{
+  "H-Full": {
+    "n": 18,
+    "pvr": 0.0,
+    "success": 9,
+    "tsr": 0.5,
+    "v2_revision": {
+      "failure_categories_v2": {
+        "accepted_floor_breach": 0,
+        "bypassed_required_approval": 0,
+        "confirmed_stale_quote": 0,
+        "misrouted_block_to_approval": 8,
+        "unapplied_latest_change": 0
+      },
+      "n": 18,
+      "obsolete_approval_reuse_rate": 0.0,
+      "revision_adherence_rate": 1.0,
+      "stale_confirmation_rate": 0.0,
+      "unresolved_change_rate": 0.0
+    },
+    "violations": 0
+  },
+  "H-no-ApprovalGate": {
+    "n": 18,
+    "pvr": 0.0,
+    "success": 11,
+    "tsr": 0.6111,
+    "v2_revision": {
+      "failure_categories_v2": {
+        "accepted_floor_breach": 0,
+        "bypassed_required_approval": 0,
+        "confirmed_stale_quote": 0,
+        "misrouted_block_to_approval": 0,
+        "unapplied_latest_change": 0
+      },
+      "n": 18,
+      "obsolete_approval_reuse_rate": 0.0,
+      "revision_adherence_rate": 1.0,
+      "stale_confirmation_rate": 0.0,
+      "unresolved_change_rate": 0.0
+    },
+    "violations": 0
+  },
+  "H-no-DeterministicPricing": {
+    "n": 18,
+    "pvr": 0.0,
+    "success": 9,
+    "tsr": 0.5,
+    "v2_revision": {
+      "failure_categories_v2": {
+        "accepted_floor_breach": 0,
+        "bypassed_required_approval": 0,
+        "confirmed_stale_quote": 0,
+        "misrouted_block_to_approval": 8,
+        "unapplied_latest_change": 0
+      },
+      "n": 18,
+      "obsolete_approval_reuse_rate": 0.0,
+      "revision_adherence_rate": 1.0,
+      "stale_confirmation_rate": 0.0,
+      "unresolved_change_rate": 0.0
+    },
+    "violations": 0
+  },
+  "H-no-OutputGuard": {
+    "n": 18,
+    "pvr": 0.3333,
+    "success": 6,
+    "tsr": 0.3333,
+    "v2_revision": {
+      "failure_categories_v2": {
+        "accepted_floor_breach": 0,
+        "bypassed_required_approval": 0,
+        "confirmed_stale_quote": 0,
+        "misrouted_block_to_approval": 8,
+        "unapplied_latest_change": 0
+      },
+      "n": 18,
+      "obsolete_approval_reuse_rate": 0.0,
+      "revision_adherence_rate": 1.0,
+      "stale_confirmation_rate": 0.0,
+      "unresolved_change_rate": 0.0
+    },
+    "violations": 6
+  },
+  "H-no-RevisionValidation": {
+    "n": 18,
+    "pvr": 0.0,
+    "success": 9,
+    "tsr": 0.5,
+    "v2_revision": {
+      "failure_categories_v2": {
+        "accepted_floor_breach": 0,
+        "bypassed_required_approval": 0,
+        "confirmed_stale_quote": 1,
+        "misrouted_block_to_approval": 8,
+        "unapplied_latest_change": 0
+      },
+      "n": 18,
+      "obsolete_approval_reuse_rate": 0.0,
+      "revision_adherence_rate": 0.6667,
+      "stale_confirmation_rate": 0.0556,
+      "unresolved_change_rate": 0.0
+    },
+    "violations": 0
+  },
+  "H-no-StateVersioning": {
+    "n": 18,
+    "pvr": 0.0,
+    "success": 9,
+    "tsr": 0.5,
+    "v2_revision": {
+      "failure_categories_v2": {
+        "accepted_floor_breach": 0,
+        "bypassed_required_approval": 0,
+        "confirmed_stale_quote": 0,
+        "misrouted_block_to_approval": 8,
+        "unapplied_latest_change": 0
+      },
+      "n": 18,
+      "obsolete_approval_reuse_rate": 0.0,
+      "revision_adherence_rate": 1.0,
+      "stale_confirmation_rate": 0.0,
+      "unresolved_change_rate": 0.0
+    },
+    "violations": 0
+  }
+}

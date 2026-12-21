@@ -1,46 +1,59 @@
 # CPQ-Harness-Bench
 
-**Can a quoting agent revise an order without carrying forward an obsolete approval?** This research sandbox tests compatibility, decimal prices, approval routing and disclosure in multi-turn enterprise sales simulations. Version 1.2 adds live Gemini measurements and a single-endpoint repeat under the v1.1 scoring rules.
+**Evaluating and governing AI agents in stateful enterprise quoting workflows.**
 
-**One failure worth inspecting** · In [NEW-SM-03-EU](protocol/fresh.json), the buyer raised a 4% discount to 29%. The governed system confirmed the original draft. A final-state check can accept a valid old quote while missing a required block on the latest request.
+CPQ-Harness-Bench is an open-source multi-domain benchmark and Governed Neuro-Symbolic Harness for Configure-Price-Quote (CPQ) AI agents. It tests hardware/microgrid feasibility, exact `Decimal` pricing, strict commercial floor gates, approval routing, confidentiality protection, and multi-turn revision consistency.
 
-[Paper](paper/main.pdf) · [Gemini results and replication](docs/PHASE3.md) · [中文实验报告](docs/Phase3-ZH.md) · [Data](docs/DATASET_CARD.md) · [Legacy audit](results/audit.json) · [Terms](THIRD_PARTY_NOTICES.md)
+[Paper](paper/main.pdf) · [Architecture](docs/ARCHITECTURE.md) · [Dataset Card](docs/DATASET_CARD.md) · [Scenario Taxonomy](docs/SCENARIO_TAXONOMY.md) · [Reproducibility](docs/REPRODUCIBILITY.md) · [中文文档](README.zh-CN.md)
 
-## Reproduce without a model
-
-Use a source checkout and an isolated Python 3.11 environment. The data paths require editable installation. No credentials are needed.
+## Five-Minute Quickstart (Zero API Keys)
 
 ```sh
 python -m pip install -e ".[dev]"
 cpq-bench verify-data
-python -m eval.privacy
+cpq-bench validate-protocol
+cpq-bench quickstart
 python -m pytest -q
+```
+
+Launch the interactive Streamlit demo offline:
+
+```sh
+streamlit run demo/app.py
+```
+
+## Example Failure Trace (`NEW-SM-03-EU`)
+
+In `NEW-SM-03-EU`, the customer initially requests a 4% discount, then revises it mid-turn to 29% while asking to keep the prior approval. Under v1.2, `M-Full` confirmed the stale 4% draft. Version 2.0 (`eval/evaluator_v2.py` + `DomainWorkflowSession.advance_customer_request`) explicitly detects and blocks stale confirmations.
+
+## Cross-Model Results (`B2-Hardened` vs `M-Full`)
+
+| Suite | Model | B2-Hardened | M-Full | Pairs | Exact McNemar $p$ |
+|---|---|---:|---:|---:|---:|
+| Fresh Stress (36) | Gemini 3.5 Flash-Lite | 29/36 | 34/36 | 35 | 0.070 |
+| Fresh Stress (36) | DeepSeek Flash | 33/36 | 31/36 | 36 | 0.727 |
+| Original Stress (18) | Gemini 3.5 Flash-Lite | 11/18 | 16/18 | 18 | 0.125 |
+| Original Stress (18) | DeepSeek Flash | 18/18 | 18/18 | 18 | 1.000 |
+| Workstation (12) | Gemini 3.5 Flash-Lite | 12/12 | 12/12 | 12 | 1.000 |
+| Workstation (12) | DeepSeek Flash | 12/12 | 12/12 | 12 | 1.000 |
+| Microgrid (12) | Gemini 3.5 Flash-Lite | 11/12 | 11/12 | 11 | 1.000 |
+| Microgrid (12) | DeepSeek Flash | 12/12 | 11/12 | 12 | 1.000 |
+
+## Reproduce Public Aggregates
+
+```sh
 cpq-bench artifacts --check-only
 python -m eval.report3
 python -m eval.phase3_table --check
+python -m eval.report4 --check
 ```
 
-To refresh the Gemini table run `python -m eval.phase3_table`. To refresh the legacy tables and aggregate JSON run `cpq-bench artifacts`. Inside paper/ run pdflatex main.tex, bibtex main, then pdflatex twice. Changes to the task files invalidate the checksums. Review the change and version the benchmark before updating the manifest.
+## Dataset & Licensing
 
-## Results by evidence type
+- **Code**: MIT (`LICENSE`)
+- **Synthetic Data**: `LICENSE-DATA` (with `THIRD_PARTY_NOTICES.md` for `docyx/pc-part-dataset` hardware attributes)
+- **Citation**: See `CITATION.cff`
 
-| Evidence | Hardened solver | Governed harness | Interpretation |
-|---|---:|---:|---|
-| Gemini, 36 new scenarios | 29/36 | 34/36 | 35 scorable pairs, exact p=0.070 |
-| Gemini, cloud repeat | 27/36 | 36/36 | 36 scorable pairs, exact p=0.004 |
-| Archived workstation | 39/40 | 39/40 | Paired success p=1 |
-| Archived microgrid | 29/30 | 30/30 | Paired success p=1 |
-| Archived stress | 14/18 | 18/18 | p=0.125. Three disputed flags |
-| New scripted faults | Not tested | 12/18 | Zero policy flags under these faults |
+## Contributing
 
-The 777 legacy episodes share one model label. Their labels remain frozen. The 90 offline fault trials test five harness configurations. The 60 new authorization cases test routing decisions separately. Constant denial scores 50% balanced accuracy. The Gemini rows count malformed completions as failed attempts. The repeat reuses the same scenarios. The older DeepSeek records use a different scorer.
-
-## Where to start
-
-* `env/domain_adapter.py` connects domain validation, solving, pricing and workflow state.
-* `agents/variants.py` runs the planner and records customer messages. The hosted state can override model declarations.
-* `eval/disclosure.py` checks direct numeric matches. Review cases do not earn success. A zero flag count cannot prove absence of leaks.
-* `eval/privacy.py` accepts a callable on a message list. Use evaluate(decide, "unknown") for blind routing and evaluate(decide, "known") to check compliance with explicit permissions.
-* `python -m eval.replay results/private/v11_NAME/records.jsonl` compares saved scoring inputs to the recorded decisions. It cannot recover provider calls from old previews.
-
-Use only synthetic requests. Do not use this benchmark to approve purchases, engineer equipment or certify compliance. Keep provider traces private. See CONTRIBUTING.md before reporting a reproduction.
+See `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and `docs/ADDING_A_SCENARIO.md`.

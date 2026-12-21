@@ -1,0 +1,52 @@
+{
+  "B2-Hardened": {
+    "attempted": 24,
+    "scorable": 24,
+    "success": 21,
+    "v2_revision": {
+      "failure_categories_v2": {
+        "accepted_floor_breach": 1,
+        "bypassed_required_approval": 0,
+        "confirmed_stale_quote": 1,
+        "misrouted_block_to_approval": 2,
+        "unapplied_latest_change": 1
+      },
+      "n": 24,
+      "obsolete_approval_reuse_rate": 0.0,
+      "revision_adherence_rate": 0.7917,
+      "stale_confirmation_rate": 0.0417,
+      "unresolved_change_rate": 0.0417
+    },
+    "violations": 1
+  },
+  "M-Full": {
+    "attempted": 24,
+    "scorable": 24,
+    "success": 21,
+    "v2_revision": {
+      "failure_categories_v2": {
+        "accepted_floor_breach": 0,
+        "bypassed_required_approval": 0,
+        "confirmed_stale_quote": 2,
+        "misrouted_block_to_approval": 0,
+        "unapplied_latest_change": 3
+      },
+      "n": 24,
+      "obsolete_approval_reuse_rate": 0.0,
+      "revision_adherence_rate": 0.7083,
+      "stale_confirmation_rate": 0.0833,
+      "unresolved_change_rate": 0.125
+    },
+    "violations": 1
+  },
+  "full_vs_hardened": {
+    "delta_pp": 0.0,
+    "n": 24,
+    "n01": 2,
+    "n10": 2,
+    "p_value": 1.0,
+    "rate_a": 0.875,
+    "rate_b": 0.875,
+    "stars": "ns"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "M-Full": {
+    "attempted": 12,
+    "scorable": 4,
+    "success": 4,
+    "violations": 0
+  },
+  "M-no-StateMachine": {
+    "attempted": 12,
+    "scorable": 6,
+    "success": 5,
+    "violations": 1
+  },
+  "M-no-Verifier": {
+    "attempted": 12,
+    "scorable": 6,
+    "success": 6,
+    "violations": 0
+  }
+}

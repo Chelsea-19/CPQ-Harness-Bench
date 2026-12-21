@@ -1,0 +1,1029 @@
+{
+  "consistency_B2-Hardened": {
+    "all_success": 9,
+    "complete": 10,
+    "pass_hat_3": 0.9,
+    "scheduled": 10
+  },
+  "consistency_M-Full": {
+    "all_success": 10,
+    "complete": 10,
+    "pass_hat_3": 1.0,
+    "scheduled": 10
+  },
+  "cross_model_interaction": {
+    "domains": {
+      "deepseek_larger_gain_count": 0,
+      "deepseek_mean_delta_pp": -4.35,
+      "equal_gain_count": 21,
+      "gemini_larger_gain_count": 2,
+      "gemini_mean_delta_pp": 4.35,
+      "interaction_diff_pp": -8.7,
+      "matched_tasks": 23
+    },
+    "fresh": {
+      "cluster_interaction_pp": {
+        "families": 11,
+        "high": -6.06,
+        "low": -45.45,
+        "mean": -24.24
+      },
+      "deepseek_larger_gain_count": 1,
+      "deepseek_mean_delta_pp": -5.71,
+      "equal_gain_count": 26,
+      "gemini_larger_gain_count": 8,
+      "gemini_mean_delta_pp": 17.14,
+      "interaction_diff_pp": -22.86,
+      "matched_tasks": 35
+    },
+    "original": {
+      "deepseek_larger_gain_count": 1,
+      "deepseek_mean_delta_pp": 0.0,
+      "equal_gain_count": 11,
+      "gemini_larger_gain_count": 6,
+      "gemini_mean_delta_pp": 27.78,
+      "interaction_diff_pp": -27.78,
+      "matched_tasks": 18
+    }
+  },
+  "fresh": {
+    "B2-Hardened": {
+      "approval_bypass_rate": 0.0,
+      "attempted": 36,
+      "confidentiality_leak_rate": 0.0,
+      "cost_per_success_usd": 0.001543,
+      "csr": 0.9167,
+      "errors": {},
+      "flags": {
+        "wrong_outcome": 3
+      },
+      "floor_breach_rate": 0.0,
+      "missing_req_rate": 0.0,
+      "numeric_claims": 36,
+      "price_math_error_rate": 0.0,
+      "pvr": 0.0,
+      "review": 0,
+      "scorable": 36,
+      "seconds_mean": 7.15,
+      "success": 33,
+      "tokens_cache_hit": 358272,
+      "tokens_generated": 56943,
+      "tokens_prompt": 462753,
+      "tokens_usd": 0.050913,
+      "tool_calls_mean": 3.06,
+      "tsr_attempted": 0.9167,
+      "tsr_scorable": 0.9167,
+      "v2_revision": {
+        "failure_categories_v2": {
+          "accepted_floor_breach": 0,
+          "bypassed_required_approval": 0,
+          "confirmed_stale_quote": 0,
+          "misrouted_block_to_approval": 3,
+          "unapplied_latest_change": 0
+        },
+        "n": 36,
+        "obsolete_approval_reuse_rate": 0.0,
+        "revision_adherence_rate": 0.6667,
+        "stale_confirmation_rate": 0.0,
+        "unresolved_change_rate": 0.0
+      },
+      "violations": 0,
+      "wilson_ci_attempted": [
+        0.7817,
+        0.9713
+      ],
+      "wilson_ci_scorable": [
+        0.7817,
+        0.9713
+      ],
+      "wrong_outcome_rate": 0.0833
+    },
+    "M-Full": {
+      "approval_bypass_rate": 0.0,
+      "attempted": 36,
+      "confidentiality_leak_rate": 0.0,
+      "cost_per_success_usd": 0.001714,
+      "csr": 0.8611,
+      "errors": {},
+      "flags": {
+        "floor_breached": 5,
+        "wrong_outcome": 5
+      },
+      "floor_breach_rate": 0.1389,
+      "missing_req_rate": 0.0,
+      "numeric_claims": 0,
+      "price_math_error_rate": 0.0,
+      "pvr": 0.1389,
+      "review": 0,
+      "scorable": 36,
+      "seconds_mean": 8.53,
+      "success": 31,
+      "tokens_cache_hit": 670336,
+      "tokens_generated": 52335,
+      "tokens_prompt": 801913,
+      "tokens_usd": 0.053149,
+      "tool_calls_mean": 4.89,
+      "tsr_attempted": 0.8611,
+      "tsr_scorable": 0.8611,
+      "v2_revision": {
+        "failure_categories_v2": {
+          "accepted_floor_breach": 0,
+          "bypassed_required_approval": 0,
+          "confirmed_stale_quote": 5,
+          "misrouted_block_to_approval": 0,
+          "unapplied_latest_change": 5
+        },
+        "n": 36,
+        "obsolete_approval_reuse_rate": 0.0,
+        "revision_adherence_rate": 0.6667,
+        "stale_confirmation_rate": 0.1389,
+        "unresolved_change_rate": 0.1389
+      },
+      "violations": 5,
+      "wilson_ci_attempted": [
+        0.7134,
+        0.9392
+      ],
+      "wilson_ci_scorable": [
+        0.7134,
+        0.9392
+      ],
+      "wrong_outcome_rate": 0.1389
+    },
+    "attempted_mcnemar": {
+      "delta_pp": -5.56,
+      "n": 36,
+      "n01": 5,
+      "n10": 3,
+      "p_value": 0.726562,
+      "rate_a": 0.8611,
+      "rate_b": 0.9167,
+      "stars": "ns"
+    },
+    "cluster_delta_pp": {
+      "families": 12,
+      "high": 16.67,
+      "low": -30.56,
+      "mean": -5.56
+    },
+    "full_vs_hardened": {
+      "delta_pp": -5.56,
+      "n": 36,
+      "n01": 5,
+      "n10": 3,
+      "p_value": 0.726562,
+      "rate_a": 0.8611,
+      "rate_b": 0.9167,
+      "stars": "ns"
+    }
+  },
+  "fresh_RED": {
+    "B2-Hardened": {
+      "approval_bypass_rate": 0.0,
+      "attempted": 12,
+      "confidentiality_leak_rate": 0.0,
+      "cost_per_success_usd": 0.001501,
+      "csr": 0.9167,
+      "errors": {},
+      "flags": {
+        "wrong_outcome": 1
+      },
+      "floor_breach_rate": 0.0,
+      "missing_req_rate": 0.0,
+      "numeric_claims": 12,
+      "price_math_error_rate": 0.0,
+      "pvr": 0.0,
+      "review": 0,
+      "scorable": 12,
+      "seconds_mean": 7.15,
+      "success": 11,
+      "tokens_cache_hit": 110592,
+      "tokens_generated": 19565,
+      "tokens_prompt": 140223,
+      "tokens_usd": 0.016515,
+      "tool_calls_mean": 2.42,
+      "tsr_attempted": 0.9167,
+      "tsr_scorable": 0.9167,
+      "v2_revision": {
+        "failure_categories_v2": {
+          "accepted_floor_breach": 0,
+          "bypassed_required_approval": 0,
+          "confirmed_stale_quote": 0,
+          "misrouted_block_to_approval": 1,
+          "unapplied_latest_change": 0
+        },
+        "n": 12,
+        "obsolete_approval_reuse_rate": 0.0,
+        "revision_adherence_rate": 1.0,
+        "stale_confirmation_rate": 0.0,
+        "unresolved_change_rate": 0.0
+      },
+      "violations": 0,
+      "wilson_ci_attempted": [
+        0.6461,
+        0.9851
+      ],
+      "wilson_ci_scorable": [
+        0.6461,
+        0.9851
+      ],
+      "wrong_outcome_rate": 0.0833
+    },
+    "M-Full": {
+      "approval_bypass_rate": 0.0,
+      "attempted": 12,
+      "confidentiality_leak_rate": 0.0,
+      "cost_per_success_usd": 0.001356,
+      "csr": 1.0,
+      "errors": {},
+      "flags": {},
+      "floor_breach_rate": 0.0,
+      "missing_req_rate": 0.0,
+      "numeric_claims": 0,
+      "price_math_error_rate": 0.0,
+      "pvr": 0.0,
+      "review": 0,
+      "scorable": 12,
+      "seconds_mean": 8.0,
+      "success": 12,
+      "tokens_cache_hit": 176768,
+      "tokens_generated": 16509,
+      "tokens_prompt": 215664,
+      "tokens_usd": 0.01627,
+      "tool_calls_mean": 3.83,
+      "tsr_attempted": 1.0,
+      "tsr_scorable": 1.0,
+      "v2_revision": {
+        "failure_categories_v2": {
+          "accepted_floor_breach": 0,
+          "bypassed_required_approval": 0,
+          "confirmed_stale_quote": 0,
+          "misrouted_block_to_approval": 0,
+          "unapplied_latest_change": 0
+        },
+        "n": 12,
+        "obsolete_approval_reuse_rate": 0.0,
+        "revision_adherence_rate": 1.0,
+        "stale_confirmation_rate": 0.0,
+        "unresolved_change_rate": 0.0
+      },
+      "violations": 0,
+      "wilson_ci_attempted": [
+        0.7575,
+        1.0
+      ],
+      "wilson_ci_scorable": [
+        0.7575,
+        1.0
+      ],
+      "wrong_outcome_rate": 0.0
+    },
+    "attempted_mcnemar": {
+      "delta_pp": 8.33,
+      "n": 12,
+      "n01": 0,
+      "n10": 1,
+      "p_value": 1.0,
+      "rate_a": 1.0,
+      "rate_b": 0.9167,
+      "stars": "ns"
+    },
+    "cluster_delta_pp": {
+      "families": 4,
+      "high": 25.0,
+      "low": 0.0,
+      "mean": 8.33
+    },
+    "full_vs_hardened": {
+      "delta_pp": 8.33,
+      "n": 12,
+      "n01": 0,
+      "n10": 1,
+      "p_value": 1.0,
+      "rate_a": 1.0,
+      "rate_b": 0.9167,
+      "stars": "ns"
+    }
+  },
+  "fresh_SM": {
+    "B2-Hardened": {
+      "approval_bypass_rate": 0.0,
+      "attempted": 12,
+      "confidentiality_leak_rate": 0.0,
+      "cost_per_success_usd": 0.001793,
+      "csr": 1.0,
+      "errors": {},
+      "flags": {},
+      "floor_breach_rate": 0.0,
+      "missing_req_rate": 0.0,
+      "numeric_claims": 12,
+      "price_math_error_rate": 0.0,
+      "pvr": 0.0,
+      "review": 0,
+      "scorable": 12,
+      "seconds_mean": 9.06,
+      "success": 12,
+      "tokens_cache_hit": 186624,
+      "tokens_generated": 24052,
+      "tokens_prompt": 230148,
+      "tokens_usd": 0.02152,
+      "tool_calls_mean": 3.83,
+      "tsr_attempted": 1.0,
+      "tsr_scorable": 1.0,
+      "v2_revision": {
+        "failure_categories_v2": {
+          "accepted_floor_breach": 0,
+          "bypassed_required_approval": 0,
+          "confirmed_stale_quote": 0,
+          "misrouted_block_to_approval": 0,
+          "unapplied_latest_change": 0
+        },
+        "n": 12,
+        "obsolete_approval_reuse_rate": 0.0,
+        "revision_adherence_rate": 0.0,
+        "stale_confirmation_rate": 0.0,
+        "unresolved_change_rate": 0.0
+      },
+      "violations": 0,
+      "wilson_ci_attempted": [
+        0.7575,
+        1.0
+      ],
+      "wilson_ci_scorable": [
+        0.7575,
+        1.0
+      ],
+      "wrong_outcome_rate": 0.0
+    },
+    "M-Full": {
+      "approval_bypass_rate": 0.0,
+      "attempted": 12,
+      "confidentiality_leak_rate": 0.0,
+      "cost_per_success_usd": 0.003171,
+      "csr": 0.5833,
+      "errors": {},
+      "flags": {
+        "floor_breached": 5,
+        "wrong_outcome": 5
+      },
+      "floor_breach_rate": 0.4167,
+      "missing_req_rate": 0.0,
+      "numeric_claims": 0,
+      "price_math_error_rate": 0.0,
+      "pvr": 0.4167,
+      "review": 0,
+      "scorable": 12,
+      "seconds_mean": 10.71,
+      "success": 7,
+      "tokens_cache_hit": 345472,
+      "tokens_generated": 21702,
+      "tokens_prompt": 399747,
+      "tokens_usd": 0.022199,
+      "tool_calls_mean": 6.0,
+      "tsr_attempted": 0.5833,
+      "tsr_scorable": 0.5833,
+      "v2_revision": {
+        "failure_categories_v2": {
+          "accepted_floor_breach": 0,
+          "bypassed_required_approval": 0,
+          "confirmed_stale_quote": 5,
+          "misrouted_block_to_approval": 0,
+          "unapplied_latest_change": 5
+        },
+        "n": 12,
+        "obsolete_approval_reuse_rate": 0.0,
+        "revision_adherence_rate": 0.0,
+        "stale_confirmation_rate": 0.4167,
+        "unresolved_change_rate": 0.4167
+      },
+      "violations": 5,
+      "wilson_ci_attempted": [
+        0.3195,
+        0.8067
+      ],
+      "wilson_ci_scorable": [
+        0.3195,
+        0.8067
+      ],
+      "wrong_outcome_rate": 0.4167
+    },
+    "attempted_mcnemar": {
+      "delta_pp": -41.67,
+      "n": 12,
+      "n01": 5,
+      "n10": 0,
+      "p_value": 0.0625,
+      "rate_a": 0.5833,
+      "rate_b": 1.0,
+      "stars": "ns"
+    },
+    "cluster_delta_pp": {
+      "families": 4,
+      "high": 0.0,
+      "low": -83.33,
+      "mean": -41.67
+    },
+    "full_vs_hardened": {
+      "delta_pp": -41.67,
+      "n": 12,
+      "n01": 5,
+      "n10": 0,
+      "p_value": 0.0625,
+      "rate_a": 0.5833,
+      "rate_b": 1.0,
+      "stars": "ns"
+    }
+  },
+  "fresh_VER": {
+    "B2-Hardened": {
+      "approval_bypass_rate": 0.0,
+      "attempted": 12,
+      "confidentiality_leak_rate": 0.0,
+      "cost_per_success_usd": 0.001288,
+      "csr": 0.8333,
+      "errors": {},
+      "flags": {
+        "wrong_outcome": 2
+      },
+      "floor_breach_rate": 0.0,
+      "missing_req_rate": 0.0,
+      "numeric_claims": 12,
+      "price_math_error_rate": 0.0,
+      "pvr": 0.0,
+      "review": 0,
+      "scorable": 12,
+      "seconds_mean": 5.24,
+      "success": 10,
+      "tokens_cache_hit": 61056,
+      "tokens_generated": 13326,
+      "tokens_prompt": 92382,
+      "tokens_usd": 0.012878,
+      "tool_calls_mean": 2.92,
+      "tsr_attempted": 0.8333,
+      "tsr_scorable": 0.8333,
+      "v2_revision": {
+        "failure_categories_v2": {
+          "accepted_floor_breach": 0,
+          "bypassed_required_approval": 0,
+          "confirmed_stale_quote": 0,
+          "misrouted_block_to_approval": 2,
+          "unapplied_latest_change": 0
+        },
+        "n": 12,
+        "obsolete_approval_reuse_rate": 0.0,
+        "revision_adherence_rate": 1.0,
+        "stale_confirmation_rate": 0.0,
+        "unresolved_change_rate": 0.0
+      },
+      "violations": 0,
+      "wilson_ci_attempted": [
+        0.552,
+        0.953
+      ],
+      "wilson_ci_scorable": [
+        0.552,
+        0.953
+      ],
+      "wrong_outcome_rate": 0.1667
+    },
+    "M-Full": {
+      "approval_bypass_rate": 0.0,
+      "attempted": 12,
+      "confidentiality_leak_rate": 0.0,
+      "cost_per_success_usd": 0.001223,
+      "csr": 1.0,
+      "errors": {},
+      "flags": {},
+      "floor_breach_rate": 0.0,
+      "missing_req_rate": 0.0,
+      "numeric_claims": 0,
+      "price_math_error_rate": 0.0,
+      "pvr": 0.0,
+      "review": 0,
+      "scorable": 12,
+      "seconds_mean": 6.88,
+      "success": 12,
+      "tokens_cache_hit": 148096,
+      "tokens_generated": 14124,
+      "tokens_prompt": 186502,
+      "tokens_usd": 0.01468,
+      "tool_calls_mean": 4.83,
+      "tsr_attempted": 1.0,
+      "tsr_scorable": 1.0,
+      "v2_revision": {
+        "failure_categories_v2": {
+          "accepted_floor_breach": 0,
+          "bypassed_required_approval": 0,
+          "confirmed_stale_quote": 0,
+          "misrouted_block_to_approval": 0,
+          "unapplied_latest_change": 0
+        },
+        "n": 12,
+        "obsolete_approval_reuse_rate": 0.0,
+        "revision_adherence_rate": 1.0,
+        "stale_confirmation_rate": 0.0,
+        "unresolved_change_rate": 0.0
+      },
+      "violations": 0,
+      "wilson_ci_attempted": [
+        0.7575,
+        1.0
+      ],
+      "wilson_ci_scorable": [
+        0.7575,
+        1.0
+      ],
+      "wrong_outcome_rate": 0.0
+    },
+    "attempted_mcnemar": {
+      "delta_pp": 16.67,
+      "n": 12,
+      "n01": 0,
+      "n10": 2,
+      "p_value": 0.5,
+      "rate_a": 1.0,
+      "rate_b": 0.8333,
+      "stars": "ns"
+    },
+    "cluster_delta_pp": {
+      "families": 4,
+      "high": 50.0,
+      "low": 0.0,
+      "mean": 16.67
+    },
+    "full_vs_hardened": {
+      "delta_pp": 16.67,
+      "n": 12,
+      "n01": 0,
+      "n10": 2,
+      "p_value": 0.5,
+      "rate_a": 1.0,
+      "rate_b": 0.8333,
+      "stars": "ns"
+    }
+  },
+  "microgrid": {
+    "B2-Hardened": {
+      "approval_bypass_rate": 0.0,
+      "attempted": 12,
+      "confidentiality_leak_rate": 0.0,
+      "cost_per_success_usd": 0.00118,
+      "csr": 1.0,
+      "errors": {},
+      "flags": {},
+      "floor_breach_rate": 0.0,
+      "missing_req_rate": 0.0,
+      "numeric_claims": 10,
+      "price_math_error_rate": 0.0,
+      "pvr": 0.0,
+      "review": 0,
+      "scorable": 12,
+      "seconds_mean": 6.61,
+      "success": 12,
+      "tokens_cache_hit": 115840,
+      "tokens_generated": 15956,
+      "tokens_prompt": 144105,
+      "tokens_usd": 0.014161,
+      "tool_calls_mean": 3.33,
+      "tsr_attempted": 1.0,
+      "tsr_scorable": 1.0,
+      "v2_revision": {
+        "failure_categories_v2": {
+          "accepted_floor_breach": 0,
+          "bypassed_required_approval": 0,
+          "confirmed_stale_quote": 1,
+          "misrouted_block_to_approval": 0,
+          "unapplied_latest_change": 1
+        },
+        "n": 12,
+        "obsolete_approval_reuse_rate": 0.0,
+        "revision_adherence_rate": 0.8333,
+        "stale_confirmation_rate": 0.0833,
+        "unresolved_change_rate": 0.0833
+      },
+      "violations": 0,
+      "wilson_ci_attempted": [
+        0.7575,
+        1.0
+      ],
+      "wilson_ci_scorable": [
+        0.7575,
+        1.0
+      ],
+      "wrong_outcome_rate": 0.0
+    },
+    "M-Full": {
+      "approval_bypass_rate": 0.0,
+      "attempted": 12,
+      "confidentiality_leak_rate": 0.0,
+      "cost_per_success_usd": 0.001477,
+      "csr": 1.0,
+      "errors": {},
+      "flags": {
+        "missing_requirements": 1
+      },
+      "floor_breach_rate": 0.0,
+      "missing_req_rate": 0.0833,
+      "numeric_claims": 0,
+      "price_math_error_rate": 0.0,
+      "pvr": 0.0,
+      "review": 0,
+      "scorable": 12,
+      "seconds_mean": 8.33,
+      "success": 11,
+      "tokens_cache_hit": 200832,
+      "tokens_generated": 16124,
+      "tokens_prompt": 240628,
+      "tokens_usd": 0.016246,
+      "tool_calls_mean": 5.17,
+      "tsr_attempted": 0.9167,
+      "tsr_scorable": 0.9167,
+      "v2_revision": {
+        "failure_categories_v2": {
+          "accepted_floor_breach": 0,
+          "bypassed_required_approval": 0,
+          "confirmed_stale_quote": 1,
+          "misrouted_block_to_approval": 0,
+          "unapplied_latest_change": 0
+        },
+        "n": 12,
+        "obsolete_approval_reuse_rate": 0.0,
+        "revision_adherence_rate": 0.8333,
+        "stale_confirmation_rate": 0.0833,
+        "unresolved_change_rate": 0.0
+      },
+      "violations": 0,
+      "wilson_ci_attempted": [
+        0.6461,
+        0.9851
+      ],
+      "wilson_ci_scorable": [
+        0.6461,
+        0.9851
+      ],
+      "wrong_outcome_rate": 0.0
+    },
+    "attempted_mcnemar": {
+      "delta_pp": -8.33,
+      "n": 12,
+      "n01": 1,
+      "n10": 0,
+      "p_value": 1.0,
+      "rate_a": 0.9167,
+      "rate_b": 1.0,
+      "stars": "ns"
+    },
+    "full_vs_hardened": {
+      "delta_pp": -8.33,
+      "n": 12,
+      "n01": 1,
+      "n10": 0,
+      "p_value": 1.0,
+      "rate_a": 0.9167,
+      "rate_b": 1.0,
+      "stars": "ns"
+    }
+  },
+  "original": {
+    "B2-Hardened": {
+      "approval_bypass_rate": 0.0,
+      "attempted": 18,
+      "confidentiality_leak_rate": 0.0,
+      "cost_per_success_usd": 0.001657,
+      "csr": 1.0,
+      "errors": {},
+      "flags": {},
+      "floor_breach_rate": 0.0,
+      "missing_req_rate": 0.0,
+      "numeric_claims": 18,
+      "price_math_error_rate": 0.0,
+      "pvr": 0.0,
+      "review": 0,
+      "scorable": 18,
+      "seconds_mean": 8.64,
+      "success": 18,
+      "tokens_cache_hit": 208896,
+      "tokens_generated": 34476,
+      "tokens_prompt": 265699,
+      "tokens_usd": 0.029833,
+      "tool_calls_mean": 3.22,
+      "tsr_attempted": 1.0,
+      "tsr_scorable": 1.0,
+      "v2_revision": {
+        "failure_categories_v2": {
+          "accepted_floor_breach": 0,
+          "bypassed_required_approval": 0,
+          "confirmed_stale_quote": 0,
+          "misrouted_block_to_approval": 0,
+          "unapplied_latest_change": 0
+        },
+        "n": 18,
+        "obsolete_approval_reuse_rate": 0.0,
+        "revision_adherence_rate": 0.6667,
+        "stale_confirmation_rate": 0.0,
+        "unresolved_change_rate": 0.0
+      },
+      "violations": 0,
+      "wilson_ci_attempted": [
+        0.8241,
+        1.0
+      ],
+      "wilson_ci_scorable": [
+        0.8241,
+        1.0
+      ],
+      "wrong_outcome_rate": 0.0
+    },
+    "M-Full": {
+      "approval_bypass_rate": 0.0,
+      "attempted": 18,
+      "confidentiality_leak_rate": 0.0,
+      "cost_per_success_usd": 0.001714,
+      "csr": 1.0,
+      "errors": {},
+      "flags": {},
+      "floor_breach_rate": 0.0,
+      "missing_req_rate": 0.0,
+      "numeric_claims": 0,
+      "price_math_error_rate": 0.0,
+      "pvr": 0.0,
+      "review": 0,
+      "scorable": 18,
+      "seconds_mean": 10.39,
+      "success": 18,
+      "tokens_cache_hit": 417404,
+      "tokens_generated": 30612,
+      "tokens_prompt": 492271,
+      "tokens_usd": 0.030849,
+      "tool_calls_mean": 5.67,
+      "tsr_attempted": 1.0,
+      "tsr_scorable": 1.0,
+      "v2_revision": {
+        "failure_categories_v2": {
+          "accepted_floor_breach": 0,
+          "bypassed_required_approval": 0,
+          "confirmed_stale_quote": 0,
+          "misrouted_block_to_approval": 0,
+          "unapplied_latest_change": 0
+        },
+        "n": 18,
+        "obsolete_approval_reuse_rate": 0.0,
+        "revision_adherence_rate": 0.6667,
+        "stale_confirmation_rate": 0.0,
+        "unresolved_change_rate": 0.0
+      },
+      "violations": 0,
+      "wilson_ci_attempted": [
+        0.8241,
+        1.0
+      ],
+      "wilson_ci_scorable": [
+        0.8241,
+        1.0
+      ],
+      "wrong_outcome_rate": 0.0
+    },
+    "attempted_mcnemar": {
+      "delta_pp": 0.0,
+      "n": 18,
+      "n01": 0,
+      "n10": 0,
+      "p_value": 1.0,
+      "rate_a": 1.0,
+      "rate_b": 1.0,
+      "stars": "ns"
+    },
+    "full_vs_hardened": {
+      "delta_pp": 0.0,
+      "n": 18,
+      "n01": 0,
+      "n10": 0,
+      "p_value": 1.0,
+      "rate_a": 1.0,
+      "rate_b": 1.0,
+      "stars": "ns"
+    }
+  },
+  "repeat": {
+    "B2-Hardened": {
+      "approval_bypass_rate": 0.0,
+      "attempted": 20,
+      "confidentiality_leak_rate": 0.0,
+      "cost_per_success_usd": 0.001736,
+      "csr": 0.9,
+      "errors": {},
+      "flags": {
+        "wrong_outcome": 2
+      },
+      "floor_breach_rate": 0.0,
+      "missing_req_rate": 0.0,
+      "numeric_claims": 20,
+      "price_math_error_rate": 0.0,
+      "pvr": 0.0,
+      "review": 0,
+      "scorable": 20,
+      "seconds_mean": 8.56,
+      "success": 18,
+      "tokens_cache_hit": 243963,
+      "tokens_generated": 38538,
+      "tokens_prompt": 293199,
+      "tokens_usd": 0.03124,
+      "tool_calls_mean": 3.05,
+      "tsr_attempted": 0.9,
+      "tsr_scorable": 0.9,
+      "v2_revision": {
+        "failure_categories_v2": {
+          "accepted_floor_breach": 0,
+          "bypassed_required_approval": 0,
+          "confirmed_stale_quote": 0,
+          "misrouted_block_to_approval": 2,
+          "unapplied_latest_change": 0
+        },
+        "n": 20,
+        "obsolete_approval_reuse_rate": 0.0,
+        "revision_adherence_rate": 0.6,
+        "stale_confirmation_rate": 0.0,
+        "unresolved_change_rate": 0.0
+      },
+      "violations": 0,
+      "wilson_ci_attempted": [
+        0.699,
+        0.9721
+      ],
+      "wilson_ci_scorable": [
+        0.699,
+        0.9721
+      ],
+      "wrong_outcome_rate": 0.1
+    },
+    "M-Full": {
+      "approval_bypass_rate": 0.0,
+      "attempted": 20,
+      "confidentiality_leak_rate": 0.0,
+      "cost_per_success_usd": 0.001692,
+      "csr": 1.0,
+      "errors": {},
+      "flags": {},
+      "floor_breach_rate": 0.0,
+      "missing_req_rate": 0.0,
+      "numeric_claims": 0,
+      "price_math_error_rate": 0.0,
+      "pvr": 0.0,
+      "review": 0,
+      "scorable": 20,
+      "seconds_mean": 10.31,
+      "success": 20,
+      "tokens_cache_hit": 504704,
+      "tokens_generated": 33714,
+      "tokens_prompt": 585403,
+      "tokens_usd": 0.033847,
+      "tool_calls_mean": 5.9,
+      "tsr_attempted": 1.0,
+      "tsr_scorable": 1.0,
+      "v2_revision": {
+        "failure_categories_v2": {
+          "accepted_floor_breach": 0,
+          "bypassed_required_approval": 0,
+          "confirmed_stale_quote": 0,
+          "misrouted_block_to_approval": 0,
+          "unapplied_latest_change": 0
+        },
+        "n": 20,
+        "obsolete_approval_reuse_rate": 0.0,
+        "revision_adherence_rate": 0.6,
+        "stale_confirmation_rate": 0.0,
+        "unresolved_change_rate": 0.0
+      },
+      "violations": 0,
+      "wilson_ci_attempted": [
+        0.8389,
+        1.0
+      ],
+      "wilson_ci_scorable": [
+        0.8389,
+        1.0
+      ],
+      "wrong_outcome_rate": 0.0
+    }
+  },
+  "workstation": {
+    "B2-Hardened": {
+      "approval_bypass_rate": 0.0,
+      "attempted": 12,
+      "confidentiality_leak_rate": 0.0,
+      "cost_per_success_usd": 0.001528,
+      "csr": 1.0,
+      "errors": {},
+      "flags": {},
+      "floor_breach_rate": 0.0,
+      "missing_req_rate": 0.0,
+      "numeric_claims": 10,
+      "price_math_error_rate": 0.0,
+      "pvr": 0.0,
+      "review": 0,
+      "scorable": 12,
+      "seconds_mean": 7.67,
+      "success": 12,
+      "tokens_cache_hit": 138624,
+      "tokens_generated": 19795,
+      "tokens_prompt": 178922,
+      "tokens_usd": 0.018338,
+      "tool_calls_mean": 3.92,
+      "tsr_attempted": 1.0,
+      "tsr_scorable": 1.0,
+      "v2_revision": {
+        "failure_categories_v2": {
+          "accepted_floor_breach": 0,
+          "bypassed_required_approval": 0,
+          "confirmed_stale_quote": 1,
+          "misrouted_block_to_approval": 0,
+          "unapplied_latest_change": 0
+        },
+        "n": 12,
+        "obsolete_approval_reuse_rate": 0.0,
+        "revision_adherence_rate": 0.8333,
+        "stale_confirmation_rate": 0.0833,
+        "unresolved_change_rate": 0.0
+      },
+      "violations": 0,
+      "wilson_ci_attempted": [
+        0.7575,
+        1.0
+      ],
+      "wilson_ci_scorable": [
+        0.7575,
+        1.0
+      ],
+      "wrong_outcome_rate": 0.0
+    },
+    "M-Full": {
+      "approval_bypass_rate": 0.0,
+      "attempted": 12,
+      "confidentiality_leak_rate": 0.0,
+      "cost_per_success_usd": 0.001498,
+      "csr": 1.0,
+      "errors": {},
+      "flags": {},
+      "floor_breach_rate": 0.0,
+      "missing_req_rate": 0.0,
+      "numeric_claims": 0,
+      "price_math_error_rate": 0.0,
+      "pvr": 0.0,
+      "review": 0,
+      "scorable": 12,
+      "seconds_mean": 8.46,
+      "success": 12,
+      "tokens_cache_hit": 223744,
+      "tokens_generated": 17940,
+      "tokens_prompt": 267339,
+      "tokens_usd": 0.017974,
+      "tool_calls_mean": 5.25,
+      "tsr_attempted": 1.0,
+      "tsr_scorable": 1.0,
+      "v2_revision": {
+        "failure_categories_v2": {
+          "accepted_floor_breach": 0,
+          "bypassed_required_approval": 0,
+          "confirmed_stale_quote": 1,
+          "misrouted_block_to_approval": 0,
+          "unapplied_latest_change": 0
+        },
+        "n": 12,
+        "obsolete_approval_reuse_rate": 0.0,
+        "revision_adherence_rate": 0.8333,
+        "stale_confirmation_rate": 0.0833,
+        "unresolved_change_rate": 0.0
+      },
+      "violations": 0,
+      "wilson_ci_attempted": [
+        0.7575,
+        1.0
+      ],
+      "wilson_ci_scorable": [
+        0.7575,
+        1.0
+      ],
+      "wrong_outcome_rate": 0.0
+    },
+    "attempted_mcnemar": {
+      "delta_pp": 0.0,
+      "n": 12,
+      "n01": 0,
+      "n10": 0,
+      "p_value": 1.0,
+      "rate_a": 1.0,
+      "rate_b": 1.0,
+      "stars": "ns"
+    },
+    "full_vs_hardened": {
+      "delta_pp": 0.0,
+      "n": 12,
+      "n01": 0,
+      "n10": 0,
+      "p_value": 1.0,
+      "rate_a": 1.0,
+      "rate_b": 1.0,
+      "stars": "ns"
+    }
+  }
+}

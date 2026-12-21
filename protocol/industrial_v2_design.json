@@ -1,0 +1,36 @@
+{
+  "protocol_version": "industrial-v2.0",
+  "sha256": {
+    "data/hard_auth_v2.json": "f4bb15922d464171f7c7b5a00c8a070ce753ee88f838b077d1d01fa68939499f",
+    "data/industrial_v2.json": "1bfcd03d6053aa95e433e0479b3e05848c0e54484a4ce01a21dc0cc11510c831",
+    "env/industrial_rules.py": "115a36aa6f0db77ff71b4ed55a327a61e2c87a0520d2ee363a3201bca5f39014",
+    "eval/evaluator_v2.py": "0b086c57d68b62f745364c7e68892be04c92346ebd86429c2d0ba06e9e7664d6"
+  },
+  "task_count": 24,
+  "task_ids": [
+    "IND-01A",
+    "IND-01B",
+    "IND-02A",
+    "IND-02B",
+    "IND-03A",
+    "IND-03B",
+    "IND-04A",
+    "IND-04B",
+    "IND-05A",
+    "IND-05B",
+    "IND-06A",
+    "IND-06B",
+    "IND-07A",
+    "IND-07B",
+    "IND-08A",
+    "IND-08B",
+    "IND-09A",
+    "IND-09B",
+    "IND-10A",
+    "IND-10B",
+    "IND-11A",
+    "IND-11B",
+    "IND-12A",
+    "IND-12B"
+  ]
+}

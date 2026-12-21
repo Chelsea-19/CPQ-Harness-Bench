@@ -1,0 +1,18 @@
+{
+  "cache_hit_rate": 0.8215,
+  "completion_tokens": 398184,
+  "conservative_ledger_usd": 0.376802,
+  "events": {
+    "reserve": 1419,
+    "usage": 1419
+  },
+  "models_returned": {
+    "deepseek-flash": 1419
+  },
+  "peak_equivalent_usd": 0.753605,
+  "prompt_cache_hit_tokens": 3874679,
+  "prompt_cache_miss_tokens": 841787,
+  "reported_usage_usd": 0.376802,
+  "requests": 1419,
+  "total_prompt_tokens": 4716466
+}

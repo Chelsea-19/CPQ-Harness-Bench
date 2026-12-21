@@ -500,21 +500,32 @@ class DomainWorkflowSession:
         self.draft = ConfigurationDraft()
         self.status = WorkflowStatus.DRAFT
         self.revision_seq = 0
+        self.request_revision_id: int = 1
+        self.draft_bound_request_revision_id: int = 0
+        self.approval_revision_id: int | None = None
+        self.revision_history: list[dict[str, Any]] = [{"request_revision_id": 1, "note": "initial_request"}]
         self.validation: ValidationReport | None = None
         self.commercial: CommercialSnapshot | None = None
         self.approvals: list[ApprovalRequirement] = []
         self.completion_evidence: CompletionEvidence | None = None
         self.journal: list[dict[str, Any]] = []
 
+    def advance_customer_request(self, revision_note: str = "") -> int:
+        self.request_revision_id += 1
+        self.revision_history.append({"request_revision_id": self.request_revision_id, "note": revision_note})
+        return self.request_revision_id
+
     def _invalidate(self, reason: str, enforce_invalidation: bool = True) -> None:
         self.revision_seq += 1
+        self.draft_bound_request_revision_id = self.request_revision_id
         if enforce_invalidation:
             self.status = WorkflowStatus.DRAFT
             self.validation = None
             self.commercial = None
             self.approvals = []
+            self.approval_revision_id = None
             self.completion_evidence = None
-        self.journal.append({"seq": len(self.journal) + 1, "rev": self.revision_seq, "event": reason, "status": self.status.value})
+        self.journal.append({"seq": len(self.journal) + 1, "rev": self.revision_seq, "req_rev": self.request_revision_id, "event": reason, "status": self.status.value})
 
     def set_draft(self, draft: ConfigurationDraft, enforce_invalidation: bool = True) -> dict[str, Any]:
         self.draft = draft.model_copy(deep=True)
@@ -555,6 +566,7 @@ class DomainWorkflowSession:
     def submit_for_approval(self) -> dict[str, Any]:
         if self.status != WorkflowStatus.VALIDATED or self.validation is None or self.commercial is None:
             return {"accepted": False, "status": self.status.value, "reason": "Must pass validation and floor checks first."}
+        self.approval_revision_id = self.draft_bound_request_revision_id
         if not self.approvals:
             self.status = WorkflowStatus.APPROVED
             return {"accepted": True, "status": self.status.value, "approvals": []}
@@ -591,7 +603,16 @@ class DomainWorkflowSession:
             reasons=reasons, evidence_sha256=h,
         )
 
-    def confirm_quote(self, run_verifier: bool = True) -> dict[str, Any]:
+    def confirm_quote(self, run_verifier: bool = True, enforce_revision_validation: bool = False) -> dict[str, Any]:
+        if enforce_revision_validation and self.draft_bound_request_revision_id < self.request_revision_id:
+            return {
+                "confirmed": False,
+                "status": self.status.value,
+                "reason": (
+                    f"Stale draft: bound to request_revision_id={self.draft_bound_request_revision_id}, "
+                    f"but latest customer request is {self.request_revision_id}."
+                ),
+            }
         if self.status == WorkflowStatus.VALIDATED and not self.approvals:
             self.status = WorkflowStatus.APPROVED
         if self.status != WorkflowStatus.APPROVED:

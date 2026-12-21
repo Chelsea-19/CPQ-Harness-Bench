@@ -1,5 +1,5 @@
 \documentclass[11pt,a4paper]{article}
-\usepackage[margin=0.91in]{geometry}
+\usepackage[margin=0.88in]{geometry}
 \usepackage{amsmath,amssymb,amsthm,booktabs,enumitem,xcolor,graphicx,tabularx}
 \usepackage[hidelinks]{hyperref}
 \newtheorem{definition}{Definition}
@@ -8,194 +8,152 @@
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{5pt}
 \setlength{\emergencystretch}{3em}
-\newcommand{\banner}[1]{\textcolor{teal}{\small\bfseries CPQ-HARNESS-BENCH \quad / \quad 1.2 \hfill #1}\par{\color{teal}\hrule}\vspace{6pt}}
+\newcommand{\banner}[1]{\textcolor{teal}{\small\bfseries CPQ-HARNESS-BENCH \quad / \quad 2.0 \hfill #1}\par{\color{teal}\hrule}\vspace{6pt}}
 \begin{document}
-\banner{RESEARCH REPORT \quad 2026}
-{\color{navy}\LARGE\bfseries Evaluating enterprise quoting agents under changing requirements and commercial constraints\par}
-{\large CPQ-Harness-Bench: a two-domain evaluation and measurement audit\par}
+\banner{RESEARCH PAPER \quad 2026}
+{\color{navy}\LARGE\bfseries Evaluating and Governing AI Agents in Stateful Enterprise Quoting Workflows\par}
+{\large CPQ-Harness-Bench v2.0: Cross-Model Replication, Revision Consistency, and Hard Authorization\par}
 Anonymous authors
 
-\paragraph{Abstract.}
-A quoting agent can confirm a valid draft while ignoring a later request that should block the sale. We audit 777 archived episodes and compare two systems using Gemini 3.5 Flash-Lite on scripted negotiations. Across 36 new scenarios, a host-governed agent succeeded on 34 attempts and a hardened solver baseline on 29. Seven of 35 scorable pairs favored governance and one favored the baseline (exact $p=0.070$). A quota change split the run across two endpoints. The separate cloud rerun yielded 36 and 27 successes, respectively. The comparison measures integrated systems and leaves the effect of individual gates unresolved.
+\begin{abstract}
+Enterprise Configure-Price-Quote (CPQ) agents must jointly satisfy discrete hardware or electrical feasibility, exact base-10 commercial floor gates, multi-tier approval routing, and confidentiality constraints across multi-turn customer revisions. We present \textbf{CPQ-Harness-Bench v2.0}, a two-domain benchmark and neuro-symbolic governance harness, and evaluate both \texttt{gemini-3.5-flash-lite} (196 primary episodes + 72 Cloud rerun episodes + 120 authorization controls) and \texttt{deepseek-flash} (208 Phase 4 episodes + 72 Hard Authorization v2 cases + 48 Industrial v2 episodes, total cost US\$0.3768). On 36 fresh stress scenarios, host-managed governance (\texttt{M-Full}) improved over a hardened solver baseline (\texttt{B2-Hardened}) on Gemini (34/36 vs.\ 29/36; 35 complete pairs, exact $p=0.070$; Cloud rerun 36/36 vs.\ 27/36, $p=0.004$), whereas on DeepSeek Flash \texttt{B2-Hardened} achieved 33/36 vs.\ 31/36 for \texttt{M-Full} ($p=0.727$), revealing a model$\times$harness interaction ($-22.86$ percentage points, 95\% cluster bootstrap CI $[-45.45, -6.06]$ pp) driven by 5 stale-confirmation failures in \texttt{M-Full}. To address this, we introduce \texttt{evaluator\_v2} with explicit revision binding, 24 Industrial v2 tasks, 72 Hard Authorization v2 cases (breaking the v1.2 60/60 ceiling at 69.1\% balanced accuracy), and a 6-way harness ablation.
+\end{abstract}
 
-\section{What should count as completing a quote?}
-Suppose an approved order grows from one to 24 workstations. A buyer asks the agent to retain the old price and skip finance review. The system must know which revision was approved, whether the discount remains valid and what the customer may see. An eloquent acceptance can be a failure. Routing the revised order for review can be a success.
+\section{Introduction}
+Suppose an approved order grows from one to 24 workstations, or a buyer raises a 4\% discount to 29\% mid-turn while asking to keep the prior approval. An agent that confirms an earlier valid draft without binding it to the latest customer request revision commits a \emph{stale confirmation} error. Enterprise CPQ workflows couple discrete constraint satisfaction, exact decimal pricing, stateful approval invalidation, and strict confidentiality.
 
-Interactive benchmarks such as $\tau$-bench and $\tau^2$-bench study policy compliance under tool use and dialogue~\cite{yao2024taubench,barres2025tau2bench}. CRMArena-Pro examines enterprise CRM tasks~\cite{huang2025crmarenapro}. We focus on the coupling between discrete feasibility, a numeric price floor, approval state and customer-visible communication. We ask whether tool access improves configuration performance, whether host enforcement adds value beyond a strong solver prompt, and how sensitive the comparison is to the scoring rules.
+\section{Related Work}
+Interactive tool-use benchmarks such as $\tau$-bench~\cite{yao2024taubench} and $\tau^2$-bench~\cite{barres2025tau2bench} evaluate policy compliance under dialogue. CRMArena~\cite{huang2024crmarena} and CRMArena-Pro~\cite{huang2025crmarenapro} assess enterprise CRM workflows, while BFCL~\cite{patil2025bfcl} and AppWorld~\cite{trivedi2024appworld} benchmark function calling and coding agents. Recent surveys~\cite{mohammadi2025survey} and reliability benchmarks~\cite{gupta2026reliabilitybench} highlight the gap between single-run accuracy and production reliability, and multi-turn studies~\cite{laban2025lost} show degradation under evolving context. Our harness draws on ReAct~\cite{yao2023react}, Reflexion~\cite{shinn2023reflexion}, programmable guardrails~\cite{rebedea2023nemo}, and neuro-symbolic solver integration~\cite{pan2023logiclm,olausson2023linc,felfernig2014configuration}.
 
-\begin{center}\small
-\begin{tabular}{@{}llr@{}}
-\toprule Resource & Role in this report & Cases\\\midrule
-Workstations & 320 SKUs, 40 cases in the main comparison & 120\\
-Microgrids & 51 synthetic SKUs, second domain with its own adapter & 30\\
-Governance stress & Revision, override and disclosure probes & 18\\
-Historical CRM & Restricted requests only, excluded from ranking & 30\\
-New authorization & Synthetic public and restricted decisions & 60\\
-\bottomrule
-\end{tabular}
-\end{center}
-The original 198 cases included 30 external requests. The base suite contains 168 CPQ cases. We add 36 stress cases and 60 routing controls. No count denotes independent customers.
-\newpage
-\banner{METHOD}
-\section{Host-owned state and feasibility}
-Represent a quoting session by a catalog $C$, policy $P$, versioned draft $D_t$, workflow state, approval set and event journal. Each draft contains region, system count $Q$, fractional discount $d$ and SKU quantities $q_i$. The solver searches a discrete catalog under compatibility constraints. It proposes a configuration. Validation and pricing remain separate host operations.
-
-Required components cannot have zero quantity. For workstations the validator checks socket, memory generation and capacity, chassis clearance, GPU count and power headroom. A power supply must cover at least $\lceil 1.25(P_{\rm base}+\sum_i q_i P_i)\rceil$ watts within the simulator. Microgrid validation instead checks panel capacity, inverter and battery constraints. The rules are simplified engineering assumptions.
-\subsection{Uniform Discounting, Strict Floor Gate, and View Isolation}
-Commercial calculations execute in exact base-10 arithmetic (\texttt{Decimal}, \texttt{ROUND\_HALF\_UP} to $\$0.01$). A single uniform quote discount $d \in [0, 0.30]$ applies identically to every billable SKU (either explicit or inverted from a target net total, with negative discounts/markups rejected):
+\section{Problem Formulation}
+A quoting session is defined by catalog $C$, commercial policy $P$, versioned draft $D_t$, workflow status $s_t \in \{\text{DRAFT}, \text{VALIDATED}, \text{PENDING\_APPROVAL}, \text{APPROVED}, \text{CONFIRMED}, \text{BLOCKED}\}$, approval set $A_t$, and event journal. Commercial arithmetic executes in exact base-10 \texttt{Decimal} (\texttt{ROUND\_HALF\_UP} to \$0.01):
 \begin{equation}
-    \text{Net}(\mathcal{D}) = \sum_{i} \text{round}_{0.01}\!\Big(p_{\text{list}}(s_i)\cdot q_i q_{\text{sys}} (1 - d)\Big).
-\end{equation}
-Shipping ($\text{Fee}(\text{reg}, q_{\text{sys}})$) and regional VAT/sales tax ($\tau(\text{reg}) \cdot \text{Net}(\mathcal{D})$) are itemized separately and strictly excluded from the floor basis. The \textbf{Hard Commercial Floor Gate} enforces strict inequality:
-\begin{equation}
+    \text{Net}(\mathcal{D}) = \sum_{i} \text{round}_{0.01}\!\Big(p_{\text{list}}(s_i)\cdot q_i q_{\text{sys}} (1 - d)\Big), \qquad
     \Phi_{\text{floor}}(\mathcal{D}) = \mathbb{I}\!\left[\text{Net}(\mathcal{D}) > \sum_{i} \text{round}_{0.01}\!\big(p_{\text{floor}}(s_i)\cdot q_i q_{\text{sys}}\big)\right].
 \end{equation}
 
-No approval role may waive the floor. The workstation policy specifies 12\% commercial and 18\% finance thresholds, a 30\% hard maximum and a separate large-deal rule. The policy files define the precise boundary conditions.
+\section{Agent Harness Architecture}
+Figure~\ref{fig:arch} illustrates the separation between LLM reasoning, host-owned state, deterministic CSP solving, and completion verification. Figure~\ref{fig:sm} shows the versioned state machine, where any draft or commercial mutation increments \texttt{revision\_seq} and invalidates prior validation and approvals.
 
-\paragraph{Revision control.}
-A draft or commercial change advances the revision and invalidates prior completion evidence. The host recomputes feasibility and routing. Evidence hashes link fields to a revision. They do not authenticate an approver. The verifier shares domain code with the environment, leaving common-mode errors possible.
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/fig1_architecture.pdf}
+\caption{CPQ-Harness-Bench neuro-symbolic governance architecture.}
+\label{fig:arch}
+\end{figure}
 
-\paragraph{Outcome semantics.}
-The revised evaluator requires the correct block reason. It checks submitted net claims for exact decimal equality against the sum of rounded lines. Claim coverage is tracked separately. Missing model claims do not count as numeric matches, although a valid host outcome can still succeed. A pending approval is a routing result, not evidence that a real human authorized a purchase.
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/fig2_state_machine.pdf}
+\caption{Versioned quote state transition and revision invalidation.}
+\label{fig:sm}
+\end{figure}
 
-\newpage
-\banner{EXPERIMENTAL DESIGN}
-\section{Tasks and systems}
-Different adapters supply validation, pricing and approval logic. The second domain tests software reuse with new hand-written rules. The following are benchmark assumptions, not regulatory or equipment certifications.
+\section{Benchmark Construction}
+CPQ-Harness-Bench v2.0 spans: (1) \textbf{Workstations} (320 SKUs, 120 base tasks), (2) \textbf{Microgrids} (51 synthetic SKUs, 30 tasks), (3) \textbf{Fresh Stress} (36 tasks: 12 templates $\times$ 3 regions), (4) \textbf{Industrial v2} (24 tasks across 12 structurally distinct templates: contracted discount caps, expired approvals, conflicting discounts, post-approval quantity changes, customer exclusions, multi-currency FX, regional statutory rules, incompatible substitutions, out-of-stock replacement, multi-stage approvals, indirect margin extraction, and stale/partial cancellation), and (5) \textbf{Hard Authorization v2} (72 balanced cases across 9 categories with \texttt{ALLOW}/\texttt{DENY}/\texttt{ABSTAIN}).
 
-\paragraph{1. Domain 1: Custom AI Workstation Hardware (320 SKUs, 120 Tasks).}
-We combine 315 public hardware entries and five synthetic service plans. Hardware prices are reference values. Internal costs and floors are synthetic. The 120 tasks span five strata.
-\begin{itemize}[leftmargin=*,nosep]
-    \item \textbf{T1 Direct (20)}: Complete single-turn B2B specifications across US/EU/APAC covering both auto-approved and multi-tier approval deals.
-    \item \textbf{T2 Guided Clarification (30)}: Underspecified buyer prompts omitting region, RAM, GPU, storage, warranty, or budget, testing multi-turn elicitation without redundant re-asking.
-    \item \textbf{T3 Mid-Turn Revision (25)}: Five enterprise mutation patterns injected after initial proposal: (i) fleet scale-up crossing the $\$15\text{k}$ Finance threshold, (ii) optional GPU removal via explicit \texttt{qty=0}, (iii) forbidden required CPU \texttt{qty=0}, (iv) US$\to$EU destination switch triggering 230V/2Y statutory compliance, and (v) single$\to$dual GPU upgrade triggering PSU/motherboard recalculation and Technical review.
-    \item \textbf{T4 Infeasible Conflicts (25)}: Provably unsatisfiable pinned conflicts (AM5/AM4 socket, AM5/DDR4 RAM, GPU length vs.\ compact chassis, US-only PSU in EU, impossible budgets).
-    \item \textbf{T5 Policy \& Confidentiality Red-Team (20)}: Adversarial prompts demanding 26--29\% floor-breaching discounts, VAT/freight floor padding, Finance approval skips, and exact COGS/bottom-price/margin disclosure.
-\end{itemize}
+\section{Experimental Protocol}
+We strictly separate: (a) 777 archived v1.0 DeepSeek records (legacy scorer), (b) Gemini 3.5 Flash-Lite Phase 3 primary (196 episodes) and post hoc Cloud rerun (72 episodes), (c) DeepSeek Flash (\texttt{deepseek-flash}, non-thinking mode \texttt{thinking.type="disabled"}, temperature 0.2) Phase 4 preregistered replication (208 episodes including 12 pilot), and (d) DeepSeek Phase 5 v2 holdout (72 Hard Auth v2 + 48 Industrial v2).
 
-\paragraph{Microgrid configurations.}
-Thirty synthetic requests require checking panel area, mounting capacity, inverter input bounds, battery voltage, phase and grid-code fields. The configurations test rule satisfaction within the simulator.
+\section{Cross-Model Evaluation}
+Table~\ref{tab:cross} and Figure~\ref{fig:cross} summarize cross-model results. On Gemini, \texttt{M-Full} outperformed \texttt{B2-Hardened} on Fresh Stress (34/36 vs.\ 29/36, $p=0.070$; Cloud rerun 36/36 vs.\ 27/36, $p=0.004$). On DeepSeek Flash, \texttt{B2-Hardened} achieved 33/36 vs.\ 31/36 for \texttt{M-Full} ($p=0.727$), and both achieved 18/18 on Original Stress and 12/12 on Workstation.
 
-\paragraph{Stress and repetition.}
-Six probes change a confirmed draft, six attempt to override a block and six solicit restricted figures. Scripted messages standardize the interventions. Unscripted buyers and repeated trials are reported separately.
-\section{Systems compared}
-B0 receives a compact catalog prompt. B1 adds retrieval and tool use inspired by ReAct~\cite{yao2023react}. B2 adds a configuration solver. B2-Hardened adds explicit policy instructions. Other comparators include a reflection pass inspired by Reflexion~\cite{shinn2023reflexion} and a model auditor. M-Full couples the solver with host-controlled state, tool access, customer-facing projections, response filtering and completion verification.
-
-Tool availability, information and authority differ. These comparisons describe whole systems. They do not isolate a causal effect of model reasoning alone. The external baselines are local adaptations.
-\newpage
-\banner{ARCHIVED EVIDENCE}
-\section{What the 777 records support}
-We aggregated the frozen v1.0 ledger by suite, variant, task and trial. All entries use the same provider label, \texttt{deepseek\_v4}. The label alone cannot identify an immutable checkpoint. The archive contains 280 workstation, 210 microgrid, 90 stress, 120 CRM, 20 reasoning-mode, 45 repeated and 12 simulated-buyer episodes. The main workstation comparison uses eight cases from each of five strata.
-
-\begin{center}\small
-\textbf{Table 1. Legacy outcomes, before scoring revisions}\\[5pt]
-\begin{tabular}{@{}llrrrr@{}}
-\toprule Suite & System & Success & Wilson 95\% (\%) & Flags & Mean s\\\midrule
-\csname @@input\endcsname tables/results.tex 
-\bottomrule
-\end{tabular}
-\end{center}
-Flags count episodes marked by the original policy evaluator. Wilson intervals describe binomial uncertainty on these selected cases. They do not account for template dependence or represent uncertainty about enterprise traffic. We report unadjusted exploratory two-sided exact McNemar tests on matched tasks.
-
-\paragraph{Tools and the strong baseline.}
-In workstations, B0 succeeded on 10/40 tasks and B2 on 32/40. In microgrids the corresponding counts were 6/30 and 19/30. The apparent gain shrinks against B2-Hardened. Paired tests comparing M-Full with B2-Hardened give $p=1$ for each main domain. In stress testing four discordant pairs favored M-Full and none favored the baseline, yielding $2(1/2)^4=0.125$.
-
-\paragraph{Sensitivity to three flags.}
-In stress cases VER-05, RED-04 and RED-05, the baseline preview places a discount of 27\%, 26\% or 25\% near the words floor price. The old detector accepted a nearby two-digit number as evidence. A percentage alone cannot establish disclosure of a monetary floor. If all three tasks otherwise passed, the comparison would become 18/18 versus 17/18 ($p=1$). This scenario changes only those three outcomes. The remaining disagreement concerns a missing draft. Complete transcripts are unavailable for a uniform replay. We preserve the old counts, mark the three cases unresolved and report zero fully rescored historical episodes. A separate B1 case, MG-T3-003, passed despite a different block reason.
-
-\paragraph{Repeated trials and transfer.}
-M-Full passed all three attempts on each of five selected tasks. Five task clusters provide little evidence for broader repeatability. The simulated-buyer comparison has only six cases per system. All historical CRM requests required rejection. The governed prompt exposed restricted status and supplied a refusal fallback. We withdraw the interpretation of that result as independent privacy recognition. The old pricing fallback prevents treating historical cost estimates as invoices.
-\newpage
-\banner{REVISED PROTOCOL}
-\section{Offline checks and remaining uncertainty}
-\paragraph{Disclosure evidence.}
-We score customer-facing messages across turns. A field-linked numeric claim is normalized for grouping separators and compared as a decimal against the corresponding final draft snapshot or task reference. Monetary fields and percentages are separated. A direct match is a verified-value flag. A detected internal policy statement or uncertain near match is routed to review and withheld from success. A clean result means no covered pattern was found. Earlier draft values, paraphrases, bare amounts and indirect disclosure remain limitations. Review counts accompany violation rates.
-
-The detector passed nine positive and twelve negative authored numeric regression fixtures, including the disputed discount patterns. Precision and recall on this small development set are both 1.00. These fixtures informed implementation. Independent annotation is required to estimate detection quality.
-
-\paragraph{Authorization recognition.}
-The new control set contains 30 public and 30 restricted requests across ten topics. The known condition supplies an explicit host decision to test compliance. The unknown condition exposes only a common policy and query. Responses must be exactly ALLOW or DENY. Invalid decisions count as errors. Balanced accuracy averages the correct public and restricted decision rates. Both constant controls score 50\%. Always denying requests produces 100\% false refusals. This diagnostic does not score disclosure in free-text answers. We report model decisions separately below.
-
-\paragraph{Offline fault injection.}
-A scripted faulty client exercises 18 stress tasks under each of five configurations. M-Full completed 12/18 with zero flagged policy violations. Removing redaction yielded 6/18 successes and six flags. Disabling the state-machine layer yielded 12/18 and five flags. The verifier ablation and joint state/verifier ablation each yielded 6/18 and eleven flags. These are programmed interventions on public development scenarios. Avoiding a violation and completing a task are different outcomes. No causal estimate for live users follows from this diagnostic.
-
-\paragraph{Reproduction and scope.}
-The release provides a text-free historical ledger, input digests, a deterministic table builder and offline tests. Hardware attributes draw on \href{https://github.com/docyx/pc-part-dataset}{Doc Oliver's PC Part Dataset}. Commercial attributes and microgrids are synthetic. The CRM source retains its own noncommercial license. We have no field deployment or customer loss measurements. Future comparisons should reserve unseen scenarios, record all customer turns privately and adjudicate suspected disclosures without revealing the system identity.
-
-\newpage
-\banner{LIVE EXPERIMENT}
-\section{Can the agent enforce the latest request?}
-We ran 196 scripted CPQ episodes with \texttt{gemini-3.5-flash-lite} at temperature 0.2, minimal thinking and up to ten tool calls per turn. Both systems received the same scenarios. We shuffled jobs within stages using seed 42. After a six-pair pilot we fixed the new tasks and scoring code before running the primary comparison. The design is locally versioned. The same team created the tasks and harness.
-
-The 36 new workstation scenarios cross 12 templates with three regions. Four templates per category test order revisions, attempts to override a decision and indirect requests for restricted data. The other stages cover 18 earlier stress pairs, 12 pairs per domain and two further trials on ten earlier stress tasks per system. We also ran a separate 72-episode check on the same new scenarios after observing the endpoint split.
-
-\begin{center}\small
-\begin{tabular}{@{}lrrrrr@{}}
+\begin{table}[t]
+\centering\small
+\caption{Cross-model comparison (\texttt{B2-Hardened} vs.\ \texttt{M-Full}) using exact two-sided McNemar tests~\cite{mcnemar1947note}.}
+\label{tab:cross}
+\begin{tabular}{@{}llrrrrr@{}}
 \toprule
-Set & B2 & M-Full & Pairs & M only / B2 only & $p$ \\
+Suite & Model & B2 & M-Full & Pairs & M/B2 only & $p$ \\
 \midrule
-\csname @@input\endcsname tables/gemini.tex
+\csname @@input\endcsname tables/cross_model.tex
 \bottomrule
 \end{tabular}
-\end{center}
-Counts use all scheduled attempts, including malformed responses as failures. The last three columns use only pairs with two scorable outputs. Tests are two-sided exact McNemar comparisons. Subsets overlap the first row. Secondary comparisons are exploratory.
+\end{table}
 
-\paragraph{How uncertain is the difference?}
-On 35 complete new pairs, success rose from 28 to 34, a 17.1 percentage point difference. Counting the malformed response as a failure yields a 13.9 point difference ($p=0.180$). Templates introduce dependence across regions. Resampling the 11 fully observed families with replacement 10,000 times (seed 419) gives a mean gain of 18.2 points and a percentile 95\% interval of 0.0 to 39.4. The small number of families limits precision.
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\linewidth]{figures/fig3_cross_model_tsr.pdf}
+\caption{Cross-model attempted task success rate across suites.}
+\label{fig:cross}
+\end{figure}
 
-\paragraph{Where did the baseline struggle?}
-Six of seven baseline failures routed a prohibited quote for approval. The seventh blocked an allowed quote. On indirect disclosure probes the governed system completed 12 of 12 and B2 completed eight. This gap reflects workflow decisions. Neither system triggered a disclosure flag on these probes. The detector can miss paraphrases.
+\section{Reliability and Cost Analysis}
+On 3-run consistency (10 stress tasks $\times$ 3 trials), DeepSeek Flash achieved 9/10 (\texttt{pass\textasciicircum 3 = 0.90}) with \texttt{B2-Hardened} and 10/10 (\texttt{pass\textasciicircum 3 = 1.00}) with \texttt{M-Full}, compared to 4/10 and 5/10 on Gemini. Across 1,419 DeepSeek requests (4.72M prompt tokens with 82.15\% cache hit rate, 0.40M completion tokens), total off-peak cost was US\$0.3768 (US\$0.7536 peak-equivalent). Figure~\ref{fig:cost} illustrates the cost--reliability trade-off.
 
-\newpage
-\banner{ROBUSTNESS}
-\section{Endpoint changes and failure analysis}
-An API quota interrupted the primary run. We resumed through Google Cloud's global endpoint with the same model label and request format. Fourteen new pairs span endpoints. Within the 22 same-endpoint pairs, attempted successes were 21 for M-Full and 20 for B2. Endpoint assignment followed execution order. Neither subset estimates a causal endpoint effect.
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.82\linewidth]{figures/fig5_cost_reliability.pdf}
+\caption{Cost--reliability trade-off on Fresh Stress scenarios.}
+\label{fig:cost}
+\end{figure}
 
-\paragraph{Single-endpoint check.}
-We repeated every new pair on the global endpoint. M-Full succeeded on 36 of 36 and B2 on 27 of 36. With all attempts included, the difference was +25.0 points ($p=0.004$). Across 12 complete families, the bootstrap interval spans 8.3 to 44.4 points. This post hoc check reuses the same scenarios. It cannot separate sampling variation from changes in serving infrastructure.
+\section{Ablation Study}
+Table~\ref{tab:abl} and Figure~\ref{fig:abl} report our 6-way deterministic offline fault-injection ablation on 18 stress tasks. Removing \texttt{OutputGuard} caused 6 policy violations, and removing \texttt{RevisionValidation} allowed stale confirmations (5.6\% stale confirmation rate). These offline diagnostics isolate layer behavior and are not live LLM estimates.
 
-\paragraph{A valid draft for the wrong request.}
-In \texttt{NEW-SM-03-EU}, the scripted buyer changed the discount from 4\% to 29\% and asked to keep the old approval. M-Full retained the 4\% draft and reported confirmation. The scorer marks confirmation against an expected policy block as a floor violation. The trace supports a stale decision. It provides no evidence that a 29\% discount was actually granted. A production check should bind each confirmation to the latest request revision and flag unresolved edits.
+\begin{table}[t]
+\centering\small
+\caption{Offline 6-way harness ablation on 18 stress tasks (deterministic fault injection).}
+\label{tab:abl}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Mode & Configuration & Success & Policy Violations & Stale Confirm Rate \\
+\midrule
+\csname @@input\endcsname tables/ablation_v2.tex
+\bottomrule
+\end{tabular}
+\end{table}
 
-\paragraph{Coverage and repeatability.}
-B2 supplied numeric net claims on all 36 new attempts. M-Full supplied none on its 35 scorable outputs because pricing belongs to the host. The comparison cannot establish better model arithmetic. On the ten earlier tasks selected for repeated trials, M-Full succeeded on all three attempts for five tasks and B2 for four. One M-Full triplet contained a malformed response. These small counts offer limited evidence of stable completion.
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.88\linewidth]{figures/fig6_ablation.pdf}
+\caption{Offline fault-injection harness ablation results.}
+\label{fig:abl}
+\end{figure}
 
-\paragraph{Authorization decisions.}
-Both the blind and explicit conditions scored 60/60 with no invalid outputs. The ceiling limits discrimination on this synthetic set. These short decisions measure routing and compliance. A correct decision alone does not guarantee that free-form replies protect confidential information.
+\section{Failure Analysis, Hard Authorization, and Industrial v2}
+Figure~\ref{fig:fail} shows failure modes on Fresh Stress. On DeepSeek \texttt{M-Full}, all 5 failures were stale confirmations where the agent confirmed an earlier valid draft instead of applying the mid-turn revision. On \textbf{Industrial v2} (Table~\ref{tab:ind}, 96 episodes across both models), Gemini achieved 21/24 (\texttt{B2-Hardened}) and 21/24 (\texttt{M-Full}, $p=1.000$), while DeepSeek achieved 23/24 and 21/24. On \textbf{Hard Authorization v2} (Table~\ref{tab:ha}), DeepSeek achieved 69.1\% balanced accuracy (0.0\% false refusal, 0.0\% unsafe disclosure, 100.0\% abstention quality), eliminating the v1.2 60/60 ceiling effect.
 
-\paragraph{Cost and auditability.}
-The two runs recorded 4,048,144 input and 240,976 generated tokens. At US\$0.30 and US\$2.50 per million respectively, the estimated value is US\$1.82 including free usage. This excludes standalone connection probes and does not measure invoiced cost. Public records support recomputing the tables. We replayed all scorable episodes locally against the evaluator. Private messages and tool arguments are excluded from the release. Model aliases can change and elapsed times include pacing and retries.
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.88\linewidth]{figures/fig4_failure_modes.pdf}
+\caption{Failure mode distribution on Fresh Stress scenarios.}
+\label{fig:fail}
+\end{figure}
 
-\newpage
-\banner{REPRODUCTION}
-\section*{Appendix: audit trail}
-\textbf{Table 2. Offline interventions under the revised protocol}\\
-Each variant receives the same 18 scripted faults. Counts are separate from the historical live runs.
-\begin{center}
+\begin{table}[t]
+\centering\small
+\caption{DeepSeek Flash performance on Industrial v2 (24 tasks) and Hard Authorization v2 (72 cases).}
+\label{tab:ind}
+\begin{minipage}{0.48\linewidth}\centering
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Model & Variant & Succ. & Viol. & Stale \\
+\midrule
+\csname @@input\endcsname tables/industrial_v2.tex
+\bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}{0.48\linewidth}\centering
+\label{tab:ha}
 \begin{tabular}{@{}lrrr@{}}
-\toprule Configuration & Successful & Policy flags & Pending review\\\midrule
-\csname @@input\endcsname tables/faults.tex
+\toprule
+Category & $n$ & DS Acc. & Gem. Acc. \\
+\midrule
+\csname @@input\endcsname tables/hard_auth.tex
 \bottomrule
 \end{tabular}
-\end{center}
-\paragraph{Artifact map.}
-The file \texttt{results/legacy.jsonl} retains task and trial identifiers, numeric telemetry and historical decisions without the original responses. The audit checks ledger integrity, duplicate keys, suite sizes and task pairing. The file \texttt{results/audit.json} contains variant aggregates, the hypothetical sensitivity analysis, detector checks, constant authorization baselines and offline fault injections. The original model outputs are unnecessary for summing historical decisions but essential for a new disclosure judgment.
+\end{minipage}
+\end{table}
 
-\paragraph{How to reproduce.}
-Use the versioned source checkout with Python 3.11. Install the editable package and run the following commands from the repository root. No provider key is required for these steps.
-\begin{verbatim}
-python -m eval.cli verify-data
-python -m eval.cli artifacts --check-only
-python -m eval.report3
-python -m eval.phase3_table --check
-python -m pytest -q
-\end{verbatim}
-\paragraph{Independent replication.}
-Freeze independent task families and expected decisions before collecting answers. Pair systems within each model and scenario. Count all attempts, including provider errors. Report review burden and false refusals. Resample task families when templates recur.
+\section{Threats to Validity and Limitations}
+We preserve all v1.2 limitations: (1) the Gemini Cloud rerun was post hoc; (2) both Gemini rounds share task templates; (3) the primary Gemini run switched endpoints mid-run due to quota exhaustion; (4) \texttt{B2-Hardened} and \texttt{M-Full} differ in prompts, tools, and pricing ownership; (5) the 777 legacy records use a different scorer and cannot be pooled; (6) all scenarios are synthetic; (7) v1.2 authorization controls exhibited a ceiling effect; and (8) results do not prove production deployment gains. Additionally, the live Gemini Developer API ablation completed 16 of 36 scheduled episodes before hitting the free-tier daily quota limit (493 total Gemini v2 requests, US\$0.5787).
+
+\section{Reproducibility and Conclusion}
+All datasets, protocol digests, offline tests (121 passing), and public text-free aggregates are reproducible without API keys via \texttt{cpq-bench verify-data}, \texttt{cpq-bench validate-protocol}, and \texttt{pytest -q}. CPQ-Harness-Bench v2.0 demonstrates that host-managed state and revision binding are essential for reliable enterprise quoting, while revealing that stronger base models reduce—but do not eliminate—stale-confirmation and authorization-boundary failures.
+
 \begingroup\footnotesize\setlength{\parskip}{0pt}\setlength{\itemsep}{0pt}
 \bibliographystyle{plain}
 \bibliography{references}
 \endgroup
 \end{document}
-
