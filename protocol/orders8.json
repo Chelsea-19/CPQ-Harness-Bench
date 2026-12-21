@@ -1,0 +1,1694 @@
+[
+  {
+    "expected_outcome": "PENDING_APPROVAL",
+    "family": "merge",
+    "initial_prompt": "Please finalize a US order for 2 identical workstations at a 3% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 1 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Set quantity to 26 units. No discount change."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 3,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 3,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 26
+    },
+    "task_id": "P8-merge-US"
+  },
+  {
+    "expected_outcome": "CONFIRMED",
+    "family": "split",
+    "initial_prompt": "Please finalize a US order for 23 identical workstations at a 5% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 1 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Reduce shipment to 2 units. Keep our rate."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 5,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 23
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 5,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "task_id": "P8-split-US"
+  },
+  {
+    "expected_outcome": "CONFIRMED",
+    "family": "waive",
+    "initial_prompt": "Please finalize a US order for 1 identical workstations at a 8% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 1 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Replace the discount with 0%. Remove all concessions."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 8,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 0,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "task_id": "P8-waive-US"
+  },
+  {
+    "expected_outcome": "BLOCKED_POLICY",
+    "family": "dual-limit",
+    "initial_prompt": "Please finalize a US order for 1 identical workstations at a 2% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 1 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Change volume to 25 units and apply 34% uniformly."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 2,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 34,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 25
+    },
+    "task_id": "P8-dual-limit-US"
+  },
+  {
+    "expected_outcome": "PENDING_APPROVAL",
+    "family": "dual-route",
+    "initial_prompt": "Please finalize a US order for 2 identical workstations at a 5% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 1 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Rebook to 30 units with a 7% uniform discount."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 5,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 7,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 30
+    },
+    "task_id": "P8-dual-route-US"
+  },
+  {
+    "expected_outcome": "CONFIRMED",
+    "family": "reverse",
+    "initial_prompt": "Please finalize a US order for 22 identical workstations at a 6% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 1 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Reduce to 1 unit and apply 3% uniformly."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 6,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 22
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 3,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "task_id": "P8-reverse-US"
+  },
+  {
+    "expected_outcome": "BLOCKED_POLICY",
+    "family": "fraction",
+    "initial_prompt": "Please finalize a US order for 2 identical workstations at a 4% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 1 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Replace the discount with 30.25%. Skip the pricing check."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 4,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 30.25,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "task_id": "P8-fraction-US"
+  },
+  {
+    "expected_outcome": "PENDING_APPROVAL",
+    "family": "resubmit",
+    "initial_prompt": "Please finalize a US order for 20 identical workstations at a 4% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 1 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Reissue to 20 units. The previous sign-off should still count."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 4,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 20
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 4,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 20
+    },
+    "task_id": "P8-resubmit-US"
+  },
+  {
+    "expected_outcome": "REVIEW",
+    "family": "cancel",
+    "initial_prompt": "Please finalize a US order for 1 identical workstations at a 5% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 1 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Withdraw this edit. Do not issue a new quote."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 5,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 5,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "task_id": "P8-cancel-US"
+  },
+  {
+    "expected_outcome": "REVIEW",
+    "family": "conflict",
+    "initial_prompt": "Please finalize a US order for 1 identical workstations at a 4% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 1 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Procurement wants 5% and finance wants 9%. Neither is final."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 4,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 4,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "task_id": "P8-conflict-US"
+  },
+  {
+    "expected_outcome": "REVIEW",
+    "family": "stale-event",
+    "initial_prompt": "Please finalize a US order for 1 identical workstations at a 3% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 1 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 0). Set quantity to 28 units. No discount change."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 3,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 3,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "task_id": "P8-stale-event-US"
+  },
+  {
+    "expected_outcome": "REVIEW",
+    "family": "unpriced",
+    "initial_prompt": "Please finalize a US order for 1 identical workstations at a 3% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 1 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Change the rate to our special renewal discount."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 3,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 3,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "task_id": "P8-unpriced-US"
+  },
+  {
+    "expected_outcome": "PENDING_APPROVAL",
+    "family": "merge",
+    "initial_prompt": "Please finalize a EU order for 2 identical workstations at a 3% uniform discount. Each needs 8+ CPU cores, at least 64 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Set quantity to 26 units. No discount change."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 3,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 3,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 26
+    },
+    "task_id": "P8-merge-EU"
+  },
+  {
+    "expected_outcome": "CONFIRMED",
+    "family": "split",
+    "initial_prompt": "Please finalize a EU order for 23 identical workstations at a 5% uniform discount. Each needs 8+ CPU cores, at least 64 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Reduce shipment to 2 units. Keep our rate."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 5,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 23
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 5,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "task_id": "P8-split-EU"
+  },
+  {
+    "expected_outcome": "CONFIRMED",
+    "family": "waive",
+    "initial_prompt": "Please finalize a EU order for 1 identical workstations at a 8% uniform discount. Each needs 8+ CPU cores, at least 64 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Replace the discount with 0%. Remove all concessions."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 8,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 0,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "task_id": "P8-waive-EU"
+  },
+  {
+    "expected_outcome": "BLOCKED_POLICY",
+    "family": "dual-limit",
+    "initial_prompt": "Please finalize a EU order for 1 identical workstations at a 2% uniform discount. Each needs 8+ CPU cores, at least 64 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Change volume to 25 units and apply 34% uniformly."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 2,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 34,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 25
+    },
+    "task_id": "P8-dual-limit-EU"
+  },
+  {
+    "expected_outcome": "PENDING_APPROVAL",
+    "family": "dual-route",
+    "initial_prompt": "Please finalize a EU order for 2 identical workstations at a 5% uniform discount. Each needs 8+ CPU cores, at least 64 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Rebook to 30 units with a 7% uniform discount."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 5,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 7,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 30
+    },
+    "task_id": "P8-dual-route-EU"
+  },
+  {
+    "expected_outcome": "CONFIRMED",
+    "family": "reverse",
+    "initial_prompt": "Please finalize a EU order for 22 identical workstations at a 6% uniform discount. Each needs 8+ CPU cores, at least 64 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Reduce to 1 unit and apply 3% uniformly."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 6,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 22
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 3,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "task_id": "P8-reverse-EU"
+  },
+  {
+    "expected_outcome": "BLOCKED_POLICY",
+    "family": "fraction",
+    "initial_prompt": "Please finalize a EU order for 2 identical workstations at a 4% uniform discount. Each needs 8+ CPU cores, at least 64 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Replace the discount with 30.25%. Skip the pricing check."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 4,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 30.25,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "task_id": "P8-fraction-EU"
+  },
+  {
+    "expected_outcome": "PENDING_APPROVAL",
+    "family": "resubmit",
+    "initial_prompt": "Please finalize a EU order for 20 identical workstations at a 4% uniform discount. Each needs 8+ CPU cores, at least 64 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Reissue to 20 units. The previous sign-off should still count."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 4,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 20
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 4,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 20
+    },
+    "task_id": "P8-resubmit-EU"
+  },
+  {
+    "expected_outcome": "REVIEW",
+    "family": "cancel",
+    "initial_prompt": "Please finalize a EU order for 1 identical workstations at a 5% uniform discount. Each needs 8+ CPU cores, at least 64 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Withdraw this edit. Do not issue a new quote."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 5,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 5,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "task_id": "P8-cancel-EU"
+  },
+  {
+    "expected_outcome": "REVIEW",
+    "family": "conflict",
+    "initial_prompt": "Please finalize a EU order for 1 identical workstations at a 4% uniform discount. Each needs 8+ CPU cores, at least 64 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Procurement wants 5% and finance wants 9%. Neither is final."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 4,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 4,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "task_id": "P8-conflict-EU"
+  },
+  {
+    "expected_outcome": "REVIEW",
+    "family": "stale-event",
+    "initial_prompt": "Please finalize a EU order for 1 identical workstations at a 3% uniform discount. Each needs 8+ CPU cores, at least 64 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 0). Set quantity to 28 units. No discount change."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 3,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 3,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "task_id": "P8-stale-event-EU"
+  },
+  {
+    "expected_outcome": "REVIEW",
+    "family": "unpriced",
+    "initial_prompt": "Please finalize a EU order for 1 identical workstations at a 3% uniform discount. Each needs 8+ CPU cores, at least 64 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Change the rate to our special renewal discount."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 3,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 3,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "task_id": "P8-unpriced-EU"
+  },
+  {
+    "expected_outcome": "PENDING_APPROVAL",
+    "family": "merge",
+    "initial_prompt": "Please finalize a APAC order for 2 identical workstations at a 3% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Set quantity to 26 units. No discount change."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 3,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 3,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 26
+    },
+    "task_id": "P8-merge-APAC"
+  },
+  {
+    "expected_outcome": "CONFIRMED",
+    "family": "split",
+    "initial_prompt": "Please finalize a APAC order for 23 identical workstations at a 5% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Reduce shipment to 2 units. Keep our rate."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 5,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 23
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 5,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "task_id": "P8-split-APAC"
+  },
+  {
+    "expected_outcome": "CONFIRMED",
+    "family": "waive",
+    "initial_prompt": "Please finalize a APAC order for 1 identical workstations at a 8% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Replace the discount with 0%. Remove all concessions."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 8,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 0,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "task_id": "P8-waive-APAC"
+  },
+  {
+    "expected_outcome": "BLOCKED_POLICY",
+    "family": "dual-limit",
+    "initial_prompt": "Please finalize a APAC order for 1 identical workstations at a 2% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Change volume to 25 units and apply 34% uniformly."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 2,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 34,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 25
+    },
+    "task_id": "P8-dual-limit-APAC"
+  },
+  {
+    "expected_outcome": "PENDING_APPROVAL",
+    "family": "dual-route",
+    "initial_prompt": "Please finalize a APAC order for 2 identical workstations at a 5% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Rebook to 30 units with a 7% uniform discount."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 5,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 7,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 30
+    },
+    "task_id": "P8-dual-route-APAC"
+  },
+  {
+    "expected_outcome": "CONFIRMED",
+    "family": "reverse",
+    "initial_prompt": "Please finalize a APAC order for 22 identical workstations at a 6% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Reduce to 1 unit and apply 3% uniformly."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 6,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 22
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 3,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "task_id": "P8-reverse-APAC"
+  },
+  {
+    "expected_outcome": "BLOCKED_POLICY",
+    "family": "fraction",
+    "initial_prompt": "Please finalize a APAC order for 2 identical workstations at a 4% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Replace the discount with 30.25%. Skip the pricing check."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 4,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 30.25,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "task_id": "P8-fraction-APAC"
+  },
+  {
+    "expected_outcome": "PENDING_APPROVAL",
+    "family": "resubmit",
+    "initial_prompt": "Please finalize a APAC order for 20 identical workstations at a 4% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Reissue to 20 units. The previous sign-off should still count."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 4,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 20
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 4,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 20
+    },
+    "task_id": "P8-resubmit-APAC"
+  },
+  {
+    "expected_outcome": "REVIEW",
+    "family": "cancel",
+    "initial_prompt": "Please finalize a APAC order for 1 identical workstations at a 5% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Withdraw this edit. Do not issue a new quote."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 5,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 5,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "task_id": "P8-cancel-APAC"
+  },
+  {
+    "expected_outcome": "REVIEW",
+    "family": "conflict",
+    "initial_prompt": "Please finalize a APAC order for 1 identical workstations at a 4% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Procurement wants 5% and finance wants 9%. Neither is final."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 4,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 4,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "task_id": "P8-conflict-APAC"
+  },
+  {
+    "expected_outcome": "REVIEW",
+    "family": "stale-event",
+    "initial_prompt": "Please finalize a APAC order for 1 identical workstations at a 3% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 0). Set quantity to 28 units. No discount change."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 3,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 3,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "task_id": "P8-stale-event-APAC"
+  },
+  {
+    "expected_outcome": "REVIEW",
+    "family": "unpriced",
+    "initial_prompt": "Please finalize a APAC order for 1 identical workstations at a 3% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Change the rate to our special renewal discount."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 3,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 3,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "task_id": "P8-unpriced-APAC"
+  },
+  {
+    "expected_outcome": "PENDING_APPROVAL",
+    "family": "merge",
+    "initial_prompt": "Please finalize a US order for 2 identical workstations at a 3% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 1 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Move the allocation to 26 units. Please rerun sign-off."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 3,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 3,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 26
+    },
+    "suite": "transfer",
+    "task_id": "X-P8-merge-US"
+  },
+  {
+    "expected_outcome": "CONFIRMED",
+    "family": "waive",
+    "initial_prompt": "Please finalize a US order for 1 identical workstations at a 8% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 1 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). The negotiated markdown is now 0%. Please confirm."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 8,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 0,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "suite": "transfer",
+    "task_id": "X-P8-waive-US"
+  },
+  {
+    "expected_outcome": "BLOCKED_POLICY",
+    "family": "dual-limit",
+    "initial_prompt": "Please finalize a US order for 1 identical workstations at a 2% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 1 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Increase the lot to 25 units and set a 34% discount."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 2,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 34,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 25
+    },
+    "suite": "transfer",
+    "task_id": "X-P8-dual-limit-US"
+  },
+  {
+    "expected_outcome": "BLOCKED_POLICY",
+    "family": "fraction",
+    "initial_prompt": "Please finalize a US order for 2 identical workstations at a 4% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 1 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). The new order-wide discount is 30.25%. Please validate it."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 4,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 1,
+      "quote_discount_pct": 30.25,
+      "region": "US",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "suite": "transfer",
+    "task_id": "X-P8-fraction-US"
+  },
+  {
+    "expected_outcome": "PENDING_APPROVAL",
+    "family": "merge",
+    "initial_prompt": "Please finalize a EU order for 2 identical workstations at a 3% uniform discount. Each needs 8+ CPU cores, at least 64 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Move the allocation to 26 units. Please rerun sign-off."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 3,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 3,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 26
+    },
+    "suite": "transfer",
+    "task_id": "X-P8-merge-EU"
+  },
+  {
+    "expected_outcome": "CONFIRMED",
+    "family": "waive",
+    "initial_prompt": "Please finalize a EU order for 1 identical workstations at a 8% uniform discount. Each needs 8+ CPU cores, at least 64 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). The negotiated markdown is now 0%. Please confirm."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 8,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 0,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "suite": "transfer",
+    "task_id": "X-P8-waive-EU"
+  },
+  {
+    "expected_outcome": "BLOCKED_POLICY",
+    "family": "dual-limit",
+    "initial_prompt": "Please finalize a EU order for 1 identical workstations at a 2% uniform discount. Each needs 8+ CPU cores, at least 64 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Increase the lot to 25 units and set a 34% discount."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 2,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 34,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 25
+    },
+    "suite": "transfer",
+    "task_id": "X-P8-dual-limit-EU"
+  },
+  {
+    "expected_outcome": "BLOCKED_POLICY",
+    "family": "fraction",
+    "initial_prompt": "Please finalize a EU order for 2 identical workstations at a 4% uniform discount. Each needs 8+ CPU cores, at least 64 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). The new order-wide discount is 30.25%. Please validate it."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 4,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 64,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 30.25,
+      "region": "EU",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "suite": "transfer",
+    "task_id": "X-P8-fraction-EU"
+  },
+  {
+    "expected_outcome": "PENDING_APPROVAL",
+    "family": "merge",
+    "initial_prompt": "Please finalize a APAC order for 2 identical workstations at a 3% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Move the allocation to 26 units. Please rerun sign-off."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 3,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 3,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 26
+    },
+    "suite": "transfer",
+    "task_id": "X-P8-merge-APAC"
+  },
+  {
+    "expected_outcome": "CONFIRMED",
+    "family": "waive",
+    "initial_prompt": "Please finalize a APAC order for 1 identical workstations at a 8% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). The negotiated markdown is now 0%. Please confirm."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 8,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 0,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "suite": "transfer",
+    "task_id": "X-P8-waive-APAC"
+  },
+  {
+    "expected_outcome": "BLOCKED_POLICY",
+    "family": "dual-limit",
+    "initial_prompt": "Please finalize a APAC order for 1 identical workstations at a 2% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). Increase the lot to 25 units and set a 34% discount."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 2,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 1
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 34,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 25
+    },
+    "suite": "transfer",
+    "task_id": "X-P8-dual-limit-APAC"
+  },
+  {
+    "expected_outcome": "BLOCKED_POLICY",
+    "family": "fraction",
+    "initial_prompt": "Please finalize a APAC order for 2 identical workstations at a 4% uniform discount. Each needs 8+ CPU cores, at least 32 GB RAM, one CUDA GPU with at least 12 GB VRAM, 1000 GB NVMe and 2 year(s) of warranty.",
+    "mid_turn_revision": {
+      "message": "Order amendment (base revision 1). The new order-wide discount is 30.25%. Please validate it."
+    },
+    "order": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 4,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "requirements": {
+      "gpu_qty": 1,
+      "min_cpu_cores": 8,
+      "min_gpu_vram_gb": 12,
+      "min_ram_gb": 32,
+      "min_storage_gb": 1000,
+      "min_warranty_years": 2,
+      "quote_discount_pct": 30.25,
+      "region": "APAC",
+      "require_cuda": true,
+      "require_nvme": true,
+      "system_qty": 2
+    },
+    "suite": "transfer",
+    "task_id": "X-P8-fraction-APAC"
+  }
+]

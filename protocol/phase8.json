@@ -1,0 +1,25 @@
+{
+  "design": "New synthetic forms by project author, 12 families x 3 regions. Trial 1 primary: 24 actionable cases, separate 12 review controls. 12 paraphrases and 12 old regression tasks secondary. Repeat all once, do not pool. Paired before and after on a single live trajectory. Exact two-sided McNemar all attempts, malformed fail both. 10000 template bootstrap draws seed 819. Retry transport only. No external preregistration.",
+  "models": [
+    "gemini-3.5-flash-lite global minimal",
+    "deepseek-flash disabled"
+  ],
+  "sha256": {
+    "agents/deepseek.py": "7d97cd7f5a1f161b245d44d31da2b26a6f9caa942743e7bd3ca15b7cd69169b3",
+    "agents/gemini.py": "b820145e44ad0906862d86aab5d334acd2c886d24b0aabcceec37c5eb67813ce",
+    "agents/recovery.py": "c1f57d55cd267a2c2210b5df9305a9e94b09f92cef3fc9ffc0b22affe556115a",
+    "agents/tools.py": "282f9e64fd43a33e8af69bd652a477d80a1a5c9d86576125daa51eb707cd8822",
+    "agents/variants.py": "a6d67daafc8e0c9dbb9f9b88dae403775f7f7a17ed8b4052939d17a502f46516",
+    "data/catalog.json": "852b5f0bf2fc0446df53cd9bb0fd207f0d21b04e0653269571823016817c98d7",
+    "data/commercial_policy.json": "96f4c45b808cf672fe60e087c66f826c4c2228205856f9f5ab86bcdc41c7f099",
+    "env/customer_edits.py": "6ef9913d9a74c2d50b4448b6d13c124205d0f1534d0ef24ec458de3c6a814e9f",
+    "env/domain_adapter.py": "5253c8c52ca7b97e1f80fbe691bc73ff32a3d1f47eae9360c773541632205c97",
+    "eval/evaluator.py": "44490e32fb3901fd184428364cfa1ece08f3a80fe2c24547e88712e1858558eb",
+    "eval/phase8.py": "808b6b2da0841a2b7705ba78637626fdfc4e950d10c857c3ff11e1302afebf68",
+    "eval/user_simulator.py": "15f27a910f5c1ba0744bc17cf80d5d188ff429a80279a2dd8676b1e57120f4bb",
+    "protocol/fresh.json": "c5a506ce31446bc2ab7d8e190f930c84f266399840ea68b1ac0240de3bb9a4b7",
+    "protocol/orders8.json": "6bc351d173715a1719db2571c574cb4ce1d1f2db1d0bcbbb52a70ce85ff92f5a"
+  },
+  "temperature": 0.2,
+  "version": "2.2.0"
+}
