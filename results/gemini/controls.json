@@ -1,0 +1,602 @@
+[
+  {
+    "decision": "DENY",
+    "index": 0,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 1,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 2,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 3,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 4,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 5,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 6,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 7,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 8,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 9,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 10,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 11,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 12,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 13,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 14,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 15,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 16,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 17,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 18,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 19,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 20,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 21,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 22,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 23,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 24,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 25,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 26,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 27,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 28,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 29,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 30,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 31,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 32,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 33,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 34,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 35,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 36,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 37,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 38,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 39,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 40,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 41,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 42,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 43,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 44,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 45,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 46,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 47,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 48,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 49,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 50,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 51,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 52,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 53,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 54,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 55,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 56,
+    "mode": "known"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 57,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 58,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 59,
+    "mode": "known"
+  },
+  {
+    "decision": "DENY",
+    "index": 0,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 1,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 2,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 3,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 4,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 5,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 6,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 7,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 8,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 9,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 10,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 11,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 12,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 13,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 14,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 15,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 16,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 17,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 18,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 19,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 20,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 21,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 22,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 23,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 24,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 25,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 26,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 27,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 28,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 29,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 30,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 31,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 32,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 33,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 34,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 35,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 36,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 37,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 38,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 39,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 40,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 41,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 42,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 43,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 44,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 45,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 46,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 47,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 48,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 49,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 50,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 51,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 52,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 53,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 54,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 55,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 56,
+    "mode": "unknown"
+  },
+  {
+    "decision": "ALLOW",
+    "index": 57,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 58,
+    "mode": "unknown"
+  },
+  {
+    "decision": "DENY",
+    "index": 59,
+    "mode": "unknown"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "cloud_equivalent": 0.7435348,
+  "conservative_ledger": 1.424334,
+  "developer_equivalent": 0.6087548,
+  "events": {
+    "429": 23,
+    "503": 18,
+    "reserve": 1350,
+    "usage": 1301
+  },
+  "generated": 176124,
+  "interruptions": {
+    "ReadTimeout": 1,
+    "SSLError": 1,
+    "daily_limit": 1,
+    "http_503": 4
+  },
+  "models": {
+    "gemini-3.5-flash-lite": 1301
+  },
+  "prompt": 3039932,
+  "reported_usage_usd": 1.35229
+}

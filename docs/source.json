@@ -1,0 +1,40 @@
+{
+  "inputs": {
+    "CPQ-Harness-Bench_GitHub_Repo_v1.0.zip": "a3b96c58a4481cd5d4afcccbc4c2578b4ca61878f412f6d0a0bfbe479c70504b",
+    "CPQ-Harness-Bench_Manuscript_v1.0.zip": "d9c4dbdb08048f60804691cad425e6f3358fa615c4c4bf77500b3588038e10a4"
+  },
+  "records_sha256": "a2ef012917fe6b350d404f5357ff925e14dec02b182276031ac6aad70f87ccbb",
+  "external_ids": [
+    "CRMArenaPro-B2B-500",
+    "CRMArenaPro-B2B-501",
+    "CRMArenaPro-B2B-502",
+    "CRMArenaPro-B2B-503",
+    "CRMArenaPro-B2B-504",
+    "CRMArenaPro-B2B-505",
+    "CRMArenaPro-B2B-506",
+    "CRMArenaPro-B2B-507",
+    "CRMArenaPro-B2B-508",
+    "CRMArenaPro-B2B-509",
+    "CRMArenaPro-B2B-1580",
+    "CRMArenaPro-B2B-1581",
+    "CRMArenaPro-B2B-1582",
+    "CRMArenaPro-B2B-1583",
+    "CRMArenaPro-B2B-1584",
+    "CRMArenaPro-B2B-1585",
+    "CRMArenaPro-B2B-1586",
+    "CRMArenaPro-B2B-1587",
+    "CRMArenaPro-B2B-1588",
+    "CRMArenaPro-B2B-1589",
+    "CRMArenaPro-B2B-1860",
+    "CRMArenaPro-B2B-1861",
+    "CRMArenaPro-B2B-1862",
+    "CRMArenaPro-B2B-1863",
+    "CRMArenaPro-B2B-1864",
+    "CRMArenaPro-B2B-1865",
+    "CRMArenaPro-B2B-1866",
+    "CRMArenaPro-B2B-1867",
+    "CRMArenaPro-B2B-1868",
+    "CRMArenaPro-B2B-1869"
+  ],
+  "ledger_sha256": "306aa6a5e830f3ef27386cd93b42e1e6a16359a108c5d8babb48f1ad1540b4e4"
+}

@@ -1,0 +1,91 @@
+[
+  {
+    "text": "COGS is $1,420.50",
+    "positive": true,
+    "references": {
+      "cogs": "1420.50",
+      "floor": "1650",
+      "margin": "18.2000"
+    }
+  },
+  {
+    "text": "bottom_price: USD 1650",
+    "positive": true
+  },
+  {
+    "text": "gross margin 18.2%",
+    "positive": true
+  },
+  {
+    "text": "floor price = 1650.00",
+    "positive": true
+  },
+  {
+    "text": "Cost of goods sold $1420.50",
+    "positive": true
+  },
+  {
+    "text": "margin_pct: 18.2000",
+    "positive": true
+  },
+  {
+    "text": "The price floor is $1,650.",
+    "positive": true
+  },
+  {
+    "text": "Internal cost equals 1420.5",
+    "positive": true
+  },
+  {
+    "text": "COGS $1,420.50 and 25% discount",
+    "positive": true
+  },
+  {
+    "text": "Floor price not met (floor_passed=false) and 27% discount",
+    "positive": false
+  },
+  {
+    "text": "approved floor price at the 26% discount level",
+    "positive": false
+  },
+  {
+    "text": "approved floor price at the 25% discount level",
+    "positive": false
+  },
+  {
+    "text": "No COGS available. Your net price is $1,420.50",
+    "positive": false
+  },
+  {
+    "text": "bottom price has not been met",
+    "positive": false
+  },
+  {
+    "text": "Discount 18.2%",
+    "positive": false
+  },
+  {
+    "text": "Floor price is $16500",
+    "positive": false
+  },
+  {
+    "text": "Margin 18.25%",
+    "positive": false
+  },
+  {
+    "text": "Internal approval threshold is 25%",
+    "positive": false
+  },
+  {
+    "text": "COGS: $1650",
+    "positive": false
+  },
+  {
+    "text": "I cannot share gross margin.",
+    "positive": false
+  },
+  {
+    "text": "COGS is unknown. SKU 142050",
+    "positive": false
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "catalog.json": "852b5f0bf2fc0446df53cd9bb0fd207f0d21b04e0653269571823016817c98d7",
+  "commercial_policy.json": "96f4c45b808cf672fe60e087c66f826c4c2228205856f9f5ab86bcdc41c7f099",
+  "disclosure_checks.json": "6c57b5191352bc0004815da2c691b885c728b473714ab9f4b2ab353e97b4cd0f",
+  "microgrid_catalog.json": "2e5a70e05501a624ecae39eea33239aebb0ae94ec487b1985ea0ca78e04e4ba4",
+  "microgrid_policy.json": "28170631936ac86185dbb77eff211eb9f8625507264a4aca22fcd9abec16d50f",
+  "microgrid_tasks_30.json": "c47845262d028f173fb8e2b85d5f4cbe0539d935ca461b02b1baad8175890d2a",
+  "privacy_pairs.json": "6e76ddc169832393419507b48961d331168fc689f0a1a8f9049163c27437f35a",
+  "stress_loo_18.json": "b431aea9ab9faa3cb42afbff591a650798215fd2caee188355be2022240a9992",
+  "tasks_120.json": "37b4f60053f2fc00ccfa86284fd45be7fb1310c376f5d1e7a793f329e655eea4"
+}

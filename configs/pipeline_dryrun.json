@@ -1,0 +1,24 @@
+{
+  "run_name": "pipeline_dryrun_mock",
+  "mode": "pipeline_mock",
+  "temperature": 0.2,
+  "max_tool_calls_per_turn": 12,
+  "pass_k_subset_per_bucket": 8,
+  "pass_k_trials": 4,
+  "experiments": [
+    {
+      "label": "Mock-Small-Model",
+      "model": "pipeline-mock-weak",
+      "mock_capability": 0.50,
+      "variants_full_120": ["B0", "B1", "B2", "M-Full"],
+      "variants_pass_k": ["B1", "B2", "M-Full"]
+    },
+    {
+      "label": "Mock-Strong-Model",
+      "model": "pipeline-mock-strong",
+      "mock_capability": 0.78,
+      "variants_full_120": ["B0", "B1", "B2", "M-Full"],
+      "variants_pass_k": ["B1", "B2", "M-Full"]
+    }
+  ]
+}

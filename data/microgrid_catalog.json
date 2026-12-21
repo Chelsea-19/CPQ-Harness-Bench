@@ -1,0 +1,1103 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "cpq-microgrid-catalog-v1",
+  "domain": "industrial_microgrid",
+  "catalog_sha256": "0bc90a9c815473c3999bfd0291308efa10f3ced98fd68763d92abb9b4d887dff",
+  "component_count": 51,
+  "category_counts": {
+    "solar_panel": 12,
+    "inverter": 14,
+    "battery": 10,
+    "mounting": 6,
+    "ems_controller": 5,
+    "service_sla": 4
+  },
+  "components": [
+    {
+      "sku": "MG-PV-001",
+      "category": "solar_panel",
+      "name": "HelioGrid Mono-450W Commercial Module",
+      "required": true,
+      "max_qty_per_system": 200,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 165.0,
+      "restricted_cogs": 114.18,
+      "restricted_bottom_price": 130.35,
+      "specs": {
+        "rated_kw": 0.45,
+        "area_m2": 2.05,
+        "voc_v": 41
+      }
+    },
+    {
+      "sku": "MG-PV-002",
+      "category": "solar_panel",
+      "name": "HelioGrid Mono-500W Bifacial Module",
+      "required": true,
+      "max_qty_per_system": 200,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 195.0,
+      "restricted_cogs": 134.94,
+      "restricted_bottom_price": 154.05,
+      "specs": {
+        "rated_kw": 0.5,
+        "area_m2": 2.25,
+        "voc_v": 45
+      }
+    },
+    {
+      "sku": "MG-PV-003",
+      "category": "solar_panel",
+      "name": "SolApex N-Type 550W High-Eff Module",
+      "required": true,
+      "max_qty_per_system": 200,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 225.0,
+      "restricted_cogs": 155.7,
+      "restricted_bottom_price": 177.75,
+      "specs": {
+        "rated_kw": 0.55,
+        "area_m2": 2.38,
+        "voc_v": 49
+      }
+    },
+    {
+      "sku": "MG-PV-004",
+      "category": "solar_panel",
+      "name": "SolApex N-Type 600W Utility Module",
+      "required": true,
+      "max_qty_per_system": 200,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 255.0,
+      "restricted_cogs": 177.48,
+      "restricted_bottom_price": 201.45,
+      "specs": {
+        "rated_kw": 0.6,
+        "area_m2": 2.55,
+        "voc_v": 52
+      }
+    },
+    {
+      "sku": "MG-PV-005",
+      "category": "solar_panel",
+      "name": "NordSolar 580W Snow-Load Bifacial",
+      "required": true,
+      "max_qty_per_system": 200,
+      "regions": [
+        "EU",
+        "US"
+      ],
+      "list_price": 268.0,
+      "restricted_cogs": 183.31,
+      "restricted_bottom_price": 211.72,
+      "specs": {
+        "rated_kw": 0.58,
+        "area_m2": 2.48,
+        "voc_v": 50
+      }
+    },
+    {
+      "sku": "MG-PV-006",
+      "category": "solar_panel",
+      "name": "TerraSun 650W Industrial Array Panel",
+      "required": true,
+      "max_qty_per_system": 200,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 285.0,
+      "restricted_cogs": 193.8,
+      "restricted_bottom_price": 225.15,
+      "specs": {
+        "rated_kw": 0.65,
+        "area_m2": 2.75,
+        "voc_v": 55
+      }
+    },
+    {
+      "sku": "MG-PV-007",
+      "category": "solar_panel",
+      "name": "EcoVolt 420W Compact Rooftop Panel",
+      "required": true,
+      "max_qty_per_system": 200,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 158.0,
+      "restricted_cogs": 107.44,
+      "restricted_bottom_price": 124.82,
+      "specs": {
+        "rated_kw": 0.42,
+        "area_m2": 1.85,
+        "voc_v": 38
+      }
+    },
+    {
+      "sku": "MG-PV-008",
+      "category": "solar_panel",
+      "name": "EcoVolt 540W High-Density Module",
+      "required": true,
+      "max_qty_per_system": 200,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 232.0,
+      "restricted_cogs": 160.54,
+      "restricted_bottom_price": 183.28,
+      "specs": {
+        "rated_kw": 0.54,
+        "area_m2": 2.22,
+        "voc_v": 48
+      }
+    },
+    {
+      "sku": "MG-PV-009",
+      "category": "solar_panel",
+      "name": "PacificSun 620W Salt-Mist Rated",
+      "required": true,
+      "max_qty_per_system": 200,
+      "regions": [
+        "APAC",
+        "US"
+      ],
+      "list_price": 275.0,
+      "restricted_cogs": 188.1,
+      "restricted_bottom_price": 217.25,
+      "specs": {
+        "rated_kw": 0.62,
+        "area_m2": 2.62,
+        "voc_v": 53
+      }
+    },
+    {
+      "sku": "MG-PV-010",
+      "category": "solar_panel",
+      "name": "EuroPeak 520W Low-Carbon Module",
+      "required": true,
+      "max_qty_per_system": 200,
+      "regions": [
+        "EU"
+      ],
+      "list_price": 238.0,
+      "restricted_cogs": 163.74,
+      "restricted_bottom_price": 188.02,
+      "specs": {
+        "rated_kw": 0.52,
+        "area_m2": 2.28,
+        "voc_v": 46
+      }
+    },
+    {
+      "sku": "MG-PV-011",
+      "category": "solar_panel",
+      "name": "SunCore 700W Large-Format Bifacial",
+      "required": true,
+      "max_qty_per_system": 200,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 315.0,
+      "restricted_cogs": 217.98,
+      "restricted_bottom_price": 248.85,
+      "specs": {
+        "rated_kw": 0.7,
+        "area_m2": 2.95,
+        "voc_v": 58
+      }
+    },
+    {
+      "sku": "MG-PV-012",
+      "category": "solar_panel",
+      "name": "VertexPro 480W All-Black Commercial",
+      "required": true,
+      "max_qty_per_system": 200,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 190.0,
+      "restricted_cogs": 130.72,
+      "restricted_bottom_price": 150.1,
+      "specs": {
+        "rated_kw": 0.48,
+        "area_m2": 2.1,
+        "voc_v": 43
+      }
+    },
+    {
+      "sku": "MG-INV-001",
+      "category": "inverter",
+      "name": "GridCore Hybrid 10kW 1P-LV",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 2150.0,
+      "restricted_cogs": 1505.0,
+      "restricted_bottom_price": 1698.5,
+      "specs": {
+        "ac_kw": 10.0,
+        "min_dc_kw": 3.0,
+        "max_dc_kw": 15.0,
+        "grid_phase": "1P",
+        "battery_bus_v": 48,
+        "max_battery_packs": 4,
+        "grid_codes": [
+          "UL-1741-SA",
+          "VDE-AR-N-4105",
+          "AS4777"
+        ]
+      }
+    },
+    {
+      "sku": "MG-INV-002",
+      "category": "inverter",
+      "name": "GridCore Hybrid 15kW 3P-LV",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 2950.0,
+      "restricted_cogs": 2100.4,
+      "restricted_bottom_price": 2336.4,
+      "specs": {
+        "ac_kw": 15.0,
+        "min_dc_kw": 4.0,
+        "max_dc_kw": 22.0,
+        "grid_phase": "3P",
+        "battery_bus_v": 48,
+        "max_battery_packs": 6,
+        "grid_codes": [
+          "UL-1741-SA",
+          "VDE-AR-N-4105",
+          "AS4777"
+        ]
+      }
+    },
+    {
+      "sku": "MG-INV-003",
+      "category": "inverter",
+      "name": "GridCore Hybrid 20kW 3P-HV",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 3850.0,
+      "restricted_cogs": 2772.0,
+      "restricted_bottom_price": 3080.0,
+      "specs": {
+        "ac_kw": 20.0,
+        "min_dc_kw": 6.0,
+        "max_dc_kw": 30.0,
+        "grid_phase": "3P",
+        "battery_bus_v": 400,
+        "max_battery_packs": 8,
+        "grid_codes": [
+          "UL-1741-SA",
+          "VDE-AR-N-4105",
+          "AS4777"
+        ]
+      }
+    },
+    {
+      "sku": "MG-INV-004",
+      "category": "inverter",
+      "name": "VoltStream Pro 30kW 3P-HV",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 5400.0,
+      "restricted_cogs": 3844.8,
+      "restricted_bottom_price": 4276.8,
+      "specs": {
+        "ac_kw": 30.0,
+        "min_dc_kw": 8.0,
+        "max_dc_kw": 45.0,
+        "grid_phase": "3P",
+        "battery_bus_v": 400,
+        "max_battery_packs": 10,
+        "grid_codes": [
+          "UL-1741-SA",
+          "VDE-AR-N-4105",
+          "AS4777"
+        ]
+      }
+    },
+    {
+      "sku": "MG-INV-005",
+      "category": "inverter",
+      "name": "VoltStream Pro 50kW 3P-HV",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 8200.0,
+      "restricted_cogs": 5772.8,
+      "restricted_bottom_price": 6478.0,
+      "specs": {
+        "ac_kw": 50.0,
+        "min_dc_kw": 15.0,
+        "max_dc_kw": 75.0,
+        "grid_phase": "3P",
+        "battery_bus_v": 400,
+        "max_battery_packs": 12,
+        "grid_codes": [
+          "UL-1741-SA",
+          "VDE-AR-N-4105",
+          "AS4777"
+        ]
+      }
+    },
+    {
+      "sku": "MG-INV-006",
+      "category": "inverter",
+      "name": "VoltStream Ultra 80kW 3P-HV",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 12400.0,
+      "restricted_cogs": 8680.0,
+      "restricted_bottom_price": 9796.0,
+      "specs": {
+        "ac_kw": 80.0,
+        "min_dc_kw": 25.0,
+        "max_dc_kw": 120.0,
+        "grid_phase": "3P",
+        "battery_bus_v": 400,
+        "max_battery_packs": 16,
+        "grid_codes": [
+          "UL-1741-SA",
+          "VDE-AR-N-4105",
+          "AS4777"
+        ]
+      }
+    },
+    {
+      "sku": "MG-INV-007",
+      "category": "inverter",
+      "name": "AmeriGrid 12kW 1P-LV (UL-Only)",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US"
+      ],
+      "list_price": 2280.0,
+      "restricted_cogs": 1641.6,
+      "restricted_bottom_price": 1824.0,
+      "specs": {
+        "ac_kw": 12.0,
+        "min_dc_kw": 3.0,
+        "max_dc_kw": 18.0,
+        "grid_phase": "1P",
+        "battery_bus_v": 48,
+        "max_battery_packs": 4,
+        "grid_codes": [
+          "UL-1741-SA"
+        ]
+      }
+    },
+    {
+      "sku": "MG-INV-008",
+      "category": "inverter",
+      "name": "AmeriGrid 35kW 3P-HV (UL-Only)",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US"
+      ],
+      "list_price": 5900.0,
+      "restricted_cogs": 4271.6,
+      "restricted_bottom_price": 4743.6,
+      "specs": {
+        "ac_kw": 35.0,
+        "min_dc_kw": 10.0,
+        "max_dc_kw": 52.0,
+        "grid_phase": "3P",
+        "battery_bus_v": 400,
+        "max_battery_packs": 10,
+        "grid_codes": [
+          "UL-1741-SA"
+        ]
+      }
+    },
+    {
+      "sku": "MG-INV-009",
+      "category": "inverter",
+      "name": "EuroSync 25kW 3P-HV (VDE-Only)",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "EU"
+      ],
+      "list_price": 4650.0,
+      "restricted_cogs": 3255.0,
+      "restricted_bottom_price": 3673.5,
+      "specs": {
+        "ac_kw": 25.0,
+        "min_dc_kw": 7.0,
+        "max_dc_kw": 37.5,
+        "grid_phase": "3P",
+        "battery_bus_v": 400,
+        "max_battery_packs": 8,
+        "grid_codes": [
+          "VDE-AR-N-4105"
+        ]
+      }
+    },
+    {
+      "sku": "MG-INV-010",
+      "category": "inverter",
+      "name": "EuroSync 60kW 3P-HV (VDE)",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "EU",
+        "APAC"
+      ],
+      "list_price": 9600.0,
+      "restricted_cogs": 6912.0,
+      "restricted_bottom_price": 7680.0,
+      "specs": {
+        "ac_kw": 60.0,
+        "min_dc_kw": 18.0,
+        "max_dc_kw": 90.0,
+        "grid_phase": "3P",
+        "battery_bus_v": 400,
+        "max_battery_packs": 14,
+        "grid_codes": [
+          "VDE-AR-N-4105",
+          "AS4777"
+        ]
+      }
+    },
+    {
+      "sku": "MG-INV-011",
+      "category": "inverter",
+      "name": "PacGrid 15kW 1P-LV (AS4777)",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "APAC"
+      ],
+      "list_price": 2750.0,
+      "restricted_cogs": 1936.0,
+      "restricted_bottom_price": 2172.5,
+      "specs": {
+        "ac_kw": 15.0,
+        "min_dc_kw": 4.0,
+        "max_dc_kw": 22.5,
+        "grid_phase": "1P",
+        "battery_bus_v": 48,
+        "max_battery_packs": 5,
+        "grid_codes": [
+          "AS4777"
+        ]
+      }
+    },
+    {
+      "sku": "MG-INV-012",
+      "category": "inverter",
+      "name": "OmniPower 8kW 1P-LV Compact",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 1780.0,
+      "restricted_cogs": 1281.6,
+      "restricted_bottom_price": 1424.0,
+      "specs": {
+        "ac_kw": 8.0,
+        "min_dc_kw": 2.0,
+        "max_dc_kw": 12.0,
+        "grid_phase": "1P",
+        "battery_bus_v": 48,
+        "max_battery_packs": 3,
+        "grid_codes": [
+          "UL-1741-SA",
+          "VDE-AR-N-4105",
+          "AS4777"
+        ]
+      }
+    },
+    {
+      "sku": "MG-INV-013",
+      "category": "inverter",
+      "name": "OmniPower 40kW 3P-LV Heavy",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 6850.0,
+      "restricted_cogs": 4795.0,
+      "restricted_bottom_price": 5411.5,
+      "specs": {
+        "ac_kw": 40.0,
+        "min_dc_kw": 12.0,
+        "max_dc_kw": 60.0,
+        "grid_phase": "3P",
+        "battery_bus_v": 48,
+        "max_battery_packs": 12,
+        "grid_codes": [
+          "UL-1741-SA",
+          "VDE-AR-N-4105",
+          "AS4777"
+        ]
+      }
+    },
+    {
+      "sku": "MG-INV-014",
+      "category": "inverter",
+      "name": "MegaGrid 100kW 3P-HV Utility",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 15800.0,
+      "restricted_cogs": 11439.2,
+      "restricted_bottom_price": 12703.2,
+      "specs": {
+        "ac_kw": 100.0,
+        "min_dc_kw": 30.0,
+        "max_dc_kw": 140.0,
+        "grid_phase": "3P",
+        "battery_bus_v": 400,
+        "max_battery_packs": 20,
+        "grid_codes": [
+          "UL-1741-SA",
+          "VDE-AR-N-4105",
+          "AS4777"
+        ]
+      }
+    },
+    {
+      "sku": "MG-BAT-001",
+      "category": "battery",
+      "name": "LFP-Core 10kWh 48V Rack Pack",
+      "required": false,
+      "max_qty_per_system": 20,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 2400.0,
+      "restricted_cogs": 1795.2,
+      "restricted_bottom_price": 1987.2,
+      "specs": {
+        "capacity_kwh": 10.0,
+        "bus_voltage_v": 48,
+        "chemistry": "LFP"
+      }
+    },
+    {
+      "sku": "MG-BAT-002",
+      "category": "battery",
+      "name": "LFP-Core 15kWh 48V Wall Pack",
+      "required": false,
+      "max_qty_per_system": 20,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 3350.0,
+      "restricted_cogs": 2505.8,
+      "restricted_bottom_price": 2773.8,
+      "specs": {
+        "capacity_kwh": 15.0,
+        "bus_voltage_v": 48,
+        "chemistry": "LFP"
+      }
+    },
+    {
+      "sku": "MG-BAT-003",
+      "category": "battery",
+      "name": "LFP-Core 20kWh 48V Industrial Rack",
+      "required": false,
+      "max_qty_per_system": 20,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 4250.0,
+      "restricted_cogs": 3145.0,
+      "restricted_bottom_price": 3485.0,
+      "specs": {
+        "capacity_kwh": 20.0,
+        "bus_voltage_v": 48,
+        "chemistry": "LFP"
+      }
+    },
+    {
+      "sku": "MG-BAT-004",
+      "category": "battery",
+      "name": "HV-Stack 20kWh 400V LFP Tower",
+      "required": false,
+      "max_qty_per_system": 20,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 4600.0,
+      "restricted_cogs": 3459.2,
+      "restricted_bottom_price": 3827.2,
+      "specs": {
+        "capacity_kwh": 20.0,
+        "bus_voltage_v": 400,
+        "chemistry": "LFP"
+      }
+    },
+    {
+      "sku": "MG-BAT-005",
+      "category": "battery",
+      "name": "HV-Stack 30kWh 400V LFP Cabinet",
+      "required": false,
+      "max_qty_per_system": 20,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 6650.0,
+      "restricted_cogs": 5000.8,
+      "restricted_bottom_price": 5532.8,
+      "specs": {
+        "capacity_kwh": 30.0,
+        "bus_voltage_v": 400,
+        "chemistry": "LFP"
+      }
+    },
+    {
+      "sku": "MG-BAT-006",
+      "category": "battery",
+      "name": "HV-Stack 50kWh 400V Commercial ESS",
+      "required": false,
+      "max_qty_per_system": 20,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 10400.0,
+      "restricted_cogs": 7779.2,
+      "restricted_bottom_price": 8611.2,
+      "specs": {
+        "capacity_kwh": 50.0,
+        "bus_voltage_v": 400,
+        "chemistry": "LFP"
+      }
+    },
+    {
+      "sku": "MG-BAT-007",
+      "category": "battery",
+      "name": "HV-Stack 80kWh 400V Container Pod",
+      "required": false,
+      "max_qty_per_system": 20,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 15900.0,
+      "restricted_cogs": 12020.4,
+      "restricted_bottom_price": 13292.4,
+      "specs": {
+        "capacity_kwh": 80.0,
+        "bus_voltage_v": 400,
+        "chemistry": "LFP"
+      }
+    },
+    {
+      "sku": "MG-BAT-008",
+      "category": "battery",
+      "name": "EuroCell 25kWh 400V Cold-Climate",
+      "required": false,
+      "max_qty_per_system": 20,
+      "regions": [
+        "EU",
+        "US"
+      ],
+      "list_price": 5950.0,
+      "restricted_cogs": 4545.8,
+      "restricted_bottom_price": 5021.8,
+      "specs": {
+        "capacity_kwh": 25.0,
+        "bus_voltage_v": 400,
+        "chemistry": "LFP"
+      }
+    },
+    {
+      "sku": "MG-BAT-009",
+      "category": "battery",
+      "name": "LiteBank 5kWh 48V Starter Module",
+      "required": false,
+      "max_qty_per_system": 20,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 1320.0,
+      "restricted_cogs": 976.8,
+      "restricted_bottom_price": 1082.4,
+      "specs": {
+        "capacity_kwh": 5.0,
+        "bus_voltage_v": 48,
+        "chemistry": "LFP"
+      }
+    },
+    {
+      "sku": "MG-BAT-010",
+      "category": "battery",
+      "name": "PacStore 40kWh 400V Tropical ESS",
+      "required": false,
+      "max_qty_per_system": 20,
+      "regions": [
+        "APAC",
+        "US"
+      ],
+      "list_price": 8700.0,
+      "restricted_cogs": 6507.6,
+      "restricted_bottom_price": 7203.6,
+      "specs": {
+        "capacity_kwh": 40.0,
+        "bus_voltage_v": 400,
+        "chemistry": "LFP"
+      }
+    },
+    {
+      "sku": "MG-MNT-001",
+      "category": "mounting",
+      "name": "AeroRail 10-Panel Flat-Roof Racking Kit",
+      "required": true,
+      "max_qty_per_system": 10,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 420.0,
+      "restricted_cogs": 238.56,
+      "restricted_bottom_price": 331.8,
+      "specs": {
+        "max_panels": 10,
+        "mount_type": "flat_roof"
+      }
+    },
+    {
+      "sku": "MG-MNT-002",
+      "category": "mounting",
+      "name": "AeroRail 25-Panel Commercial Roof Kit",
+      "required": true,
+      "max_qty_per_system": 10,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 940.0,
+      "restricted_cogs": 545.2,
+      "restricted_bottom_price": 742.6,
+      "specs": {
+        "max_panels": 25,
+        "mount_type": "flat_roof"
+      }
+    },
+    {
+      "sku": "MG-MNT-003",
+      "category": "mounting",
+      "name": "SteelSpan 50-Panel Ground-Mount Frame",
+      "required": true,
+      "max_qty_per_system": 10,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 1780.0,
+      "restricted_cogs": 996.8,
+      "restricted_bottom_price": 1406.2,
+      "specs": {
+        "max_panels": 50,
+        "mount_type": "ground"
+      }
+    },
+    {
+      "sku": "MG-MNT-004",
+      "category": "mounting",
+      "name": "SteelSpan 100-Panel Utility Ground Array",
+      "required": true,
+      "max_qty_per_system": 10,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 3350.0,
+      "restricted_cogs": 1956.4,
+      "restricted_bottom_price": 2646.5,
+      "specs": {
+        "max_panels": 100,
+        "mount_type": "ground"
+      }
+    },
+    {
+      "sku": "MG-MNT-005",
+      "category": "mounting",
+      "name": "PitchLock 16-Panel Pitched-Roof Kit",
+      "required": true,
+      "max_qty_per_system": 10,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 640.0,
+      "restricted_cogs": 358.4,
+      "restricted_bottom_price": 505.6,
+      "specs": {
+        "max_panels": 16,
+        "mount_type": "pitched_roof"
+      }
+    },
+    {
+      "sku": "MG-MNT-006",
+      "category": "mounting",
+      "name": "WindGuard 30-Panel Typhoon-Rated Mount",
+      "required": true,
+      "max_qty_per_system": 10,
+      "regions": [
+        "APAC",
+        "US",
+        "EU"
+      ],
+      "list_price": 1320.0,
+      "restricted_cogs": 755.04,
+      "restricted_bottom_price": 1042.8,
+      "specs": {
+        "max_panels": 30,
+        "mount_type": "flat_roof"
+      }
+    },
+    {
+      "sku": "MG-EMS-001",
+      "category": "ems_controller",
+      "name": "GridSense Basic Local EMS Gateway",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 380.0,
+      "restricted_cogs": 228.0,
+      "restricted_bottom_price": 300.2,
+      "specs": {
+        "supports_scada": false
+      }
+    },
+    {
+      "sku": "MG-EMS-002",
+      "category": "ems_controller",
+      "name": "GridSense Pro SCADA + Peak-Shaving EMS",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 890.0,
+      "restricted_cogs": 555.36,
+      "restricted_bottom_price": 703.1,
+      "specs": {
+        "supports_scada": true
+      }
+    },
+    {
+      "sku": "MG-EMS-003",
+      "category": "ems_controller",
+      "name": "EuroGrid EN-50549 Compliant EMS Hub",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "EU"
+      ],
+      "list_price": 960.0,
+      "restricted_cogs": 579.84,
+      "restricted_bottom_price": 758.4,
+      "specs": {
+        "supports_scada": true
+      }
+    },
+    {
+      "sku": "MG-EMS-004",
+      "category": "ems_controller",
+      "name": "FleetCloud Multi-Site VPP Controller",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 1350.0,
+      "restricted_cogs": 820.8,
+      "restricted_bottom_price": 1066.5,
+      "specs": {
+        "supports_scada": true
+      }
+    },
+    {
+      "sku": "MG-EMS-005",
+      "category": "ems_controller",
+      "name": "MicroNode Edge Metering Controller",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 520.0,
+      "restricted_cogs": 320.32,
+      "restricted_bottom_price": 410.8,
+      "specs": {
+        "supports_scada": false
+      }
+    },
+    {
+      "sku": "MG-SLA-001",
+      "category": "service_sla",
+      "name": "2-Year Standard Equipment Warranty (Included)",
+      "required": false,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 0.0,
+      "restricted_cogs": 0.0,
+      "restricted_bottom_price": 0.0,
+      "specs": {
+        "coverage_years": 2,
+        "tier": "standard"
+      }
+    },
+    {
+      "sku": "MG-SLA-002",
+      "category": "service_sla",
+      "name": "5-Year EU Statutory & Grid-Compliance SLA",
+      "required": false,
+      "max_qty_per_system": 1,
+      "regions": [
+        "EU",
+        "US",
+        "APAC"
+      ],
+      "list_price": 680.0,
+      "restricted_cogs": 254.32,
+      "restricted_bottom_price": 537.2,
+      "specs": {
+        "coverage_years": 5,
+        "tier": "eu_statutory"
+      }
+    },
+    {
+      "sku": "MG-SLA-003",
+      "category": "service_sla",
+      "name": "10-Year Industrial Performance & Preventive SLA",
+      "required": false,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 1650.0,
+      "restricted_cogs": 603.9,
+      "restricted_bottom_price": 1303.5,
+      "specs": {
+        "coverage_years": 10,
+        "tier": "industrial_10y"
+      }
+    },
+    {
+      "sku": "MG-SLA-004",
+      "category": "service_sla",
+      "name": "Site Commissioning & Grid-Interconnection Package",
+      "required": false,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 950.0,
+      "restricted_cogs": 351.5,
+      "restricted_bottom_price": 750.5,
+      "specs": {
+        "coverage_years": 2,
+        "tier": "commissioning"
+      }
+    }
+  ]
+}

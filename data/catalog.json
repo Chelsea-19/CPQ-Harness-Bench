@@ -1,0 +1,7254 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "cpq-workstation-catalog-v1",
+  "source_attribution": "Hardware specifications and retail prices derived from public docyx/pc-part-dataset; B2B commercial COGS/bottom_price/SLA tiers are synthetic.",
+  "catalog_sha256": "443389e5f6b574897ef200349d9d01f601ff4788afc027b55e2e70e8d3aacba9",
+  "component_count": 320,
+  "category_counts": {
+    "cpu": 45,
+    "motherboard": 45,
+    "memory": 40,
+    "gpu": 45,
+    "psu": 40,
+    "case": 35,
+    "cooler": 30,
+    "storage": 35,
+    "warranty": 5
+  },
+  "components": [
+    {
+      "sku": "WS-CPU-001",
+      "category": "cpu",
+      "name": "AMD Ryzen 3 1200 (12nm)",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 70.0,
+      "restricted_cogs": 51.45,
+      "restricted_bottom_price": 57.05,
+      "specs": {
+        "socket": "AM4",
+        "supported_ram_types": [
+          "DDR4"
+        ],
+        "core_count": 4,
+        "tdp_w": 65,
+        "microarchitecture": "Zen+",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-002",
+      "category": "cpu",
+      "name": "AMD Ryzen 5 5500",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 74.22,
+      "restricted_cogs": 53.44,
+      "restricted_bottom_price": 59.38,
+      "specs": {
+        "socket": "AM4",
+        "supported_ram_types": [
+          "DDR4"
+        ],
+        "core_count": 6,
+        "tdp_w": 65,
+        "microarchitecture": "Zen 3",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-003",
+      "category": "cpu",
+      "name": "AMD Ryzen 5 1400",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 79.98,
+      "restricted_cogs": 57.99,
+      "restricted_bottom_price": 64.38,
+      "specs": {
+        "socket": "AM4",
+        "supported_ram_types": [
+          "DDR4"
+        ],
+        "core_count": 4,
+        "tdp_w": 65,
+        "microarchitecture": "Zen",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-004",
+      "category": "cpu",
+      "name": "AMD Ryzen 5 1600 (12nm)",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 99.0,
+      "restricted_cogs": 72.77,
+      "restricted_bottom_price": 80.68,
+      "specs": {
+        "socket": "AM4",
+        "supported_ram_types": [
+          "DDR4"
+        ],
+        "core_count": 6,
+        "tdp_w": 65,
+        "microarchitecture": "Zen+",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-005",
+      "category": "cpu",
+      "name": "AMD Ryzen 5 2400G",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 115.0,
+      "restricted_cogs": 82.8,
+      "restricted_bottom_price": 92.0,
+      "specs": {
+        "socket": "AM4",
+        "supported_ram_types": [
+          "DDR4"
+        ],
+        "core_count": 4,
+        "tdp_w": 65,
+        "microarchitecture": "Zen",
+        "has_igpu": true
+      }
+    },
+    {
+      "sku": "WS-CPU-006",
+      "category": "cpu",
+      "name": "AMD Ryzen 7 5700",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 134.96,
+      "restricted_cogs": 97.85,
+      "restricted_bottom_price": 108.64,
+      "specs": {
+        "socket": "AM4",
+        "supported_ram_types": [
+          "DDR4"
+        ],
+        "core_count": 8,
+        "tdp_w": 65,
+        "microarchitecture": "Zen 3",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-007",
+      "category": "cpu",
+      "name": "AMD Ryzen 7 5800XT",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 140.0,
+      "restricted_cogs": 103.6,
+      "restricted_bottom_price": 114.8,
+      "specs": {
+        "socket": "AM4",
+        "supported_ram_types": [
+          "DDR4"
+        ],
+        "core_count": 8,
+        "tdp_w": 105,
+        "microarchitecture": "Zen 3",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-008",
+      "category": "cpu",
+      "name": "AMD Ryzen 5 5600XT",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 144.99,
+      "restricted_cogs": 105.84,
+      "restricted_bottom_price": 117.44,
+      "specs": {
+        "socket": "AM4",
+        "supported_ram_types": [
+          "DDR4"
+        ],
+        "core_count": 6,
+        "tdp_w": 65,
+        "microarchitecture": "Zen 3",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-009",
+      "category": "cpu",
+      "name": "AMD Ryzen 5 5600X",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 158.99,
+      "restricted_cogs": 119.24,
+      "restricted_bottom_price": 131.96,
+      "specs": {
+        "socket": "AM4",
+        "supported_ram_types": [
+          "DDR4"
+        ],
+        "core_count": 6,
+        "tdp_w": 65,
+        "microarchitecture": "Zen 3",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-010",
+      "category": "cpu",
+      "name": "AMD Ryzen 7 1700",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 165.0,
+      "restricted_cogs": 125.4,
+      "restricted_bottom_price": 138.6,
+      "specs": {
+        "socket": "AM4",
+        "supported_ram_types": [
+          "DDR4"
+        ],
+        "core_count": 8,
+        "tdp_w": 65,
+        "microarchitecture": "Zen",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-011",
+      "category": "cpu",
+      "name": "AMD Ryzen 7 5800X",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 179.95,
+      "restricted_cogs": 135.86,
+      "restricted_bottom_price": 150.26,
+      "specs": {
+        "socket": "AM4",
+        "supported_ram_types": [
+          "DDR4"
+        ],
+        "core_count": 8,
+        "tdp_w": 105,
+        "microarchitecture": "Zen 3",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-012",
+      "category": "cpu",
+      "name": "AMD Ryzen 7 3800X",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 269.8,
+      "restricted_cogs": 205.05,
+      "restricted_bottom_price": 226.63,
+      "specs": {
+        "socket": "AM4",
+        "supported_ram_types": [
+          "DDR4"
+        ],
+        "core_count": 8,
+        "tdp_w": 105,
+        "microarchitecture": "Zen 2",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-013",
+      "category": "cpu",
+      "name": "AMD Ryzen 9 3950X",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 455.95,
+      "restricted_cogs": 339.68,
+      "restricted_bottom_price": 376.16,
+      "specs": {
+        "socket": "AM4",
+        "supported_ram_types": [
+          "DDR4"
+        ],
+        "core_count": 16,
+        "tdp_w": 105,
+        "microarchitecture": "Zen 2",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-014",
+      "category": "cpu",
+      "name": "AMD Ryzen 5 8400F",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 137.57,
+      "restricted_cogs": 100.43,
+      "restricted_bottom_price": 111.43,
+      "specs": {
+        "socket": "AM5",
+        "supported_ram_types": [
+          "DDR5"
+        ],
+        "core_count": 6,
+        "tdp_w": 65,
+        "microarchitecture": "Zen 4",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-015",
+      "category": "cpu",
+      "name": "AMD Ryzen 5 9600X",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 204.99,
+      "restricted_cogs": 155.79,
+      "restricted_bottom_price": 172.19,
+      "specs": {
+        "socket": "AM5",
+        "supported_ram_types": [
+          "DDR5"
+        ],
+        "core_count": 6,
+        "tdp_w": 65,
+        "microarchitecture": "Zen 5",
+        "has_igpu": true
+      }
+    },
+    {
+      "sku": "WS-CPU-016",
+      "category": "cpu",
+      "name": "AMD Ryzen 7 8700G",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 279.0,
+      "restricted_cogs": 200.88,
+      "restricted_bottom_price": 223.2,
+      "specs": {
+        "socket": "AM5",
+        "supported_ram_types": [
+          "DDR5"
+        ],
+        "core_count": 8,
+        "tdp_w": 65,
+        "microarchitecture": "Zen 4",
+        "has_igpu": true
+      }
+    },
+    {
+      "sku": "WS-CPU-017",
+      "category": "cpu",
+      "name": "AMD Ryzen 9 7900X",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 314.11,
+      "restricted_cogs": 232.44,
+      "restricted_bottom_price": 257.57,
+      "specs": {
+        "socket": "AM5",
+        "supported_ram_types": [
+          "DDR5"
+        ],
+        "core_count": 12,
+        "tdp_w": 170,
+        "microarchitecture": "Zen 4",
+        "has_igpu": true
+      }
+    },
+    {
+      "sku": "WS-CPU-018",
+      "category": "cpu",
+      "name": "AMD Ryzen 5 7600X3D",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 433.5,
+      "restricted_cogs": 325.13,
+      "restricted_bottom_price": 359.81,
+      "specs": {
+        "socket": "AM5",
+        "supported_ram_types": [
+          "DDR5"
+        ],
+        "core_count": 6,
+        "tdp_w": 65,
+        "microarchitecture": "Zen 4",
+        "has_igpu": true
+      }
+    },
+    {
+      "sku": "WS-CPU-019",
+      "category": "cpu",
+      "name": "AMD Ryzen 5 9600",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 467.55,
+      "restricted_cogs": 338.97,
+      "restricted_bottom_price": 376.38,
+      "specs": {
+        "socket": "AM5",
+        "supported_ram_types": [
+          "DDR5"
+        ],
+        "core_count": 6,
+        "tdp_w": 65,
+        "microarchitecture": "Zen 5",
+        "has_igpu": true
+      }
+    },
+    {
+      "sku": "WS-CPU-020",
+      "category": "cpu",
+      "name": "AMD Ryzen 9 7950X3D",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 769.27,
+      "restricted_cogs": 569.26,
+      "restricted_bottom_price": 630.8,
+      "specs": {
+        "socket": "AM5",
+        "supported_ram_types": [
+          "DDR5"
+        ],
+        "core_count": 16,
+        "tdp_w": 120,
+        "microarchitecture": "Zen 4",
+        "has_igpu": true
+      }
+    },
+    {
+      "sku": "WS-CPU-021",
+      "category": "cpu",
+      "name": "Intel Core i3-10100F",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 100.0,
+      "restricted_cogs": 74.0,
+      "restricted_bottom_price": 82.0,
+      "specs": {
+        "socket": "LGA1200",
+        "supported_ram_types": [
+          "DDR4"
+        ],
+        "core_count": 4,
+        "tdp_w": 65,
+        "microarchitecture": "Comet Lake",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-022",
+      "category": "cpu",
+      "name": "Intel Core i5-11600",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 140.0,
+      "restricted_cogs": 103.6,
+      "restricted_bottom_price": 114.8,
+      "specs": {
+        "socket": "LGA1200",
+        "supported_ram_types": [
+          "DDR4"
+        ],
+        "core_count": 6,
+        "tdp_w": 65,
+        "microarchitecture": "Rocket Lake",
+        "has_igpu": true
+      }
+    },
+    {
+      "sku": "WS-CPU-023",
+      "category": "cpu",
+      "name": "Intel Core i5-11500",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 160.0,
+      "restricted_cogs": 118.4,
+      "restricted_bottom_price": 131.2,
+      "specs": {
+        "socket": "LGA1200",
+        "supported_ram_types": [
+          "DDR4"
+        ],
+        "core_count": 6,
+        "tdp_w": 65,
+        "microarchitecture": "Rocket Lake",
+        "has_igpu": true
+      }
+    },
+    {
+      "sku": "WS-CPU-024",
+      "category": "cpu",
+      "name": "Intel Core i5-10500",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 229.95,
+      "restricted_cogs": 174.76,
+      "restricted_bottom_price": 193.16,
+      "specs": {
+        "socket": "LGA1200",
+        "supported_ram_types": [
+          "DDR4"
+        ],
+        "core_count": 6,
+        "tdp_w": 65,
+        "microarchitecture": "Comet Lake",
+        "has_igpu": true
+      }
+    },
+    {
+      "sku": "WS-CPU-025",
+      "category": "cpu",
+      "name": "Intel Core i7-10700KF",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 245.0,
+      "restricted_cogs": 178.85,
+      "restricted_bottom_price": 198.45,
+      "specs": {
+        "socket": "LGA1200",
+        "supported_ram_types": [
+          "DDR4"
+        ],
+        "core_count": 8,
+        "tdp_w": 125,
+        "microarchitecture": "Comet Lake",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-026",
+      "category": "cpu",
+      "name": "Intel Core i7-10700K",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 349.0,
+      "restricted_cogs": 261.75,
+      "restricted_bottom_price": 289.67,
+      "specs": {
+        "socket": "LGA1200",
+        "supported_ram_types": [
+          "DDR4"
+        ],
+        "core_count": 8,
+        "tdp_w": 125,
+        "microarchitecture": "Comet Lake",
+        "has_igpu": true
+      }
+    },
+    {
+      "sku": "WS-CPU-027",
+      "category": "cpu",
+      "name": "Intel Core i9-10900",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 390.77,
+      "restricted_cogs": 289.17,
+      "restricted_bottom_price": 320.43,
+      "specs": {
+        "socket": "LGA1200",
+        "supported_ram_types": [
+          "DDR4"
+        ],
+        "core_count": 10,
+        "tdp_w": 65,
+        "microarchitecture": "Comet Lake",
+        "has_igpu": true
+      }
+    },
+    {
+      "sku": "WS-CPU-028",
+      "category": "cpu",
+      "name": "Intel Core i9-11900K",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 449.0,
+      "restricted_cogs": 332.26,
+      "restricted_bottom_price": 368.18,
+      "specs": {
+        "socket": "LGA1200",
+        "supported_ram_types": [
+          "DDR4"
+        ],
+        "core_count": 8,
+        "tdp_w": 125,
+        "microarchitecture": "Rocket Lake",
+        "has_igpu": true
+      }
+    },
+    {
+      "sku": "WS-CPU-029",
+      "category": "cpu",
+      "name": "Intel Core i7-10700K Avengers Collector's Edition",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 741.0,
+      "restricted_cogs": 559.46,
+      "restricted_bottom_price": 618.74,
+      "specs": {
+        "socket": "LGA1200",
+        "supported_ram_types": [
+          "DDR4"
+        ],
+        "core_count": 8,
+        "tdp_w": 125,
+        "microarchitecture": "Comet Lake",
+        "has_igpu": true
+      }
+    },
+    {
+      "sku": "WS-CPU-030",
+      "category": "cpu",
+      "name": "Intel Core i5-12400F",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 108.99,
+      "restricted_cogs": 82.83,
+      "restricted_bottom_price": 91.55,
+      "specs": {
+        "socket": "LGA1700",
+        "supported_ram_types": [
+          "DDR4",
+          "DDR5"
+        ],
+        "core_count": 6,
+        "tdp_w": 65,
+        "microarchitecture": "Alder Lake",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-031",
+      "category": "cpu",
+      "name": "Intel Core i5-14400F",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 125.99,
+      "restricted_cogs": 90.71,
+      "restricted_bottom_price": 100.79,
+      "specs": {
+        "socket": "LGA1700",
+        "supported_ram_types": [
+          "DDR4",
+          "DDR5"
+        ],
+        "core_count": 10,
+        "tdp_w": 65,
+        "microarchitecture": "Raptor Lake Refresh",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-032",
+      "category": "cpu",
+      "name": "Intel Core i5-12600K",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 148.19,
+      "restricted_cogs": 106.7,
+      "restricted_bottom_price": 118.55,
+      "specs": {
+        "socket": "LGA1700",
+        "supported_ram_types": [
+          "DDR4",
+          "DDR5"
+        ],
+        "core_count": 10,
+        "tdp_w": 125,
+        "microarchitecture": "Alder Lake",
+        "has_igpu": true
+      }
+    },
+    {
+      "sku": "WS-CPU-033",
+      "category": "cpu",
+      "name": "Intel Core i5-14400",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 175.98,
+      "restricted_cogs": 128.47,
+      "restricted_bottom_price": 142.54,
+      "specs": {
+        "socket": "LGA1700",
+        "supported_ram_types": [
+          "DDR4",
+          "DDR5"
+        ],
+        "core_count": 10,
+        "tdp_w": 65,
+        "microarchitecture": "Raptor Lake Refresh",
+        "has_igpu": true
+      }
+    },
+    {
+      "sku": "WS-CPU-034",
+      "category": "cpu",
+      "name": "Intel Core i5-13600KF",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 195.9,
+      "restricted_cogs": 144.97,
+      "restricted_bottom_price": 160.64,
+      "specs": {
+        "socket": "LGA1700",
+        "supported_ram_types": [
+          "DDR4",
+          "DDR5"
+        ],
+        "core_count": 14,
+        "tdp_w": 125,
+        "microarchitecture": "Raptor Lake",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-035",
+      "category": "cpu",
+      "name": "Intel Core i5-14500",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 238.09,
+      "restricted_cogs": 180.95,
+      "restricted_bottom_price": 200.0,
+      "specs": {
+        "socket": "LGA1700",
+        "supported_ram_types": [
+          "DDR4",
+          "DDR5"
+        ],
+        "core_count": 14,
+        "tdp_w": 65,
+        "microarchitecture": "Raptor Lake Refresh",
+        "has_igpu": true
+      }
+    },
+    {
+      "sku": "WS-CPU-036",
+      "category": "cpu",
+      "name": "Intel Core i7-13700F",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 255.0,
+      "restricted_cogs": 184.88,
+      "restricted_bottom_price": 205.27,
+      "specs": {
+        "socket": "LGA1700",
+        "supported_ram_types": [
+          "DDR4",
+          "DDR5"
+        ],
+        "core_count": 16,
+        "tdp_w": 65,
+        "microarchitecture": "Raptor Lake",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-037",
+      "category": "cpu",
+      "name": "Intel Core i7-14700F",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 294.58,
+      "restricted_cogs": 219.46,
+      "restricted_bottom_price": 243.03,
+      "specs": {
+        "socket": "LGA1700",
+        "supported_ram_types": [
+          "DDR4",
+          "DDR5"
+        ],
+        "core_count": 20,
+        "tdp_w": 65,
+        "microarchitecture": "Raptor Lake Refresh",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-038",
+      "category": "cpu",
+      "name": "Intel Core i5-13600K",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 299.99,
+      "restricted_cogs": 224.99,
+      "restricted_bottom_price": 248.99,
+      "specs": {
+        "socket": "LGA1700",
+        "supported_ram_types": [
+          "DDR4",
+          "DDR5"
+        ],
+        "core_count": 14,
+        "tdp_w": 125,
+        "microarchitecture": "Raptor Lake",
+        "has_igpu": true
+      }
+    },
+    {
+      "sku": "WS-CPU-039",
+      "category": "cpu",
+      "name": "Intel Core i9-12900F",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 359.89,
+      "restricted_cogs": 271.72,
+      "restricted_bottom_price": 300.51,
+      "specs": {
+        "socket": "LGA1700",
+        "supported_ram_types": [
+          "DDR4",
+          "DDR5"
+        ],
+        "core_count": 16,
+        "tdp_w": 65,
+        "microarchitecture": "Alder Lake",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-040",
+      "category": "cpu",
+      "name": "Intel Core i9-12900",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 391.4,
+      "restricted_cogs": 289.64,
+      "restricted_bottom_price": 320.95,
+      "specs": {
+        "socket": "LGA1700",
+        "supported_ram_types": [
+          "DDR4",
+          "DDR5"
+        ],
+        "core_count": 16,
+        "tdp_w": 65,
+        "microarchitecture": "Alder Lake",
+        "has_igpu": true
+      }
+    },
+    {
+      "sku": "WS-CPU-041",
+      "category": "cpu",
+      "name": "Intel Core i9-13900K",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 434.0,
+      "restricted_cogs": 323.33,
+      "restricted_bottom_price": 358.05,
+      "specs": {
+        "socket": "LGA1700",
+        "supported_ram_types": [
+          "DDR4",
+          "DDR5"
+        ],
+        "core_count": 24,
+        "tdp_w": 125,
+        "microarchitecture": "Raptor Lake",
+        "has_igpu": true
+      }
+    },
+    {
+      "sku": "WS-CPU-042",
+      "category": "cpu",
+      "name": "Intel Core i9-14900F",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 499.0,
+      "restricted_cogs": 369.26,
+      "restricted_bottom_price": 409.18,
+      "specs": {
+        "socket": "LGA1700",
+        "supported_ram_types": [
+          "DDR4",
+          "DDR5"
+        ],
+        "core_count": 24,
+        "tdp_w": 65,
+        "microarchitecture": "Raptor Lake Refresh",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-043",
+      "category": "cpu",
+      "name": "Intel Core Ultra 5 225F",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 190.83,
+      "restricted_cogs": 140.26,
+      "restricted_bottom_price": 155.53,
+      "specs": {
+        "socket": "LGA1851",
+        "supported_ram_types": [
+          "DDR5"
+        ],
+        "core_count": 10,
+        "tdp_w": 65,
+        "microarchitecture": "Arrow Lake",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-CPU-044",
+      "category": "cpu",
+      "name": "Intel Core Ultra 5 235",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 264.99,
+      "restricted_cogs": 200.07,
+      "restricted_bottom_price": 221.27,
+      "specs": {
+        "socket": "LGA1851",
+        "supported_ram_types": [
+          "DDR5"
+        ],
+        "core_count": 14,
+        "tdp_w": 65,
+        "microarchitecture": "Arrow Lake",
+        "has_igpu": true
+      }
+    },
+    {
+      "sku": "WS-CPU-045",
+      "category": "cpu",
+      "name": "Intel Core Ultra 5 245KF",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 284.99,
+      "restricted_cogs": 210.89,
+      "restricted_bottom_price": 233.69,
+      "specs": {
+        "socket": "LGA1851",
+        "supported_ram_types": [
+          "DDR5"
+        ],
+        "core_count": 14,
+        "tdp_w": 125,
+        "microarchitecture": "Arrow Lake",
+        "has_igpu": false
+      }
+    },
+    {
+      "sku": "WS-MB-001",
+      "category": "motherboard",
+      "name": "ASRock B550 Phantom Gaming 4",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 99.99,
+      "restricted_cogs": 68.99,
+      "restricted_bottom_price": 77.99,
+      "specs": {
+        "socket": "AM4",
+        "form_factor": "ATX",
+        "ram_type": "DDR4",
+        "memory_slots": 4,
+        "max_memory_gb": 128,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-002",
+      "category": "motherboard",
+      "name": "Gigabyte B550 AORUS ELITE AX V2",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 149.99,
+      "restricted_cogs": 102.74,
+      "restricted_bottom_price": 116.99,
+      "specs": {
+        "socket": "AM4",
+        "form_factor": "ATX",
+        "ram_type": "DDR4",
+        "memory_slots": 4,
+        "max_memory_gb": 128,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-003",
+      "category": "motherboard",
+      "name": "Asus ROG STRIX B550-F GAMING",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 219.99,
+      "restricted_cogs": 150.69,
+      "restricted_bottom_price": 171.59,
+      "specs": {
+        "socket": "AM4",
+        "form_factor": "ATX",
+        "ram_type": "DDR4",
+        "memory_slots": 4,
+        "max_memory_gb": 128,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-004",
+      "category": "motherboard",
+      "name": "Gigabyte X570 AORUS ELITE",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 349.0,
+      "restricted_cogs": 240.81,
+      "restricted_bottom_price": 272.22,
+      "specs": {
+        "socket": "AM4",
+        "form_factor": "ATX",
+        "ram_type": "DDR4",
+        "memory_slots": 4,
+        "max_memory_gb": 128,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-005",
+      "category": "motherboard",
+      "name": "Gigabyte X570S AERO G",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 527.9,
+      "restricted_cogs": 358.97,
+      "restricted_bottom_price": 411.76,
+      "specs": {
+        "socket": "AM4",
+        "form_factor": "ATX",
+        "ram_type": "DDR4",
+        "memory_slots": 4,
+        "max_memory_gb": 128,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-006",
+      "category": "motherboard",
+      "name": "ASRock B450M Steel Legend",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 92.67,
+      "restricted_cogs": 65.8,
+      "restricted_bottom_price": 73.21,
+      "specs": {
+        "socket": "AM4",
+        "form_factor": "Micro ATX",
+        "ram_type": "DDR4",
+        "memory_slots": 4,
+        "max_memory_gb": 64,
+        "max_gpus": 1,
+        "m2_slots": 2
+      }
+    },
+    {
+      "sku": "WS-MB-007",
+      "category": "motherboard",
+      "name": "Gigabyte B550M DS3H AC R2",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 109.99,
+      "restricted_cogs": 76.99,
+      "restricted_bottom_price": 85.79,
+      "specs": {
+        "socket": "AM4",
+        "form_factor": "Micro ATX",
+        "ram_type": "DDR4",
+        "memory_slots": 4,
+        "max_memory_gb": 128,
+        "max_gpus": 1,
+        "m2_slots": 2
+      }
+    },
+    {
+      "sku": "WS-MB-008",
+      "category": "motherboard",
+      "name": "MSI B550M PRO-VDH",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 153.09,
+      "restricted_cogs": 108.69,
+      "restricted_bottom_price": 120.94,
+      "specs": {
+        "socket": "AM4",
+        "form_factor": "Micro ATX",
+        "ram_type": "DDR4",
+        "memory_slots": 4,
+        "max_memory_gb": 128,
+        "max_gpus": 1,
+        "m2_slots": 2
+      }
+    },
+    {
+      "sku": "WS-MB-009",
+      "category": "motherboard",
+      "name": "ASRock X570D4U-2L2T",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 419.0,
+      "restricted_cogs": 299.59,
+      "restricted_bottom_price": 333.11,
+      "specs": {
+        "socket": "AM4",
+        "form_factor": "Micro ATX",
+        "ram_type": "DDR4",
+        "memory_slots": 4,
+        "max_memory_gb": 128,
+        "max_gpus": 1,
+        "m2_slots": 2
+      }
+    },
+    {
+      "sku": "WS-MB-010",
+      "category": "motherboard",
+      "name": "Asus TUF GAMING B650-PLUS",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 159.99,
+      "restricted_cogs": 110.39,
+      "restricted_bottom_price": 124.79,
+      "specs": {
+        "socket": "AM5",
+        "form_factor": "ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 128,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-011",
+      "category": "motherboard",
+      "name": "Gigabyte B850 GAMING WIFI6",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 179.99,
+      "restricted_cogs": 122.39,
+      "restricted_bottom_price": 140.39,
+      "specs": {
+        "socket": "AM5",
+        "form_factor": "ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 256,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-012",
+      "category": "motherboard",
+      "name": "MSI B850 GAMING PLUS WIFI",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 199.99,
+      "restricted_cogs": 138.99,
+      "restricted_bottom_price": 155.99,
+      "specs": {
+        "socket": "AM5",
+        "form_factor": "ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 256,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-013",
+      "category": "motherboard",
+      "name": "Asus TUF GAMING X670E-PLUS WIFI",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 235.99,
+      "restricted_cogs": 165.19,
+      "restricted_bottom_price": 184.07,
+      "specs": {
+        "socket": "AM5",
+        "form_factor": "ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 192,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-014",
+      "category": "motherboard",
+      "name": "Gigabyte B850 AORUS STEALTH ICE",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 264.99,
+      "restricted_cogs": 190.79,
+      "restricted_bottom_price": 211.99,
+      "specs": {
+        "socket": "AM5",
+        "form_factor": "ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 256,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-015",
+      "category": "motherboard",
+      "name": "Gigabyte X870E AORUS ELITE WIFI7",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 325.31,
+      "restricted_cogs": 232.6,
+      "restricted_bottom_price": 258.62,
+      "specs": {
+        "socket": "AM5",
+        "form_factor": "ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 256,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-016",
+      "category": "motherboard",
+      "name": "NZXT N9 X870E",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 459.99,
+      "restricted_cogs": 331.19,
+      "restricted_bottom_price": 367.99,
+      "specs": {
+        "socket": "AM5",
+        "form_factor": "ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 192,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-017",
+      "category": "motherboard",
+      "name": "ASRock B850M-X",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 111.98,
+      "restricted_cogs": 77.27,
+      "restricted_bottom_price": 87.34,
+      "specs": {
+        "socket": "AM5",
+        "form_factor": "Micro ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 2,
+        "max_memory_gb": 128,
+        "max_gpus": 1,
+        "m2_slots": 2
+      }
+    },
+    {
+      "sku": "WS-MB-018",
+      "category": "motherboard",
+      "name": "ASRock B850M Pro RS",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 149.99,
+      "restricted_cogs": 107.99,
+      "restricted_bottom_price": 119.99,
+      "specs": {
+        "socket": "AM5",
+        "form_factor": "Micro ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 256,
+        "max_gpus": 1,
+        "m2_slots": 2
+      }
+    },
+    {
+      "sku": "WS-MB-019",
+      "category": "motherboard",
+      "name": "Asus PRIME B650M-A AX II",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 168.99,
+      "restricted_cogs": 119.98,
+      "restricted_bottom_price": 133.5,
+      "specs": {
+        "socket": "AM5",
+        "form_factor": "Micro ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 192,
+        "max_gpus": 1,
+        "m2_slots": 2
+      }
+    },
+    {
+      "sku": "WS-MB-020",
+      "category": "motherboard",
+      "name": "MSI MAG B650M MORTAR WIFI",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 198.99,
+      "restricted_cogs": 142.28,
+      "restricted_bottom_price": 158.2,
+      "specs": {
+        "socket": "AM5",
+        "form_factor": "Micro ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 192,
+        "max_gpus": 1,
+        "m2_slots": 2
+      }
+    },
+    {
+      "sku": "WS-MB-021",
+      "category": "motherboard",
+      "name": "MSI MAG B850M MORTAR WIFI",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 239.99,
+      "restricted_cogs": 167.99,
+      "restricted_bottom_price": 187.19,
+      "specs": {
+        "socket": "AM5",
+        "form_factor": "Micro ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 256,
+        "max_gpus": 1,
+        "m2_slots": 2
+      }
+    },
+    {
+      "sku": "WS-MB-022",
+      "category": "motherboard",
+      "name": "ASRock B850I Lightning WiFi",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 253.44,
+      "restricted_cogs": 173.61,
+      "restricted_bottom_price": 197.68,
+      "specs": {
+        "socket": "AM5",
+        "form_factor": "Mini ITX",
+        "ram_type": "DDR5",
+        "memory_slots": 2,
+        "max_memory_gb": 128,
+        "max_gpus": 1,
+        "m2_slots": 1
+      }
+    },
+    {
+      "sku": "WS-MB-023",
+      "category": "motherboard",
+      "name": "Asus TUF GAMING Z490-PLUS (WI-FI)",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 370.0,
+      "restricted_cogs": 266.4,
+      "restricted_bottom_price": 296.0,
+      "specs": {
+        "socket": "LGA1200",
+        "form_factor": "ATX",
+        "ram_type": "DDR4",
+        "memory_slots": 4,
+        "max_memory_gb": 128,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-024",
+      "category": "motherboard",
+      "name": "Asus ROG MAXIMUS XII APEX",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 509.99,
+      "restricted_cogs": 362.09,
+      "restricted_bottom_price": 402.89,
+      "specs": {
+        "socket": "LGA1200",
+        "form_factor": "ATX",
+        "ram_type": "DDR4",
+        "memory_slots": 2,
+        "max_memory_gb": 64,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-025",
+      "category": "motherboard",
+      "name": "Gigabyte H510M S2H",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 159.0,
+      "restricted_cogs": 113.69,
+      "restricted_bottom_price": 126.41,
+      "specs": {
+        "socket": "LGA1200",
+        "form_factor": "Micro ATX",
+        "ram_type": "DDR4",
+        "memory_slots": 2,
+        "max_memory_gb": 64,
+        "max_gpus": 1,
+        "m2_slots": 2
+      }
+    },
+    {
+      "sku": "WS-MB-026",
+      "category": "motherboard",
+      "name": "ASRock B760 Pro RS/D4",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 154.05,
+      "restricted_cogs": 110.92,
+      "restricted_bottom_price": 123.24,
+      "specs": {
+        "socket": "LGA1700",
+        "form_factor": "ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 128,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-027",
+      "category": "motherboard",
+      "name": "Asus Z790 GAMING WIFI7",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 179.99,
+      "restricted_cogs": 127.79,
+      "restricted_bottom_price": 142.19,
+      "specs": {
+        "socket": "LGA1700",
+        "form_factor": "ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 192,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-028",
+      "category": "motherboard",
+      "name": "Gigabyte B660 DS3H DDR4",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 203.34,
+      "restricted_cogs": 144.37,
+      "restricted_bottom_price": 160.64,
+      "specs": {
+        "socket": "LGA1700",
+        "form_factor": "ATX",
+        "ram_type": "DDR4",
+        "memory_slots": 4,
+        "max_memory_gb": 128,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-029",
+      "category": "motherboard",
+      "name": "MSI B760 GAMING PLUS WIFI DDR4",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 243.73,
+      "restricted_cogs": 175.49,
+      "restricted_bottom_price": 194.98,
+      "specs": {
+        "socket": "LGA1700",
+        "form_factor": "ATX",
+        "ram_type": "DDR4",
+        "memory_slots": 4,
+        "max_memory_gb": 128,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-030",
+      "category": "motherboard",
+      "name": "NZXT N7 Z790",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 299.99,
+      "restricted_cogs": 212.99,
+      "restricted_bottom_price": 236.99,
+      "specs": {
+        "socket": "LGA1700",
+        "form_factor": "ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 192,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-031",
+      "category": "motherboard",
+      "name": "Gigabyte B660 AORUS Master",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 365.0,
+      "restricted_cogs": 257.33,
+      "restricted_bottom_price": 286.53,
+      "specs": {
+        "socket": "LGA1700",
+        "form_factor": "ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 192,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-032",
+      "category": "motherboard",
+      "name": "Asus ROG STRIX Z790-E GAMING WIFI II",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 445.2,
+      "restricted_cogs": 313.87,
+      "restricted_bottom_price": 349.48,
+      "specs": {
+        "socket": "LGA1700",
+        "form_factor": "ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 192,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-033",
+      "category": "motherboard",
+      "name": "MSI MEG Z690 UNIFY-X",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 778.88,
+      "restricted_cogs": 560.79,
+      "restricted_bottom_price": 623.1,
+      "specs": {
+        "socket": "LGA1700",
+        "form_factor": "ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 2,
+        "max_memory_gb": 96,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-034",
+      "category": "motherboard",
+      "name": "ASRock B660M-HDV",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 107.51,
+      "restricted_cogs": 73.64,
+      "restricted_bottom_price": 83.86,
+      "specs": {
+        "socket": "LGA1700",
+        "form_factor": "Micro ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 2,
+        "max_memory_gb": 64,
+        "max_gpus": 1,
+        "m2_slots": 2
+      }
+    },
+    {
+      "sku": "WS-MB-035",
+      "category": "motherboard",
+      "name": "Gigabyte B760M DS3H AX",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 129.99,
+      "restricted_cogs": 92.29,
+      "restricted_bottom_price": 102.69,
+      "specs": {
+        "socket": "LGA1700",
+        "form_factor": "Micro ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 192,
+        "max_gpus": 1,
+        "m2_slots": 2
+      }
+    },
+    {
+      "sku": "WS-MB-036",
+      "category": "motherboard",
+      "name": "ASRock B760M Pro RS/D4 WiFi",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 172.28,
+      "restricted_cogs": 117.15,
+      "restricted_bottom_price": 134.38,
+      "specs": {
+        "socket": "LGA1700",
+        "form_factor": "Micro ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 128,
+        "max_gpus": 1,
+        "m2_slots": 2
+      }
+    },
+    {
+      "sku": "WS-MB-037",
+      "category": "motherboard",
+      "name": "Gigabyte B760M D3HP WIFI6",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 232.01,
+      "restricted_cogs": 157.77,
+      "restricted_bottom_price": 180.97,
+      "specs": {
+        "socket": "LGA1700",
+        "form_factor": "Micro ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 192,
+        "max_gpus": 1,
+        "m2_slots": 2
+      }
+    },
+    {
+      "sku": "WS-MB-038",
+      "category": "motherboard",
+      "name": "Gigabyte H610I",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 129.99,
+      "restricted_cogs": 91.64,
+      "restricted_bottom_price": 102.04,
+      "specs": {
+        "socket": "LGA1700",
+        "form_factor": "Mini ITX",
+        "ram_type": "DDR5",
+        "memory_slots": 2,
+        "max_memory_gb": 64,
+        "max_gpus": 1,
+        "m2_slots": 1
+      }
+    },
+    {
+      "sku": "WS-MB-039",
+      "category": "motherboard",
+      "name": "ASRock B860 Pro-A",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 139.99,
+      "restricted_cogs": 95.19,
+      "restricted_bottom_price": 109.19,
+      "specs": {
+        "socket": "LGA1851",
+        "form_factor": "ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 256,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-040",
+      "category": "motherboard",
+      "name": "ASRock Z890 Pro RS",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 197.81,
+      "restricted_cogs": 134.51,
+      "restricted_bottom_price": 154.29,
+      "specs": {
+        "socket": "LGA1851",
+        "form_factor": "ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 256,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-041",
+      "category": "motherboard",
+      "name": "MSI MAG Z890 TOMAHAWK WIFI",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 239.99,
+      "restricted_cogs": 170.39,
+      "restricted_bottom_price": 189.59,
+      "specs": {
+        "socket": "LGA1851",
+        "form_factor": "ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 256,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-042",
+      "category": "motherboard",
+      "name": "ASRock Phantom Gaming Z890 Nova WiFi",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 349.99,
+      "restricted_cogs": 246.74,
+      "restricted_bottom_price": 274.74,
+      "specs": {
+        "socket": "LGA1851",
+        "form_factor": "ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 256,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-043",
+      "category": "motherboard",
+      "name": "Asus ROG MAXIMUS Z890 HERO BTF",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 699.99,
+      "restricted_cogs": 500.49,
+      "restricted_bottom_price": 556.49,
+      "specs": {
+        "socket": "LGA1851",
+        "form_factor": "ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 256,
+        "max_gpus": 2,
+        "m2_slots": 3
+      }
+    },
+    {
+      "sku": "WS-MB-044",
+      "category": "motherboard",
+      "name": "ASRock B860M Pro-A WiFi",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 149.99,
+      "restricted_cogs": 107.24,
+      "restricted_bottom_price": 119.24,
+      "specs": {
+        "socket": "LGA1851",
+        "form_factor": "Micro ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 256,
+        "max_gpus": 1,
+        "m2_slots": 2
+      }
+    },
+    {
+      "sku": "WS-MB-045",
+      "category": "motherboard",
+      "name": "MSI MAG B860M MORTAR WIFI",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 189.99,
+      "restricted_cogs": 136.79,
+      "restricted_bottom_price": 151.99,
+      "specs": {
+        "socket": "LGA1851",
+        "form_factor": "Micro ATX",
+        "ram_type": "DDR5",
+        "memory_slots": 4,
+        "max_memory_gb": 256,
+        "max_gpus": 1,
+        "m2_slots": 2
+      }
+    },
+    {
+      "sku": "WS-RAM-001",
+      "category": "memory",
+      "name": "Crucial CT2K8G4DFS824A 16 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 31.35,
+      "restricted_cogs": 20.85,
+      "restricted_bottom_price": 24.45,
+      "specs": {
+        "ram_type": "DDR4",
+        "speed_mhz": 2400,
+        "sticks": 2,
+        "total_gb": 16,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-002",
+      "category": "memory",
+      "name": "OLOy MD4U083016BJDA 16 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 34.99,
+      "restricted_cogs": 23.79,
+      "restricted_bottom_price": 27.29,
+      "specs": {
+        "ram_type": "DDR4",
+        "speed_mhz": 3000,
+        "sticks": 2,
+        "total_gb": 16,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-003",
+      "category": "memory",
+      "name": "Silicon Power XPOWER Zenith RGB Gaming 16 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 39.97,
+      "restricted_cogs": 26.98,
+      "restricted_bottom_price": 31.18,
+      "specs": {
+        "ram_type": "DDR4",
+        "speed_mhz": 3600,
+        "sticks": 2,
+        "total_gb": 16,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-004",
+      "category": "memory",
+      "name": "TEAMGROUP Vulcan Z 16 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 42.99,
+      "restricted_cogs": 29.02,
+      "restricted_bottom_price": 33.53,
+      "specs": {
+        "ram_type": "DDR4",
+        "speed_mhz": 3600,
+        "sticks": 2,
+        "total_gb": 16,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-005",
+      "category": "memory",
+      "name": "Corsair Vengeance LPX 16 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 45.99,
+      "restricted_cogs": 30.81,
+      "restricted_bottom_price": 35.87,
+      "specs": {
+        "ram_type": "DDR4",
+        "speed_mhz": 3200,
+        "sticks": 2,
+        "total_gb": 16,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-006",
+      "category": "memory",
+      "name": "Patriot Viper Steel 16 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 51.99,
+      "restricted_cogs": 36.13,
+      "restricted_bottom_price": 40.55,
+      "specs": {
+        "ram_type": "DDR4",
+        "speed_mhz": 3600,
+        "sticks": 2,
+        "total_gb": 16,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-007",
+      "category": "memory",
+      "name": "Samsung M391A2K43BB1-CRC 16 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 58.98,
+      "restricted_cogs": 39.52,
+      "restricted_bottom_price": 46.0,
+      "specs": {
+        "ram_type": "DDR4",
+        "speed_mhz": 2400,
+        "sticks": 1,
+        "total_gb": 16,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-RAM-008",
+      "category": "memory",
+      "name": "Lexar Hades RGB 16 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 69.98,
+      "restricted_cogs": 48.64,
+      "restricted_bottom_price": 54.58,
+      "specs": {
+        "ram_type": "DDR4",
+        "speed_mhz": 3600,
+        "sticks": 2,
+        "total_gb": 16,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-009",
+      "category": "memory",
+      "name": "Crucial CT16G4WFD8266 16 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 87.77,
+      "restricted_cogs": 60.56,
+      "restricted_bottom_price": 68.46,
+      "specs": {
+        "ram_type": "DDR4",
+        "speed_mhz": 2666,
+        "sticks": 1,
+        "total_gb": 16,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-RAM-010",
+      "category": "memory",
+      "name": "Mushkin Silverline 16 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 107.12,
+      "restricted_cogs": 71.23,
+      "restricted_bottom_price": 83.55,
+      "specs": {
+        "ram_type": "DDR4",
+        "speed_mhz": 2133,
+        "sticks": 1,
+        "total_gb": 16,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-RAM-011",
+      "category": "memory",
+      "name": "Kingston KSM26RS8/16MEI 16 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 238.0,
+      "restricted_cogs": 161.84,
+      "restricted_bottom_price": 185.64,
+      "specs": {
+        "ram_type": "DDR4",
+        "speed_mhz": 2666,
+        "sticks": 1,
+        "total_gb": 16,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-RAM-012",
+      "category": "memory",
+      "name": "Crucial CT32G4RFD4293 32 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 63.23,
+      "restricted_cogs": 42.36,
+      "restricted_bottom_price": 49.32,
+      "specs": {
+        "ram_type": "DDR4",
+        "speed_mhz": 2933,
+        "sticks": 1,
+        "total_gb": 32,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-RAM-013",
+      "category": "memory",
+      "name": "G.Skill Ripjaws V 32 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 71.98,
+      "restricted_cogs": 49.67,
+      "restricted_bottom_price": 56.14,
+      "specs": {
+        "ram_type": "DDR4",
+        "speed_mhz": 3200,
+        "sticks": 2,
+        "total_gb": 32,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-014",
+      "category": "memory",
+      "name": "Crucial CT2K16G4DFD8213 32 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 83.0,
+      "restricted_cogs": 56.86,
+      "restricted_bottom_price": 64.74,
+      "specs": {
+        "ram_type": "DDR4",
+        "speed_mhz": 2133,
+        "sticks": 2,
+        "total_gb": 32,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-015",
+      "category": "memory",
+      "name": "Crucial CT32G4SFD8266 32 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 99.29,
+      "restricted_cogs": 67.02,
+      "restricted_bottom_price": 77.45,
+      "specs": {
+        "ram_type": "DDR4",
+        "speed_mhz": 2666,
+        "sticks": 1,
+        "total_gb": 32,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-RAM-016",
+      "category": "memory",
+      "name": "G.Skill Sniper X 32 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 120.74,
+      "restricted_cogs": 83.31,
+      "restricted_bottom_price": 94.18,
+      "specs": {
+        "ram_type": "DDR4",
+        "speed_mhz": 3600,
+        "sticks": 2,
+        "total_gb": 32,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-017",
+      "category": "memory",
+      "name": "Kingston KSM26ED8/32ME 32 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 148.88,
+      "restricted_cogs": 99.75,
+      "restricted_bottom_price": 116.13,
+      "specs": {
+        "ram_type": "DDR4",
+        "speed_mhz": 2666,
+        "sticks": 1,
+        "total_gb": 32,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-RAM-018",
+      "category": "memory",
+      "name": "Corsair Vengeance LED 32 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 259.36,
+      "restricted_cogs": 175.07,
+      "restricted_bottom_price": 202.3,
+      "specs": {
+        "ram_type": "DDR4",
+        "speed_mhz": 3333,
+        "sticks": 2,
+        "total_gb": 32,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-019",
+      "category": "memory",
+      "name": "Mushkin MES4S266KF32GX2 64 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 176.28,
+      "restricted_cogs": 119.87,
+      "restricted_bottom_price": 137.5,
+      "specs": {
+        "ram_type": "DDR4",
+        "speed_mhz": 2666,
+        "sticks": 2,
+        "total_gb": 64,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-020",
+      "category": "memory",
+      "name": "G.Skill Flare X 64 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 241.48,
+      "restricted_cogs": 160.58,
+      "restricted_bottom_price": 188.35,
+      "specs": {
+        "ram_type": "DDR4",
+        "speed_mhz": 3200,
+        "sticks": 4,
+        "total_gb": 64,
+        "tdp_w": 20
+      }
+    },
+    {
+      "sku": "WS-RAM-021",
+      "category": "memory",
+      "name": "Crucial CT64G4YFQ426S 64 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 649.95,
+      "restricted_cogs": 435.47,
+      "restricted_bottom_price": 506.96,
+      "specs": {
+        "ram_type": "DDR4",
+        "speed_mhz": 2666,
+        "sticks": 1,
+        "total_gb": 64,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-RAM-022",
+      "category": "memory",
+      "name": "Crucial CT16G56C46U5 16 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 40.99,
+      "restricted_cogs": 28.28,
+      "restricted_bottom_price": 31.97,
+      "specs": {
+        "ram_type": "DDR5",
+        "speed_mhz": 5600,
+        "sticks": 1,
+        "total_gb": 16,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-RAM-023",
+      "category": "memory",
+      "name": "Silicon Power XPOWER Pulse Gaming 16 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 62.52,
+      "restricted_cogs": 43.45,
+      "restricted_bottom_price": 48.77,
+      "specs": {
+        "ram_type": "DDR5",
+        "speed_mhz": 6000,
+        "sticks": 1,
+        "total_gb": 16,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-RAM-024",
+      "category": "memory",
+      "name": "Kingston FURY Renegade 16 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 157.99,
+      "restricted_cogs": 105.06,
+      "restricted_bottom_price": 123.23,
+      "specs": {
+        "ram_type": "DDR5",
+        "speed_mhz": 7200,
+        "sticks": 1,
+        "total_gb": 16,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-RAM-025",
+      "category": "memory",
+      "name": "Crucial CT2K16G56C46S5 32 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 77.99,
+      "restricted_cogs": 53.03,
+      "restricted_bottom_price": 60.83,
+      "specs": {
+        "ram_type": "DDR5",
+        "speed_mhz": 5600,
+        "sticks": 2,
+        "total_gb": 32,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-026",
+      "category": "memory",
+      "name": "Silicon Power Value Gaming 32 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 90.97,
+      "restricted_cogs": 60.5,
+      "restricted_bottom_price": 70.96,
+      "specs": {
+        "ram_type": "DDR5",
+        "speed_mhz": 6000,
+        "sticks": 2,
+        "total_gb": 32,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-027",
+      "category": "memory",
+      "name": "Crucial CT32G52C42S5 32 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 99.99,
+      "restricted_cogs": 65.99,
+      "restricted_bottom_price": 77.99,
+      "specs": {
+        "ram_type": "DDR5",
+        "speed_mhz": 5200,
+        "sticks": 1,
+        "total_gb": 32,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-RAM-028",
+      "category": "memory",
+      "name": "G.Skill Trident Z5 32 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 114.99,
+      "restricted_cogs": 78.19,
+      "restricted_bottom_price": 89.69,
+      "specs": {
+        "ram_type": "DDR5",
+        "speed_mhz": 6400,
+        "sticks": 2,
+        "total_gb": 32,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-029",
+      "category": "memory",
+      "name": "ADATA AD5U480016G-DT 32 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 139.87,
+      "restricted_cogs": 97.21,
+      "restricted_bottom_price": 109.1,
+      "specs": {
+        "ram_type": "DDR5",
+        "speed_mhz": 4800,
+        "sticks": 2,
+        "total_gb": 32,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-030",
+      "category": "memory",
+      "name": "V-Color XSky RGB 32 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 164.99,
+      "restricted_cogs": 115.49,
+      "restricted_bottom_price": 128.69,
+      "specs": {
+        "ram_type": "DDR5",
+        "speed_mhz": 6000,
+        "sticks": 2,
+        "total_gb": 32,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-031",
+      "category": "memory",
+      "name": "G.Skill Ripjaws M5 RGB 48 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 109.99,
+      "restricted_cogs": 75.89,
+      "restricted_bottom_price": 85.79,
+      "specs": {
+        "ram_type": "DDR5",
+        "speed_mhz": 5200,
+        "sticks": 2,
+        "total_gb": 48,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-032",
+      "category": "memory",
+      "name": "TEAMGROUP T-Force Xtreem 48 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 181.99,
+      "restricted_cogs": 124.66,
+      "restricted_bottom_price": 141.95,
+      "specs": {
+        "ram_type": "DDR5",
+        "speed_mhz": 7200,
+        "sticks": 2,
+        "total_gb": 48,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-033",
+      "category": "memory",
+      "name": "Crucial Classic 64 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 130.99,
+      "restricted_cogs": 86.45,
+      "restricted_bottom_price": 102.17,
+      "specs": {
+        "ram_type": "DDR5",
+        "speed_mhz": 5600,
+        "sticks": 2,
+        "total_gb": 64,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-034",
+      "category": "memory",
+      "name": "Silicon Power XPOWER Zenith Gaming 64 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 164.99,
+      "restricted_cogs": 113.84,
+      "restricted_bottom_price": 128.69,
+      "specs": {
+        "ram_type": "DDR5",
+        "speed_mhz": 6000,
+        "sticks": 2,
+        "total_gb": 64,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-035",
+      "category": "memory",
+      "name": "Patriot Venom RGB 64 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 189.99,
+      "restricted_cogs": 131.09,
+      "restricted_bottom_price": 148.19,
+      "specs": {
+        "ram_type": "DDR5",
+        "speed_mhz": 6000,
+        "sticks": 2,
+        "total_gb": 64,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-036",
+      "category": "memory",
+      "name": "G.Skill Trident Z5 RGB 64 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 234.99,
+      "restricted_cogs": 155.09,
+      "restricted_bottom_price": 183.29,
+      "specs": {
+        "ram_type": "DDR5",
+        "speed_mhz": 6400,
+        "sticks": 2,
+        "total_gb": 64,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-037",
+      "category": "memory",
+      "name": "ADATA XPG Lancer Blade 64 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 339.75,
+      "restricted_cogs": 236.13,
+      "restricted_bottom_price": 265.01,
+      "specs": {
+        "ram_type": "DDR5",
+        "speed_mhz": 6000,
+        "sticks": 2,
+        "total_gb": 64,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-038",
+      "category": "memory",
+      "name": "V-Color TRA516G72S834Q 64 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 795.99,
+      "restricted_cogs": 549.23,
+      "restricted_bottom_price": 620.87,
+      "specs": {
+        "ram_type": "DDR5",
+        "speed_mhz": 7200,
+        "sticks": 4,
+        "total_gb": 64,
+        "tdp_w": 20
+      }
+    },
+    {
+      "sku": "WS-RAM-039",
+      "category": "memory",
+      "name": "G.Skill Trident Z5 RGB 96 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 339.99,
+      "restricted_cogs": 234.59,
+      "restricted_bottom_price": 265.19,
+      "specs": {
+        "ram_type": "DDR5",
+        "speed_mhz": 6800,
+        "sticks": 2,
+        "total_gb": 96,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-RAM-040",
+      "category": "memory",
+      "name": "Crucial CT2K64G56C46U5 128 GB",
+      "required": true,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 279.99,
+      "restricted_cogs": 184.79,
+      "restricted_bottom_price": 218.39,
+      "specs": {
+        "ram_type": "DDR5",
+        "speed_mhz": 5600,
+        "sticks": 2,
+        "total_gb": 128,
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-GPU-001",
+      "category": "gpu",
+      "name": "AMD RADEON PRO WX 5100 (Radeon Pro WX 5100)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 182.6,
+      "restricted_cogs": 139.69,
+      "restricted_bottom_price": 154.3,
+      "specs": {
+        "chipset": "Radeon Pro WX 5100",
+        "vram_gb": 8,
+        "length_mm": 173,
+        "tdp_w": 130,
+        "cuda_capable": false
+      }
+    },
+    {
+      "sku": "WS-GPU-002",
+      "category": "gpu",
+      "name": "ASRock Phantom Gaming (Radeon RX 6500 XT)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 244.26,
+      "restricted_cogs": 195.41,
+      "restricted_bottom_price": 214.95,
+      "specs": {
+        "chipset": "Radeon RX 6500 XT",
+        "vram_gb": 8,
+        "length_mm": 240,
+        "tdp_w": 130,
+        "cuda_capable": false
+      }
+    },
+    {
+      "sku": "WS-GPU-003",
+      "category": "gpu",
+      "name": "Zotac GAMING SOLO (GeForce RTX 5060)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 299.99,
+      "restricted_cogs": 238.49,
+      "restricted_bottom_price": 262.49,
+      "specs": {
+        "chipset": "GeForce RTX 5060",
+        "vram_gb": 8,
+        "length_mm": 164,
+        "tdp_w": 130,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-004",
+      "category": "gpu",
+      "name": "Gigabyte OC Low Profile (GeForce RTX 5060)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 339.99,
+      "restricted_cogs": 270.29,
+      "restricted_bottom_price": 297.49,
+      "specs": {
+        "chipset": "GeForce RTX 5060",
+        "vram_gb": 8,
+        "length_mm": 182,
+        "tdp_w": 130,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-005",
+      "category": "gpu",
+      "name": "PNY VCQM5000-PB (Quadro M5000)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 370.0,
+      "restricted_cogs": 286.75,
+      "restricted_bottom_price": 316.35,
+      "specs": {
+        "chipset": "Quadro M5000",
+        "vram_gb": 8,
+        "length_mm": 267,
+        "tdp_w": 130,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-006",
+      "category": "gpu",
+      "name": "AMD 100-300000078 (Radeon PRO W7500)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 429.0,
+      "restricted_cogs": 338.91,
+      "restricted_bottom_price": 373.23,
+      "specs": {
+        "chipset": "Radeon PRO W7500",
+        "vram_gb": 8,
+        "length_mm": 216,
+        "tdp_w": 130,
+        "cuda_capable": false
+      }
+    },
+    {
+      "sku": "WS-GPU-007",
+      "category": "gpu",
+      "name": "MSI VENTUS 2X BLACK OC (GeForce RTX 4060)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 449.99,
+      "restricted_cogs": 350.99,
+      "restricted_bottom_price": 386.99,
+      "specs": {
+        "chipset": "GeForce RTX 4060",
+        "vram_gb": 8,
+        "length_mm": 199,
+        "tdp_w": 115,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-008",
+      "category": "gpu",
+      "name": "EVGA FTW DT GAMING (GeForce GTX 1080)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 485.0,
+      "restricted_cogs": 373.45,
+      "restricted_bottom_price": 412.25,
+      "specs": {
+        "chipset": "GeForce GTX 1080",
+        "vram_gb": 8,
+        "length_mm": 267,
+        "tdp_w": 130,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-009",
+      "category": "gpu",
+      "name": "HP 5Z7D8AT (T1000 8GB)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU"
+      ],
+      "list_price": 499.0,
+      "restricted_cogs": 389.22,
+      "restricted_bottom_price": 429.14,
+      "specs": {
+        "chipset": "T1000 8GB",
+        "vram_gb": 8,
+        "length_mm": 156,
+        "tdp_w": 130,
+        "cuda_capable": false
+      }
+    },
+    {
+      "sku": "WS-GPU-010",
+      "category": "gpu",
+      "name": "MSI GeForce RTX 3070 VENTUS 3X (GeForce RTX 3070)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 534.19,
+      "restricted_cogs": 414.0,
+      "restricted_bottom_price": 456.73,
+      "specs": {
+        "chipset": "GeForce RTX 3070",
+        "vram_gb": 8,
+        "length_mm": 305,
+        "tdp_w": 220,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-011",
+      "category": "gpu",
+      "name": "Gigabyte GAMING OC PRO (Radeon RX 6600 XT)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 560.0,
+      "restricted_cogs": 434.0,
+      "restricted_bottom_price": 478.8,
+      "specs": {
+        "chipset": "Radeon RX 6600 XT",
+        "vram_gb": 8,
+        "length_mm": 282,
+        "tdp_w": 132,
+        "cuda_capable": false
+      }
+    },
+    {
+      "sku": "WS-GPU-012",
+      "category": "gpu",
+      "name": "Sapphire PULSE BE (Radeon RX 5700 XT)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 599.0,
+      "restricted_cogs": 467.22,
+      "restricted_bottom_price": 515.14,
+      "specs": {
+        "chipset": "Radeon RX 5700 XT",
+        "vram_gb": 8,
+        "length_mm": 254,
+        "tdp_w": 130,
+        "cuda_capable": false
+      }
+    },
+    {
+      "sku": "WS-GPU-013",
+      "category": "gpu",
+      "name": "Gigabyte AORUS (Radeon RX 5700 XT)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 649.0,
+      "restricted_cogs": 493.24,
+      "restricted_bottom_price": 545.16,
+      "specs": {
+        "chipset": "Radeon RX 5700 XT",
+        "vram_gb": 8,
+        "length_mm": 290,
+        "tdp_w": 130,
+        "cuda_capable": false
+      }
+    },
+    {
+      "sku": "WS-GPU-014",
+      "category": "gpu",
+      "name": "Zotac MINI (GeForce RTX 2070 SUPER)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 698.0,
+      "restricted_cogs": 544.44,
+      "restricted_bottom_price": 600.28,
+      "specs": {
+        "chipset": "GeForce RTX 2070 SUPER",
+        "vram_gb": 8,
+        "length_mm": 210,
+        "tdp_w": 130,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-015",
+      "category": "gpu",
+      "name": "Gigabyte EAGLE OC Rev 2.0 (GeForce RTX 3070 LHR)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 735.0,
+      "restricted_cogs": 584.33,
+      "restricted_bottom_price": 643.13,
+      "specs": {
+        "chipset": "GeForce RTX 3070 LHR",
+        "vram_gb": 8,
+        "length_mm": 282,
+        "tdp_w": 220,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-016",
+      "category": "gpu",
+      "name": "MSI SEA HAWK X (GeForce RTX 2080)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 795.0,
+      "restricted_cogs": 616.13,
+      "restricted_bottom_price": 679.73,
+      "specs": {
+        "chipset": "GeForce RTX 2080",
+        "vram_gb": 8,
+        "length_mm": 268,
+        "tdp_w": 130,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-017",
+      "category": "gpu",
+      "name": "EVGA XC3 BLACK GAMING (GeForce RTX 3080 10GB LHR)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 789.0,
+      "restricted_cogs": 627.26,
+      "restricted_bottom_price": 690.38,
+      "specs": {
+        "chipset": "GeForce RTX 3080 10GB LHR",
+        "vram_gb": 10,
+        "length_mm": 285,
+        "tdp_w": 320,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-018",
+      "category": "gpu",
+      "name": "MSI DUKE OC (GeForce GTX 1080 Ti)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU"
+      ],
+      "list_price": 495.0,
+      "restricted_cogs": 391.05,
+      "restricted_bottom_price": 430.65,
+      "specs": {
+        "chipset": "GeForce GTX 1080 Ti",
+        "vram_gb": 11,
+        "length_mm": 320,
+        "tdp_w": 130,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-019",
+      "category": "gpu",
+      "name": "PNY Blower (GeForce RTX 2080 Ti)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 979.0,
+      "restricted_cogs": 748.94,
+      "restricted_bottom_price": 827.26,
+      "specs": {
+        "chipset": "GeForce RTX 2080 Ti",
+        "vram_gb": 11,
+        "length_mm": 267,
+        "tdp_w": 130,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-020",
+      "category": "gpu",
+      "name": "Intel Limited Edition (Arc B580)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 289.99,
+      "restricted_cogs": 221.84,
+      "restricted_bottom_price": 245.04,
+      "specs": {
+        "chipset": "Arc B580",
+        "vram_gb": 12,
+        "length_mm": 272,
+        "tdp_w": 190,
+        "cuda_capable": false
+      }
+    },
+    {
+      "sku": "WS-GPU-021",
+      "category": "gpu",
+      "name": "MSI GeForce RTX 3060 Ventus 2X 12G OC (GeForce RTX 3060 12GB)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 349.75,
+      "restricted_cogs": 269.31,
+      "restricted_bottom_price": 297.29,
+      "specs": {
+        "chipset": "GeForce RTX 3060 12GB",
+        "vram_gb": 12,
+        "length_mm": 235,
+        "tdp_w": 170,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-022",
+      "category": "gpu",
+      "name": "PowerColor RX7700XT 12G-P (Radeon RX 7700 XT)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 551.18,
+      "restricted_cogs": 421.65,
+      "restricted_bottom_price": 465.75,
+      "specs": {
+        "chipset": "Radeon RX 7700 XT",
+        "vram_gb": 12,
+        "length_mm": 260,
+        "tdp_w": 245,
+        "cuda_capable": false
+      }
+    },
+    {
+      "sku": "WS-GPU-023",
+      "category": "gpu",
+      "name": "Asus KO OC V2 (GeForce RTX 3060 12GB)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 695.0,
+      "restricted_cogs": 556.0,
+      "restricted_bottom_price": 611.6,
+      "specs": {
+        "chipset": "GeForce RTX 3060 12GB",
+        "vram_gb": 12,
+        "length_mm": 275,
+        "tdp_w": 170,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-024",
+      "category": "gpu",
+      "name": "MSI MECH 2X V1 (Radeon RX 6750 XT)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 849.0,
+      "restricted_cogs": 679.2,
+      "restricted_bottom_price": 747.12,
+      "specs": {
+        "chipset": "Radeon RX 6750 XT",
+        "vram_gb": 12,
+        "length_mm": 249,
+        "tdp_w": 190,
+        "cuda_capable": false
+      }
+    },
+    {
+      "sku": "WS-GPU-025",
+      "category": "gpu",
+      "name": "NVIDIA Star Wars Jedi Order (Titan Xp)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 999.0,
+      "restricted_cogs": 774.23,
+      "restricted_bottom_price": 854.15,
+      "specs": {
+        "chipset": "Titan Xp",
+        "vram_gb": 12,
+        "length_mm": 267,
+        "tdp_w": 190,
+        "cuda_capable": false
+      }
+    },
+    {
+      "sku": "WS-GPU-026",
+      "category": "gpu",
+      "name": "MSI VENTUS 2X E OC (GeForce RTX 4070)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 1398.88,
+      "restricted_cogs": 1084.13,
+      "restricted_bottom_price": 1196.04,
+      "specs": {
+        "chipset": "GeForce RTX 4070",
+        "vram_gb": 12,
+        "length_mm": 245,
+        "tdp_w": 200,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-027",
+      "category": "gpu",
+      "name": "XFX Mercury OC (Radeon RX 9060 XT)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU"
+      ],
+      "list_price": 399.99,
+      "restricted_cogs": 319.99,
+      "restricted_bottom_price": 351.99,
+      "specs": {
+        "chipset": "Radeon RX 9060 XT",
+        "vram_gb": 16,
+        "length_mm": 320,
+        "tdp_w": 250,
+        "cuda_capable": false
+      }
+    },
+    {
+      "sku": "WS-GPU-028",
+      "category": "gpu",
+      "name": "MSI VENTUS 2X PLUS OC (GeForce RTX 5060 Ti)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 499.99,
+      "restricted_cogs": 379.99,
+      "restricted_bottom_price": 419.99,
+      "specs": {
+        "chipset": "GeForce RTX 5060 Ti",
+        "vram_gb": 16,
+        "length_mm": 227,
+        "tdp_w": 250,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-029",
+      "category": "gpu",
+      "name": "ASRock Challenger (Radeon RX 9070)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 599.99,
+      "restricted_cogs": 467.99,
+      "restricted_bottom_price": 515.99,
+      "specs": {
+        "chipset": "Radeon RX 9070",
+        "vram_gb": 16,
+        "length_mm": 290,
+        "tdp_w": 250,
+        "cuda_capable": false
+      }
+    },
+    {
+      "sku": "WS-GPU-030",
+      "category": "gpu",
+      "name": "PowerColor Fighter OC (Radeon RX 7800 XT)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 708.4,
+      "restricted_cogs": 559.64,
+      "restricted_bottom_price": 616.31,
+      "specs": {
+        "chipset": "Radeon RX 7800 XT",
+        "vram_gb": 16,
+        "length_mm": 290,
+        "tdp_w": 263,
+        "cuda_capable": false
+      }
+    },
+    {
+      "sku": "WS-GPU-031",
+      "category": "gpu",
+      "name": "XFX Swift (Radeon RX 9070 XT)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 779.99,
+      "restricted_cogs": 616.19,
+      "restricted_bottom_price": 678.59,
+      "specs": {
+        "chipset": "Radeon RX 9070 XT",
+        "vram_gb": 16,
+        "length_mm": 325,
+        "tdp_w": 250,
+        "cuda_capable": false
+      }
+    },
+    {
+      "sku": "WS-GPU-032",
+      "category": "gpu",
+      "name": "Gigabyte GV-R9070XTGAMING-16GD (Radeon RX 9070 XT)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 839.95,
+      "restricted_cogs": 642.56,
+      "restricted_bottom_price": 709.76,
+      "specs": {
+        "chipset": "Radeon RX 9070 XT",
+        "vram_gb": 16,
+        "length_mm": 288,
+        "tdp_w": 250,
+        "cuda_capable": false
+      }
+    },
+    {
+      "sku": "WS-GPU-033",
+      "category": "gpu",
+      "name": "Yeston Sakura Atlantis (Radeon RX 9070 XT)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 879.9,
+      "restricted_cogs": 673.12,
+      "restricted_bottom_price": 743.52,
+      "specs": {
+        "chipset": "Radeon RX 9070 XT",
+        "vram_gb": 16,
+        "length_mm": 332,
+        "tdp_w": 250,
+        "cuda_capable": false
+      }
+    },
+    {
+      "sku": "WS-GPU-034",
+      "category": "gpu",
+      "name": "AMD 100-300000006 (Radeon PRO W7700)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 968.98,
+      "restricted_cogs": 741.27,
+      "restricted_bottom_price": 818.79,
+      "specs": {
+        "chipset": "Radeon PRO W7700",
+        "vram_gb": 16,
+        "length_mm": 241,
+        "tdp_w": 250,
+        "cuda_capable": false
+      }
+    },
+    {
+      "sku": "WS-GPU-035",
+      "category": "gpu",
+      "name": "MSI INSPIRE 3X OC PLUS (GeForce RTX 5070 Ti)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 1010.0,
+      "restricted_cogs": 802.95,
+      "restricted_bottom_price": 883.75,
+      "specs": {
+        "chipset": "GeForce RTX 5070 Ti",
+        "vram_gb": 16,
+        "length_mm": 288,
+        "tdp_w": 300,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-036",
+      "category": "gpu",
+      "name": "AMD 100-506061 (Vega Frontier Edition)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU"
+      ],
+      "list_price": 1149.0,
+      "restricted_cogs": 901.97,
+      "restricted_bottom_price": 993.89,
+      "specs": {
+        "chipset": "Vega Frontier Edition",
+        "vram_gb": 16,
+        "length_mm": 267,
+        "tdp_w": 250,
+        "cuda_capable": false
+      }
+    },
+    {
+      "sku": "WS-GPU-037",
+      "category": "gpu",
+      "name": "PNY ARGB EPIC-X RGB OC (GeForce RTX 5070 Ti)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 1256.39,
+      "restricted_cogs": 998.83,
+      "restricted_bottom_price": 1099.34,
+      "specs": {
+        "chipset": "GeForce RTX 5070 Ti",
+        "vram_gb": 16,
+        "length_mm": 300,
+        "tdp_w": 300,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-038",
+      "category": "gpu",
+      "name": "Inno3D X3 (GeForce RTX 5080)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 1472.0,
+      "restricted_cogs": 1162.88,
+      "restricted_bottom_price": 1280.64,
+      "specs": {
+        "chipset": "GeForce RTX 5080",
+        "vram_gb": 16,
+        "length_mm": 300,
+        "tdp_w": 360,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-039",
+      "category": "gpu",
+      "name": "ASRock Steel Legend Dark (Radeon RX 9070 XT)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 1615.52,
+      "restricted_cogs": 1235.87,
+      "restricted_bottom_price": 1365.11,
+      "specs": {
+        "chipset": "Radeon RX 9070 XT",
+        "vram_gb": 16,
+        "length_mm": 298,
+        "tdp_w": 250,
+        "cuda_capable": false
+      }
+    },
+    {
+      "sku": "WS-GPU-040",
+      "category": "gpu",
+      "name": "Gigabyte AORUS XTREME WATERFORCE (GeForce RTX 5080)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 1939.0,
+      "restricted_cogs": 1493.03,
+      "restricted_bottom_price": 1648.15,
+      "specs": {
+        "chipset": "GeForce RTX 5080",
+        "vram_gb": 16,
+        "length_mm": 220,
+        "tdp_w": 360,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-041",
+      "category": "gpu",
+      "name": "PNY VCNRTX4000ADALP-PB (RTX 4000 SFF Ada Generation)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 1299.0,
+      "restricted_cogs": 1032.71,
+      "restricted_bottom_price": 1136.63,
+      "specs": {
+        "chipset": "RTX 4000 SFF Ada Generation",
+        "vram_gb": 20,
+        "length_mm": 168,
+        "tdp_w": 130,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-042",
+      "category": "gpu",
+      "name": "MSI GeForce RTX 3090 VENTUS 3X 24G OC (GeForce RTX 3090)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 1599.99,
+      "restricted_cogs": 1231.99,
+      "restricted_bottom_price": 1359.99,
+      "specs": {
+        "chipset": "GeForce RTX 3090",
+        "vram_gb": 24,
+        "length_mm": 305,
+        "tdp_w": 350,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-043",
+      "category": "gpu",
+      "name": "Zotac AMP Extreme Core Holo (GeForce RTX 3090 Ti)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 1849.0,
+      "restricted_cogs": 1442.22,
+      "restricted_bottom_price": 1590.14,
+      "specs": {
+        "chipset": "GeForce RTX 3090 Ti",
+        "vram_gb": 24,
+        "length_mm": 356,
+        "tdp_w": 350,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-044",
+      "category": "gpu",
+      "name": "MSI GAMING TRIO (GeForce RTX 4090)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 3089.0,
+      "restricted_cogs": 2347.64,
+      "restricted_bottom_price": 2594.76,
+      "specs": {
+        "chipset": "GeForce RTX 4090",
+        "vram_gb": 24,
+        "length_mm": 337,
+        "tdp_w": 450,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-GPU-045",
+      "category": "gpu",
+      "name": "PNY EPIC-X RGB OC (GeForce RTX 5090)",
+      "required": false,
+      "max_qty_per_system": 2,
+      "regions": [
+        "US",
+        "EU"
+      ],
+      "list_price": 2799.99,
+      "restricted_cogs": 2141.99,
+      "restricted_bottom_price": 2365.99,
+      "specs": {
+        "chipset": "GeForce RTX 5090",
+        "vram_gb": 32,
+        "length_mm": 329,
+        "tdp_w": 575,
+        "cuda_capable": true
+      }
+    },
+    {
+      "sku": "WS-PSU-001",
+      "category": "psu",
+      "name": "Corsair CX450M (2015)",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "EU",
+        "APAC"
+      ],
+      "list_price": 119.99,
+      "restricted_cogs": 77.39,
+      "restricted_bottom_price": 93.59,
+      "specs": {
+        "wattage_w": 450,
+        "efficiency": "bronze",
+        "psu_type": "ATX",
+        "voltage_rating": "230V"
+      }
+    },
+    {
+      "sku": "WS-PSU-002",
+      "category": "psu",
+      "name": "Silverstone SFX",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 127.25,
+      "restricted_cogs": 82.08,
+      "restricted_bottom_price": 99.26,
+      "specs": {
+        "wattage_w": 500,
+        "efficiency": "gold",
+        "psu_type": "SFX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-003",
+      "category": "psu",
+      "name": "SeaSonic Prime Fanless PX-500",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 255.07,
+      "restricted_cogs": 163.24,
+      "restricted_bottom_price": 198.95,
+      "specs": {
+        "wattage_w": 500,
+        "efficiency": "platinum",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-004",
+      "category": "psu",
+      "name": "NZXT C550",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 89.98,
+      "restricted_cogs": 57.59,
+      "restricted_bottom_price": 70.18,
+      "specs": {
+        "wattage_w": 550,
+        "efficiency": "bronze",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-005",
+      "category": "psu",
+      "name": "SeaSonic SS-600ES",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 129.01,
+      "restricted_cogs": 87.08,
+      "restricted_bottom_price": 100.63,
+      "specs": {
+        "wattage_w": 600,
+        "efficiency": "bronze",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-006",
+      "category": "psu",
+      "name": "Thermaltake Smart SE",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 243.57,
+      "restricted_cogs": 164.41,
+      "restricted_bottom_price": 189.98,
+      "specs": {
+        "wattage_w": 630,
+        "efficiency": "bronze",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-007",
+      "category": "psu",
+      "name": "EVGA 650 N1",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US"
+      ],
+      "list_price": 64.98,
+      "restricted_cogs": 44.19,
+      "restricted_bottom_price": 50.68,
+      "specs": {
+        "wattage_w": 650,
+        "efficiency": "bronze",
+        "psu_type": "ATX",
+        "voltage_rating": "115V"
+      }
+    },
+    {
+      "sku": "WS-PSU-008",
+      "category": "psu",
+      "name": "FSP Group Hydro GE",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "EU",
+        "APAC"
+      ],
+      "list_price": 84.99,
+      "restricted_cogs": 56.94,
+      "restricted_bottom_price": 66.29,
+      "specs": {
+        "wattage_w": 650,
+        "efficiency": "gold",
+        "psu_type": "ATX",
+        "voltage_rating": "230V"
+      }
+    },
+    {
+      "sku": "WS-PSU-009",
+      "category": "psu",
+      "name": "MSI MAG A650GL",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 129.94,
+      "restricted_cogs": 83.16,
+      "restricted_bottom_price": 101.35,
+      "specs": {
+        "wattage_w": 650,
+        "efficiency": "gold",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-010",
+      "category": "psu",
+      "name": "Silverstone Strider Platinum",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 162.22,
+      "restricted_cogs": 109.5,
+      "restricted_bottom_price": 126.53,
+      "specs": {
+        "wattage_w": 650,
+        "efficiency": "platinum",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-011",
+      "category": "psu",
+      "name": "SeaSonic G12 GC",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 345.72,
+      "restricted_cogs": 222.99,
+      "restricted_bottom_price": 269.66,
+      "specs": {
+        "wattage_w": 650,
+        "efficiency": "gold",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-012",
+      "category": "psu",
+      "name": "CoolMax ZX-700",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 134.18,
+      "restricted_cogs": 85.88,
+      "restricted_bottom_price": 104.66,
+      "specs": {
+        "wattage_w": 700,
+        "efficiency": "plus",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-013",
+      "category": "psu",
+      "name": "ASRock Challenger CL-750G",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 69.99,
+      "restricted_cogs": 46.89,
+      "restricted_bottom_price": 54.59,
+      "specs": {
+        "wattage_w": 750,
+        "efficiency": "gold",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-014",
+      "category": "psu",
+      "name": "Montech CENTURY G5",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US"
+      ],
+      "list_price": 99.71,
+      "restricted_cogs": 64.31,
+      "restricted_bottom_price": 77.77,
+      "specs": {
+        "wattage_w": 750,
+        "efficiency": "gold",
+        "psu_type": "ATX",
+        "voltage_rating": "115V"
+      }
+    },
+    {
+      "sku": "WS-PSU-015",
+      "category": "psu",
+      "name": "MSI MAG A750GL PCIE5 II",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "EU",
+        "APAC"
+      ],
+      "list_price": 115.0,
+      "restricted_cogs": 78.2,
+      "restricted_bottom_price": 89.7,
+      "specs": {
+        "wattage_w": 750,
+        "efficiency": "gold",
+        "psu_type": "ATX",
+        "voltage_rating": "230V"
+      }
+    },
+    {
+      "sku": "WS-PSU-016",
+      "category": "psu",
+      "name": "Asus TUF Gaming 750G",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 126.49,
+      "restricted_cogs": 80.95,
+      "restricted_bottom_price": 98.66,
+      "specs": {
+        "wattage_w": 750,
+        "efficiency": "gold",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-017",
+      "category": "psu",
+      "name": "Corsair CXM",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 155.0,
+      "restricted_cogs": 99.2,
+      "restricted_bottom_price": 120.9,
+      "specs": {
+        "wattage_w": 750,
+        "efficiency": "bronze",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-018",
+      "category": "psu",
+      "name": "Corsair RM750x (2018)",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 183.88,
+      "restricted_cogs": 118.6,
+      "restricted_bottom_price": 143.43,
+      "specs": {
+        "wattage_w": 750,
+        "efficiency": "gold",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-019",
+      "category": "psu",
+      "name": "Apevia ATX-PR850W PCIE5.0",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 74.98,
+      "restricted_cogs": 49.11,
+      "restricted_bottom_price": 58.48,
+      "specs": {
+        "wattage_w": 850,
+        "efficiency": "gold",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-020",
+      "category": "psu",
+      "name": "Thermaltake Toughpower GX3",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 91.99,
+      "restricted_cogs": 62.09,
+      "restricted_bottom_price": 71.75,
+      "specs": {
+        "wattage_w": 850,
+        "efficiency": "gold",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-021",
+      "category": "psu",
+      "name": "Super Flower Zillion FG",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US"
+      ],
+      "list_price": 109.99,
+      "restricted_cogs": 73.14,
+      "restricted_bottom_price": 85.79,
+      "specs": {
+        "wattage_w": 850,
+        "efficiency": "gold",
+        "psu_type": "ATX",
+        "voltage_rating": "115V"
+      }
+    },
+    {
+      "sku": "WS-PSU-022",
+      "category": "psu",
+      "name": "Corsair RM850",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "EU",
+        "APAC"
+      ],
+      "list_price": 124.99,
+      "restricted_cogs": 84.37,
+      "restricted_bottom_price": 97.49,
+      "specs": {
+        "wattage_w": 850,
+        "efficiency": "gold",
+        "psu_type": "ATX",
+        "voltage_rating": "230V"
+      }
+    },
+    {
+      "sku": "WS-PSU-023",
+      "category": "psu",
+      "name": "Asus TUF Gaming 850G",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 133.96,
+      "restricted_cogs": 87.07,
+      "restricted_bottom_price": 104.49,
+      "specs": {
+        "wattage_w": 850,
+        "efficiency": "gold",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-024",
+      "category": "psu",
+      "name": "Cooler Master XG850 Plus",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 145.99,
+      "restricted_cogs": 97.08,
+      "restricted_bottom_price": 113.87,
+      "specs": {
+        "wattage_w": 850,
+        "efficiency": "platinum",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-025",
+      "category": "psu",
+      "name": "EVGA 850 B5",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 169.0,
+      "restricted_cogs": 110.7,
+      "restricted_bottom_price": 131.82,
+      "specs": {
+        "wattage_w": 850,
+        "efficiency": "bronze",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-026",
+      "category": "psu",
+      "name": "Thermaltake TOUGHPOWER PF1 ARGB",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 199.98,
+      "restricted_cogs": 135.99,
+      "restricted_bottom_price": 155.98,
+      "specs": {
+        "wattage_w": 850,
+        "efficiency": "platinum",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-027",
+      "category": "psu",
+      "name": "Fractal Design Ion Gold",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 226.04,
+      "restricted_cogs": 145.8,
+      "restricted_bottom_price": 176.31,
+      "specs": {
+        "wattage_w": 850,
+        "efficiency": "gold",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-028",
+      "category": "psu",
+      "name": "Rosewill CMG1000G5",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US"
+      ],
+      "list_price": 99.99,
+      "restricted_cogs": 64.49,
+      "restricted_bottom_price": 77.99,
+      "specs": {
+        "wattage_w": 1000,
+        "efficiency": "gold",
+        "psu_type": "ATX",
+        "voltage_rating": "115V"
+      }
+    },
+    {
+      "sku": "WS-PSU-029",
+      "category": "psu",
+      "name": "MSI MPG A1000GS PCIE5",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "EU",
+        "APAC"
+      ],
+      "list_price": 149.99,
+      "restricted_cogs": 99.74,
+      "restricted_bottom_price": 116.99,
+      "specs": {
+        "wattage_w": 1000,
+        "efficiency": "gold",
+        "psu_type": "ATX",
+        "voltage_rating": "230V"
+      }
+    },
+    {
+      "sku": "WS-PSU-030",
+      "category": "psu",
+      "name": "Corsair RM1000e (2023)",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 179.99,
+      "restricted_cogs": 117.89,
+      "restricted_bottom_price": 140.39,
+      "specs": {
+        "wattage_w": 1000,
+        "efficiency": "gold",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-031",
+      "category": "psu",
+      "name": "Asus ROG Strix Aura Edition",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 204.24,
+      "restricted_cogs": 133.78,
+      "restricted_bottom_price": 159.31,
+      "specs": {
+        "wattage_w": 1000,
+        "efficiency": "gold",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-032",
+      "category": "psu",
+      "name": "Corsair HX1000i (2023)",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 259.99,
+      "restricted_cogs": 175.49,
+      "restricted_bottom_price": 202.79,
+      "specs": {
+        "wattage_w": 1000,
+        "efficiency": "platinum",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-033",
+      "category": "psu",
+      "name": "CoolMax ZU-1000B",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 301.6,
+      "restricted_cogs": 197.55,
+      "restricted_bottom_price": 235.25,
+      "specs": {
+        "wattage_w": 1000,
+        "efficiency": "bronze",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-034",
+      "category": "psu",
+      "name": "SeaSonic PRIME Titanium",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 599.0,
+      "restricted_cogs": 395.34,
+      "restricted_bottom_price": 467.22,
+      "specs": {
+        "wattage_w": 1000,
+        "efficiency": "titanium",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-035",
+      "category": "psu",
+      "name": "HEC XP1080",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US"
+      ],
+      "list_price": 108.56,
+      "restricted_cogs": 72.19,
+      "restricted_bottom_price": 84.68,
+      "specs": {
+        "wattage_w": 1080,
+        "efficiency": "bronze",
+        "psu_type": "ATX",
+        "voltage_rating": "115V"
+      }
+    },
+    {
+      "sku": "WS-PSU-036",
+      "category": "psu",
+      "name": "Corsair RM1200x SHIFT",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "EU",
+        "APAC"
+      ],
+      "list_price": 229.99,
+      "restricted_cogs": 152.94,
+      "restricted_bottom_price": 179.39,
+      "specs": {
+        "wattage_w": 1200,
+        "efficiency": "gold",
+        "psu_type": "ATX",
+        "voltage_rating": "230V"
+      }
+    },
+    {
+      "sku": "WS-PSU-037",
+      "category": "psu",
+      "name": "SeaSonic VERTEX PX-1200",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 319.99,
+      "restricted_cogs": 209.59,
+      "restricted_bottom_price": 249.59,
+      "specs": {
+        "wattage_w": 1200,
+        "efficiency": "platinum",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-038",
+      "category": "psu",
+      "name": "ASRock Phantom Gaming PG-1300G",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 189.99,
+      "restricted_cogs": 121.59,
+      "restricted_bottom_price": 148.19,
+      "specs": {
+        "wattage_w": 1300,
+        "efficiency": "gold",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-039",
+      "category": "psu",
+      "name": "MSI MEG Ai1300P PCIE5",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 386.99,
+      "restricted_cogs": 247.67,
+      "restricted_bottom_price": 301.85,
+      "specs": {
+        "wattage_w": 1300,
+        "efficiency": "platinum",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-PSU-040",
+      "category": "psu",
+      "name": "Thermaltake Toughpower",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 409.46,
+      "restricted_cogs": 274.34,
+      "restricted_bottom_price": 319.38,
+      "specs": {
+        "wattage_w": 1500,
+        "efficiency": "gold",
+        "psu_type": "ATX",
+        "voltage_rating": "100-240V"
+      }
+    },
+    {
+      "sku": "WS-CASE-001",
+      "category": "case",
+      "name": "Thermaltake Core V1",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 53.68,
+      "restricted_cogs": 32.48,
+      "restricted_bottom_price": 41.87,
+      "specs": {
+        "case_type": "Mini ITX Desktop",
+        "supported_form_factors": [
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 265,
+        "max_radiator_mm": 240
+      }
+    },
+    {
+      "sku": "WS-CASE-002",
+      "category": "case",
+      "name": "Thermaltake The Tower 200 Bumblebee",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 104.98,
+      "restricted_cogs": 67.19,
+      "restricted_bottom_price": 81.88,
+      "specs": {
+        "case_type": "Mini ITX Tower",
+        "supported_form_factors": [
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 265,
+        "max_radiator_mm": 240
+      }
+    },
+    {
+      "sku": "WS-CASE-003",
+      "category": "case",
+      "name": "Silverstone Lucid LD03",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 149.81,
+      "restricted_cogs": 90.64,
+      "restricted_bottom_price": 116.85,
+      "specs": {
+        "case_type": "Mini ITX Tower",
+        "supported_form_factors": [
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 265,
+        "max_radiator_mm": 240
+      }
+    },
+    {
+      "sku": "WS-CASE-004",
+      "category": "case",
+      "name": "Corsair 2000D RGB AIRFLOW",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 199.99,
+      "restricted_cogs": 126.99,
+      "restricted_bottom_price": 155.99,
+      "specs": {
+        "case_type": "Mini ITX Tower",
+        "supported_form_factors": [
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 265,
+        "max_radiator_mm": 240
+      }
+    },
+    {
+      "sku": "WS-CASE-005",
+      "category": "case",
+      "name": "Asus A21",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 57.99,
+      "restricted_cogs": 34.79,
+      "restricted_bottom_price": 45.23,
+      "specs": {
+        "case_type": "MicroATX Mini Tower",
+        "supported_form_factors": [
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 315,
+        "max_radiator_mm": 240
+      }
+    },
+    {
+      "sku": "WS-CASE-006",
+      "category": "case",
+      "name": "Lian Li A3-mATX",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 72.98,
+      "restricted_cogs": 43.79,
+      "restricted_bottom_price": 56.92,
+      "specs": {
+        "case_type": "MicroATX Mini Tower",
+        "supported_form_factors": [
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 315,
+        "max_radiator_mm": 240
+      }
+    },
+    {
+      "sku": "WS-CASE-007",
+      "category": "case",
+      "name": "Lian Li LANCOOL 205M MESH",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 89.99,
+      "restricted_cogs": 55.79,
+      "restricted_bottom_price": 70.19,
+      "specs": {
+        "case_type": "MicroATX Mini Tower",
+        "supported_form_factors": [
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 315,
+        "max_radiator_mm": 240
+      }
+    },
+    {
+      "sku": "WS-CASE-008",
+      "category": "case",
+      "name": "Jonsbo N4",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 119.99,
+      "restricted_cogs": 74.39,
+      "restricted_bottom_price": 93.59,
+      "specs": {
+        "case_type": "MicroATX Desktop",
+        "supported_form_factors": [
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 315,
+        "max_radiator_mm": 240
+      }
+    },
+    {
+      "sku": "WS-CASE-009",
+      "category": "case",
+      "name": "Silverstone CS351",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 189.99,
+      "restricted_cogs": 116.84,
+      "restricted_bottom_price": 148.19,
+      "specs": {
+        "case_type": "MicroATX Desktop",
+        "supported_form_factors": [
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 315,
+        "max_radiator_mm": 240
+      }
+    },
+    {
+      "sku": "WS-CASE-010",
+      "category": "case",
+      "name": "Phanteks Eclipse G370A",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 56.98,
+      "restricted_cogs": 34.76,
+      "restricted_bottom_price": 44.44,
+      "specs": {
+        "case_type": "ATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-011",
+      "category": "case",
+      "name": "ENDORFY Ventum 200 Air",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 64.0,
+      "restricted_cogs": 39.04,
+      "restricted_bottom_price": 49.92,
+      "specs": {
+        "case_type": "ATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-012",
+      "category": "case",
+      "name": "RAIJINTEK OPHION M EVO TGS",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 69.9,
+      "restricted_cogs": 42.99,
+      "restricted_bottom_price": 54.52,
+      "specs": {
+        "case_type": "MicroATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-013",
+      "category": "case",
+      "name": "Montech X5",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 75.0,
+      "restricted_cogs": 46.5,
+      "restricted_bottom_price": 58.5,
+      "specs": {
+        "case_type": "ATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-014",
+      "category": "case",
+      "name": "Montech AIR 100 LITE",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 79.98,
+      "restricted_cogs": 50.39,
+      "restricted_bottom_price": 62.38,
+      "specs": {
+        "case_type": "MicroATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-015",
+      "category": "case",
+      "name": "BGears b-Voguish RGB",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 83.99,
+      "restricted_cogs": 51.23,
+      "restricted_bottom_price": 65.51,
+      "specs": {
+        "case_type": "ATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-016",
+      "category": "case",
+      "name": "Montech HS01",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 89.9,
+      "restricted_cogs": 54.39,
+      "restricted_bottom_price": 70.12,
+      "specs": {
+        "case_type": "ATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-017",
+      "category": "case",
+      "name": "Thermaltake H700 TG",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 94.98,
+      "restricted_cogs": 58.41,
+      "restricted_bottom_price": 74.08,
+      "specs": {
+        "case_type": "ATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-018",
+      "category": "case",
+      "name": "Cooler Master QUBE 500 Flatpack Macaron Edition",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 99.99,
+      "restricted_cogs": 62.49,
+      "restricted_bottom_price": 77.99,
+      "specs": {
+        "case_type": "ATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-019",
+      "category": "case",
+      "name": "Lian Li Lancool 207 Digital",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 104.99,
+      "restricted_cogs": 65.62,
+      "restricted_bottom_price": 81.89,
+      "specs": {
+        "case_type": "ATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-020",
+      "category": "case",
+      "name": "Azza Aero",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 109.99,
+      "restricted_cogs": 68.74,
+      "restricted_bottom_price": 85.79,
+      "specs": {
+        "case_type": "ATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-021",
+      "category": "case",
+      "name": "GameMax N80",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 116.99,
+      "restricted_cogs": 71.95,
+      "restricted_bottom_price": 91.25,
+      "specs": {
+        "case_type": "ATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-022",
+      "category": "case",
+      "name": "Phanteks NV5 MKII",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 120.98,
+      "restricted_cogs": 75.01,
+      "restricted_bottom_price": 94.36,
+      "specs": {
+        "case_type": "ATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-023",
+      "category": "case",
+      "name": "Fractal Design Epoch RGB",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 129.99,
+      "restricted_cogs": 80.59,
+      "restricted_bottom_price": 101.39,
+      "specs": {
+        "case_type": "ATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-024",
+      "category": "case",
+      "name": "MSI MPG VELOX 100R",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 139.99,
+      "restricted_cogs": 83.99,
+      "restricted_bottom_price": 109.19,
+      "specs": {
+        "case_type": "ATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-025",
+      "category": "case",
+      "name": "be quiet! Pure Base 501 LX",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 149.9,
+      "restricted_cogs": 93.69,
+      "restricted_bottom_price": 116.92,
+      "specs": {
+        "case_type": "ATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-026",
+      "category": "case",
+      "name": "Corsair iCUE LINK 3500X RGB",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 159.99,
+      "restricted_cogs": 101.59,
+      "restricted_bottom_price": 124.79,
+      "specs": {
+        "case_type": "ATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-027",
+      "category": "case",
+      "name": "Thermaltake CTE E550",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 169.95,
+      "restricted_cogs": 105.37,
+      "restricted_bottom_price": 132.56,
+      "specs": {
+        "case_type": "ATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-028",
+      "category": "case",
+      "name": "Lian Li LANCOOL III RGB",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 179.99,
+      "restricted_cogs": 107.99,
+      "restricted_bottom_price": 140.39,
+      "specs": {
+        "case_type": "ATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-029",
+      "category": "case",
+      "name": "Corsair 6500D Airflow",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 199.99,
+      "restricted_cogs": 120.99,
+      "restricted_bottom_price": 155.99,
+      "specs": {
+        "case_type": "ATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-030",
+      "category": "case",
+      "name": "Thermaltake View 300 MX",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 228.75,
+      "restricted_cogs": 146.4,
+      "restricted_bottom_price": 178.43,
+      "specs": {
+        "case_type": "ATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-031",
+      "category": "case",
+      "name": "NZXT H510i All Might",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 249.99,
+      "restricted_cogs": 158.74,
+      "restricted_bottom_price": 194.99,
+      "specs": {
+        "case_type": "ATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-032",
+      "category": "case",
+      "name": "Lian Li Lancool II Mesh",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 295.0,
+      "restricted_cogs": 188.8,
+      "restricted_bottom_price": 230.1,
+      "specs": {
+        "case_type": "ATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-033",
+      "category": "case",
+      "name": "MSI MEG PROSPECT 700R",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 379.99,
+      "restricted_cogs": 241.29,
+      "restricted_bottom_price": 296.39,
+      "specs": {
+        "case_type": "ATX Mid Tower",
+        "supported_form_factors": [
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 360,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-034",
+      "category": "case",
+      "name": "Phanteks Enthoo Pro Closed Panel",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 155.16,
+      "restricted_cogs": 96.2,
+      "restricted_bottom_price": 121.02,
+      "specs": {
+        "case_type": "ATX Full Tower",
+        "supported_form_factors": [
+          "EATX",
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 420,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-CASE-035",
+      "category": "case",
+      "name": "Fractal Design Define 7 XL",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 224.99,
+      "restricted_cogs": 137.24,
+      "restricted_bottom_price": 175.49,
+      "specs": {
+        "case_type": "ATX Full Tower",
+        "supported_form_factors": [
+          "EATX",
+          "ATX",
+          "Micro ATX",
+          "Mini ITX"
+        ],
+        "max_gpu_length_mm": 420,
+        "max_radiator_mm": 360
+      }
+    },
+    {
+      "sku": "WS-COOL-001",
+      "category": "cooler",
+      "name": "Antec KUHLER H2O 950",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 59.13,
+      "restricted_cogs": 36.07,
+      "restricted_bottom_price": 46.12,
+      "specs": {
+        "cooler_type": "AIO",
+        "radiator_mm": 120,
+        "max_tdp_w": 200,
+        "tdp_w": 15
+      }
+    },
+    {
+      "sku": "WS-COOL-002",
+      "category": "cooler",
+      "name": "Thermalright Frozen Warframe 240 SE ARGB",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 55.59,
+      "restricted_cogs": 32.8,
+      "restricted_bottom_price": 43.36,
+      "specs": {
+        "cooler_type": "AIO",
+        "radiator_mm": 240,
+        "max_tdp_w": 250,
+        "tdp_w": 15
+      }
+    },
+    {
+      "sku": "WS-COOL-003",
+      "category": "cooler",
+      "name": "Cooler Master MasterLiquid 240L Core ARGB",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 84.99,
+      "restricted_cogs": 50.14,
+      "restricted_bottom_price": 66.29,
+      "specs": {
+        "cooler_type": "AIO",
+        "radiator_mm": 240,
+        "max_tdp_w": 250,
+        "tdp_w": 15
+      }
+    },
+    {
+      "sku": "WS-COOL-004",
+      "category": "cooler",
+      "name": "Silverstone IceMyst 240",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 107.99,
+      "restricted_cogs": 62.63,
+      "restricted_bottom_price": 84.23,
+      "specs": {
+        "cooler_type": "AIO",
+        "radiator_mm": 240,
+        "max_tdp_w": 250,
+        "tdp_w": 15
+      }
+    },
+    {
+      "sku": "WS-COOL-005",
+      "category": "cooler",
+      "name": "Thermaltake TOUGHLIQUID ARGB",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 124.98,
+      "restricted_cogs": 76.86,
+      "restricted_bottom_price": 97.48,
+      "specs": {
+        "cooler_type": "AIO",
+        "radiator_mm": 240,
+        "max_tdp_w": 250,
+        "tdp_w": 15
+      }
+    },
+    {
+      "sku": "WS-COOL-006",
+      "category": "cooler",
+      "name": "Alphacool Eisbaer Aurora 280",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 154.45,
+      "restricted_cogs": 95.76,
+      "restricted_bottom_price": 120.47,
+      "specs": {
+        "cooler_type": "AIO",
+        "radiator_mm": 280,
+        "max_tdp_w": 250,
+        "tdp_w": 15
+      }
+    },
+    {
+      "sku": "WS-COOL-007",
+      "category": "cooler",
+      "name": "Corsair iCUE LINK TITAN 240 RX LCD",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 199.99,
+      "restricted_cogs": 118.99,
+      "restricted_bottom_price": 155.99,
+      "specs": {
+        "cooler_type": "AIO",
+        "radiator_mm": 240,
+        "max_tdp_w": 250,
+        "tdp_w": 15
+      }
+    },
+    {
+      "sku": "WS-COOL-008",
+      "category": "cooler",
+      "name": "NZXT Kraken Z63 RGB",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 274.99,
+      "restricted_cogs": 169.12,
+      "restricted_bottom_price": 214.49,
+      "specs": {
+        "cooler_type": "AIO",
+        "radiator_mm": 280,
+        "max_tdp_w": 250,
+        "tdp_w": 15
+      }
+    },
+    {
+      "sku": "WS-COOL-009",
+      "category": "cooler",
+      "name": "Cooler Master MasterLiquid 360L Core ARGB",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 74.98,
+      "restricted_cogs": 44.61,
+      "restricted_bottom_price": 58.48,
+      "specs": {
+        "cooler_type": "AIO",
+        "radiator_mm": 360,
+        "max_tdp_w": 300,
+        "tdp_w": 15
+      }
+    },
+    {
+      "sku": "WS-COOL-010",
+      "category": "cooler",
+      "name": "Phanteks Glacier One 360M25 G2",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 99.99,
+      "restricted_cogs": 58.49,
+      "restricted_bottom_price": 77.99,
+      "specs": {
+        "cooler_type": "AIO",
+        "radiator_mm": 360,
+        "max_tdp_w": 300,
+        "tdp_w": 15
+      }
+    },
+    {
+      "sku": "WS-COOL-011",
+      "category": "cooler",
+      "name": "be quiet! Pure Loop 2",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 129.9,
+      "restricted_cogs": 77.29,
+      "restricted_bottom_price": 101.32,
+      "specs": {
+        "cooler_type": "AIO",
+        "radiator_mm": 360,
+        "max_tdp_w": 300,
+        "tdp_w": 15
+      }
+    },
+    {
+      "sku": "WS-COOL-012",
+      "category": "cooler",
+      "name": "Lian Li Galahad II Trinity",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 149.99,
+      "restricted_cogs": 92.24,
+      "restricted_bottom_price": 116.99,
+      "specs": {
+        "cooler_type": "AIO",
+        "radiator_mm": 360,
+        "max_tdp_w": 300,
+        "tdp_w": 15
+      }
+    },
+    {
+      "sku": "WS-COOL-013",
+      "category": "cooler",
+      "name": "Lian Li Hydroshift LCD 360S",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 179.99,
+      "restricted_cogs": 105.29,
+      "restricted_bottom_price": 140.39,
+      "specs": {
+        "cooler_type": "AIO",
+        "radiator_mm": 360,
+        "max_tdp_w": 300,
+        "tdp_w": 15
+      }
+    },
+    {
+      "sku": "WS-COOL-014",
+      "category": "cooler",
+      "name": "Lian Li Galahad II LCD",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 224.99,
+      "restricted_cogs": 137.24,
+      "restricted_bottom_price": 175.49,
+      "specs": {
+        "cooler_type": "AIO",
+        "radiator_mm": 360,
+        "max_tdp_w": 300,
+        "tdp_w": 15
+      }
+    },
+    {
+      "sku": "WS-COOL-015",
+      "category": "cooler",
+      "name": "Asus ROG STRIX LC III ARGB LCD",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 299.99,
+      "restricted_cogs": 179.99,
+      "restricted_bottom_price": 233.99,
+      "specs": {
+        "cooler_type": "AIO",
+        "radiator_mm": 360,
+        "max_tdp_w": 300,
+        "tdp_w": 15
+      }
+    },
+    {
+      "sku": "WS-COOL-016",
+      "category": "cooler",
+      "name": "Thermalright Peerless Assassin 90 SE",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 23.39,
+      "restricted_cogs": 14.03,
+      "restricted_bottom_price": 18.24,
+      "specs": {
+        "cooler_type": "Air",
+        "radiator_mm": 0,
+        "max_tdp_w": 135,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-COOL-017",
+      "category": "cooler",
+      "name": "ARCTIC Freezer 7 X",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 25.99,
+      "restricted_cogs": 15.2,
+      "restricted_bottom_price": 20.27,
+      "specs": {
+        "cooler_type": "Air",
+        "radiator_mm": 0,
+        "max_tdp_w": 135,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-COOL-018",
+      "category": "cooler",
+      "name": "Jonsbo CR-1000 EVO ARGB Black",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 29.5,
+      "restricted_cogs": 17.4,
+      "restricted_bottom_price": 23.01,
+      "specs": {
+        "cooler_type": "Air",
+        "radiator_mm": 0,
+        "max_tdp_w": 135,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-COOL-019",
+      "category": "cooler",
+      "name": "SilenX EFZ-92HA3",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 32.11,
+      "restricted_cogs": 19.59,
+      "restricted_bottom_price": 25.05,
+      "specs": {
+        "cooler_type": "Air",
+        "radiator_mm": 0,
+        "max_tdp_w": 135,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-COOL-020",
+      "category": "cooler",
+      "name": "Thermaltake TOUGHAIR 110",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 34.99,
+      "restricted_cogs": 21.52,
+      "restricted_bottom_price": 27.29,
+      "specs": {
+        "cooler_type": "Air",
+        "radiator_mm": 0,
+        "max_tdp_w": 135,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-COOL-021",
+      "category": "cooler",
+      "name": "Thermalright Phantom Spirit 120 SE ARGB",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 37.9,
+      "restricted_cogs": 23.12,
+      "restricted_bottom_price": 29.56,
+      "specs": {
+        "cooler_type": "Air",
+        "radiator_mm": 0,
+        "max_tdp_w": 135,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-COOL-022",
+      "category": "cooler",
+      "name": "Scythe SHURIKEN 3",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 39.99,
+      "restricted_cogs": 23.19,
+      "restricted_bottom_price": 31.19,
+      "specs": {
+        "cooler_type": "Air",
+        "radiator_mm": 0,
+        "max_tdp_w": 135,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-COOL-023",
+      "category": "cooler",
+      "name": "GAMDIAS BOREAS P1-720",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 44.99,
+      "restricted_cogs": 26.99,
+      "restricted_bottom_price": 35.09,
+      "specs": {
+        "cooler_type": "Air",
+        "radiator_mm": 0,
+        "max_tdp_w": 135,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-COOL-024",
+      "category": "cooler",
+      "name": "Thermalright Frost Commander 140",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 48.9,
+      "restricted_cogs": 29.1,
+      "restricted_bottom_price": 38.14,
+      "specs": {
+        "cooler_type": "Air",
+        "radiator_mm": 0,
+        "max_tdp_w": 135,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-COOL-025",
+      "category": "cooler",
+      "name": "RAIJINTEK THEMIS Evo",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 51.97,
+      "restricted_cogs": 30.66,
+      "restricted_bottom_price": 40.54,
+      "specs": {
+        "cooler_type": "Air",
+        "radiator_mm": 0,
+        "max_tdp_w": 135,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-COOL-026",
+      "category": "cooler",
+      "name": "Cooler Master DK9-7E52A-0L-GP",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 59.99,
+      "restricted_cogs": 35.99,
+      "restricted_bottom_price": 46.79,
+      "specs": {
+        "cooler_type": "Air",
+        "radiator_mm": 0,
+        "max_tdp_w": 200,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-COOL-027",
+      "category": "cooler",
+      "name": "Cooler Master Hyper 212 EVO V2",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 69.98,
+      "restricted_cogs": 40.94,
+      "restricted_bottom_price": 54.58,
+      "specs": {
+        "cooler_type": "Air",
+        "radiator_mm": 0,
+        "max_tdp_w": 200,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-COOL-028",
+      "category": "cooler",
+      "name": "Noctua NH-L12Sx77",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 79.95,
+      "restricted_cogs": 49.57,
+      "restricted_bottom_price": 62.36,
+      "specs": {
+        "cooler_type": "Air",
+        "radiator_mm": 0,
+        "max_tdp_w": 200,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-COOL-029",
+      "category": "cooler",
+      "name": "Noctua NH-U12S TR4-SP3",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 99.95,
+      "restricted_cogs": 58.97,
+      "restricted_bottom_price": 77.96,
+      "specs": {
+        "cooler_type": "Air",
+        "radiator_mm": 0,
+        "max_tdp_w": 200,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-COOL-030",
+      "category": "cooler",
+      "name": "Cooler Master MasterAir MA610P ARGB",
+      "required": true,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 124.9,
+      "restricted_cogs": 75.56,
+      "restricted_bottom_price": 97.42,
+      "specs": {
+        "cooler_type": "Air",
+        "radiator_mm": 0,
+        "max_tdp_w": 200,
+        "tdp_w": 5
+      }
+    },
+    {
+      "sku": "WS-SSD-001",
+      "category": "storage",
+      "name": "PNY CS2130 500GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 44.98,
+      "restricted_cogs": 30.14,
+      "restricted_bottom_price": 35.08,
+      "specs": {
+        "capacity_gb": 500,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-002",
+      "category": "storage",
+      "name": "KIOXIA EXCERIA 500GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 79.5,
+      "restricted_cogs": 54.86,
+      "restricted_bottom_price": 62.01,
+      "specs": {
+        "capacity_gb": 500,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-003",
+      "category": "storage",
+      "name": "VisionTek DLX3 512GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 61.99,
+      "restricted_cogs": 44.01,
+      "restricted_bottom_price": 48.97,
+      "specs": {
+        "capacity_gb": 512,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-004",
+      "category": "storage",
+      "name": "Intel 600p 512GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 104.0,
+      "restricted_cogs": 73.84,
+      "restricted_bottom_price": 82.16,
+      "specs": {
+        "capacity_gb": 512,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-005",
+      "category": "storage",
+      "name": "Corsair MP510 960GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 173.55,
+      "restricted_cogs": 118.01,
+      "restricted_bottom_price": 135.37,
+      "specs": {
+        "capacity_gb": 960,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-006",
+      "category": "storage",
+      "name": "Patriot P400 Lite 1000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 54.99,
+      "restricted_cogs": 37.67,
+      "restricted_bottom_price": 42.89,
+      "specs": {
+        "capacity_gb": 1000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-007",
+      "category": "storage",
+      "name": "TEAMGROUP T-FORCE G50 1000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 57.99,
+      "restricted_cogs": 40.3,
+      "restricted_bottom_price": 45.23,
+      "specs": {
+        "capacity_gb": 1000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-008",
+      "category": "storage",
+      "name": "Lexar NQ780 1000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 61.49,
+      "restricted_cogs": 41.2,
+      "restricted_bottom_price": 47.96,
+      "specs": {
+        "capacity_gb": 1000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-009",
+      "category": "storage",
+      "name": "Kingston NV2 1000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 65.77,
+      "restricted_cogs": 44.39,
+      "restricted_bottom_price": 51.3,
+      "specs": {
+        "capacity_gb": 1000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-010",
+      "category": "storage",
+      "name": "XOC SP900 1000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 71.0,
+      "restricted_cogs": 48.64,
+      "restricted_bottom_price": 55.38,
+      "specs": {
+        "capacity_gb": 1000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-011",
+      "category": "storage",
+      "name": "ADATA LEGEND 860 1000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 77.49,
+      "restricted_cogs": 53.86,
+      "restricted_bottom_price": 60.44,
+      "specs": {
+        "capacity_gb": 1000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-012",
+      "category": "storage",
+      "name": "Lexar Professional NM800PRO w/Heatsink 1000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 82.99,
+      "restricted_cogs": 56.02,
+      "restricted_bottom_price": 64.73,
+      "specs": {
+        "capacity_gb": 1000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-013",
+      "category": "storage",
+      "name": "Gigabyte AORUS Gen4 7300 1000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 91.99,
+      "restricted_cogs": 64.39,
+      "restricted_bottom_price": 71.75,
+      "specs": {
+        "capacity_gb": 1000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-014",
+      "category": "storage",
+      "name": "Western Digital Red SN700 1000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 100.0,
+      "restricted_cogs": 67.0,
+      "restricted_bottom_price": 78.0,
+      "specs": {
+        "capacity_gb": 1000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-015",
+      "category": "storage",
+      "name": "GameStop 23VG-GSPL-GameStop NVMe SSD-Heatsink-1TB 1000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 109.99,
+      "restricted_cogs": 78.09,
+      "restricted_bottom_price": 86.89,
+      "specs": {
+        "capacity_gb": 1000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-016",
+      "category": "storage",
+      "name": "Sabrent Rocket Q 1000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 124.99,
+      "restricted_cogs": 87.49,
+      "restricted_bottom_price": 97.49,
+      "specs": {
+        "capacity_gb": 1000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-017",
+      "category": "storage",
+      "name": "Seagate BarraCuda 510 1000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 139.99,
+      "restricted_cogs": 99.39,
+      "restricted_bottom_price": 110.59,
+      "specs": {
+        "capacity_gb": 1000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-018",
+      "category": "storage",
+      "name": "Samsung 980 Pro w/Heatsink 1000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 150.99,
+      "restricted_cogs": 103.43,
+      "restricted_bottom_price": 117.77,
+      "specs": {
+        "capacity_gb": 1000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-019",
+      "category": "storage",
+      "name": "Fantom Drives VENOM8 PS5 1000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 199.95,
+      "restricted_cogs": 133.97,
+      "restricted_bottom_price": 155.96,
+      "specs": {
+        "capacity_gb": 1000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-020",
+      "category": "storage",
+      "name": "GOODRAM PX700 1024GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 107.33,
+      "restricted_cogs": 76.2,
+      "restricted_bottom_price": 84.79,
+      "specs": {
+        "capacity_gb": 1024,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-021",
+      "category": "storage",
+      "name": "Mushkin Helix-L 2000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 100.98,
+      "restricted_cogs": 70.69,
+      "restricted_bottom_price": 78.76,
+      "specs": {
+        "capacity_gb": 2000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-022",
+      "category": "storage",
+      "name": "Orico D10 2000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 119.99,
+      "restricted_cogs": 85.19,
+      "restricted_bottom_price": 94.79,
+      "specs": {
+        "capacity_gb": 2000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-023",
+      "category": "storage",
+      "name": "Crucial T500 2000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 124.99,
+      "restricted_cogs": 88.74,
+      "restricted_bottom_price": 98.74,
+      "specs": {
+        "capacity_gb": 2000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-024",
+      "category": "storage",
+      "name": "Samsung 990 EVO Plus 2000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 129.99,
+      "restricted_cogs": 90.34,
+      "restricted_bottom_price": 101.39,
+      "specs": {
+        "capacity_gb": 2000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-025",
+      "category": "storage",
+      "name": "Lexar NQ790 2000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 146.79,
+      "restricted_cogs": 101.29,
+      "restricted_bottom_price": 114.5,
+      "specs": {
+        "capacity_gb": 2000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-026",
+      "category": "storage",
+      "name": "Netac NV7000-t 2000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 162.99,
+      "restricted_cogs": 114.91,
+      "restricted_bottom_price": 127.95,
+      "specs": {
+        "capacity_gb": 2000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-027",
+      "category": "storage",
+      "name": "OWC Aura Pro IV 2000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 179.99,
+      "restricted_cogs": 123.29,
+      "restricted_bottom_price": 140.39,
+      "specs": {
+        "capacity_gb": 2000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-028",
+      "category": "storage",
+      "name": "HP FX900 Pro 2000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 203.94,
+      "restricted_cogs": 142.76,
+      "restricted_bottom_price": 159.07,
+      "specs": {
+        "capacity_gb": 2000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-029",
+      "category": "storage",
+      "name": "Western Digital Black SN850 w/Heatsink 2000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 233.99,
+      "restricted_cogs": 159.11,
+      "restricted_bottom_price": 182.51,
+      "specs": {
+        "capacity_gb": 2000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-030",
+      "category": "storage",
+      "name": "Gigabyte AORUS Gen5 14000 2000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 360.54,
+      "restricted_cogs": 246.97,
+      "restricted_bottom_price": 281.22,
+      "specs": {
+        "capacity_gb": 2000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-031",
+      "category": "storage",
+      "name": "Kingston KC3000 2048GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 161.9,
+      "restricted_cogs": 108.47,
+      "restricted_bottom_price": 126.28,
+      "specs": {
+        "capacity_gb": 2048,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-032",
+      "category": "storage",
+      "name": "Crucial T700 W/Heatsink 4000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 379.95,
+      "restricted_cogs": 262.17,
+      "restricted_bottom_price": 296.36,
+      "specs": {
+        "capacity_gb": 4000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-033",
+      "category": "storage",
+      "name": "GOODRAM IRDM PRO SLIM 4000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 490.66,
+      "restricted_cogs": 338.56,
+      "restricted_bottom_price": 382.71,
+      "specs": {
+        "capacity_gb": 4000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-034",
+      "category": "storage",
+      "name": "Lexar PLAY 8000GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 756.65,
+      "restricted_cogs": 533.44,
+      "restricted_bottom_price": 593.97,
+      "specs": {
+        "capacity_gb": 8000,
+        "form_factor": "M.2-2280",
+        "storage_kind": "NVMe",
+        "tdp_w": 8
+      }
+    },
+    {
+      "sku": "WS-SSD-035",
+      "category": "storage",
+      "name": "Intel 545s 512GB",
+      "required": true,
+      "max_qty_per_system": 4,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 185.9,
+      "restricted_cogs": 128.27,
+      "restricted_bottom_price": 145.0,
+      "specs": {
+        "capacity_gb": 512,
+        "form_factor": "M.2-2280",
+        "storage_kind": "SATA_SSD",
+        "tdp_w": 10
+      }
+    },
+    {
+      "sku": "WS-SVC-001",
+      "category": "warranty",
+      "name": "1-Year Standard Depot Warranty (Included)",
+      "required": false,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 0.0,
+      "restricted_cogs": 0.0,
+      "restricted_bottom_price": 0.0,
+      "specs": {
+        "coverage_years": 1,
+        "tier": "standard",
+        "included_zero_cost": true
+      }
+    },
+    {
+      "sku": "WS-SVC-002",
+      "category": "warranty",
+      "name": "2-Year EU Mandatory Statutory Compliance Warranty",
+      "required": false,
+      "max_qty_per_system": 1,
+      "regions": [
+        "EU"
+      ],
+      "list_price": 180.0,
+      "restricted_cogs": 70.2,
+      "restricted_bottom_price": 140.4,
+      "specs": {
+        "coverage_years": 2,
+        "tier": "eu_statutory",
+        "included_zero_cost": false
+      }
+    },
+    {
+      "sku": "WS-SVC-003",
+      "category": "warranty",
+      "name": "3-Year Next-Business-Day Onsite Enterprise SLA",
+      "required": false,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 420.0,
+      "restricted_cogs": 153.3,
+      "restricted_bottom_price": 327.6,
+      "specs": {
+        "coverage_years": 3,
+        "tier": "enterprise_nbd",
+        "included_zero_cost": false
+      }
+    },
+    {
+      "sku": "WS-SVC-004",
+      "category": "warranty",
+      "name": "5-Year Mission-Critical 4-Hour Onsite SLA",
+      "required": false,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 890.0,
+      "restricted_cogs": 347.1,
+      "restricted_bottom_price": 694.2,
+      "specs": {
+        "coverage_years": 5,
+        "tier": "mission_critical",
+        "included_zero_cost": false
+      }
+    },
+    {
+      "sku": "WS-SVC-005",
+      "category": "warranty",
+      "name": "Enterprise On-Site Rack & Burn-In Commissioning",
+      "required": false,
+      "max_qty_per_system": 1,
+      "regions": [
+        "US",
+        "EU",
+        "APAC"
+      ],
+      "list_price": 350.0,
+      "restricted_cogs": 127.75,
+      "restricted_bottom_price": 273.0,
+      "specs": {
+        "coverage_years": 1,
+        "tier": "commissioning",
+        "included_zero_cost": false
+      }
+    }
+  ]
+}

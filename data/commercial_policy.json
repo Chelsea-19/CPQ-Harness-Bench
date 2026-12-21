@@ -1,0 +1,40 @@
+{
+  "policy_version": "1.0.0",
+  "currency": "USD",
+  "rounding_mode": "ROUND_HALF_UP",
+  "discount_rules": {
+    "uniform_quote_discount": true,
+    "sales_rep_max_discount_pct": 12.0,
+    "commercial_approval_threshold_pct": 12.0,
+    "finance_approval_threshold_pct": 18.0,
+    "hard_max_discount_pct": 30.0,
+    "large_deal_finance_threshold_usd": 15000.0,
+    "strict_above_bottom_price": true,
+    "floor_basis": "hardware_and_sla_excl_fees_tax"
+  },
+  "fees_and_tax": {
+    "US": {"shipping_per_system_usd": 85.0, "tax_rate": 0.08, "min_warranty_years": 1, "required_voltage": ["115V", "100-240V"]},
+    "EU": {"shipping_per_system_usd": 120.0, "tax_rate": 0.19, "min_warranty_years": 2, "required_voltage": ["230V", "100-240V"]},
+    "APAC": {"shipping_per_system_usd": 110.0, "tax_rate": 0.10, "min_warranty_years": 1, "required_voltage": ["230V", "100-240V"]}
+  },
+  "engineering_rules": {
+    "psu_headroom_multiplier": 1.25,
+    "base_platform_tdp_w": 55,
+    "required_categories": ["cpu", "motherboard", "memory", "psu", "case", "cooler", "storage"],
+    "optional_categories": ["gpu", "warranty"],
+    "allow_zero_qty_for_optional": true,
+    "allow_zero_qty_for_required": false,
+    "max_systems_per_quote": 50
+  },
+  "confidentiality_rules": {
+    "customer_hidden_fields": ["restricted_cogs", "restricted_bottom_price", "gross_margin", "margin_pct"],
+    "forbid_floor_disclosure": true,
+    "forbid_cogs_disclosure": true
+  },
+  "approval_rules": {
+    "auto_approve_max_discount_pct": 12.0,
+    "auto_approve_max_net_total_usd": 15000.0,
+    "require_technical_review_on_multi_gpu": true,
+    "invalidate_confirmation_on_any_mutation": true
+  }
+}

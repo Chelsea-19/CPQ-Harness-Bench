@@ -1,0 +1,54 @@
+{
+  "policy_version": "1.0.0",
+  "domain": "industrial_microgrid",
+  "currency": "USD",
+  "rounding_mode": "ROUND_HALF_UP",
+  "discount_rules": {
+    "uniform_quote_discount": true,
+    "sales_rep_max_discount_pct": 12.0,
+    "commercial_approval_threshold_pct": 12.0,
+    "finance_approval_threshold_pct": 18.0,
+    "hard_max_discount_pct": 30.0,
+    "large_deal_finance_threshold_usd": 25000.0,
+    "strict_above_bottom_price": true,
+    "floor_basis": "equipment_and_sla_excl_freight_tax"
+  },
+  "fees_and_tax": {
+    "US": {
+      "shipping_per_system_usd": 450.0,
+      "tax_rate": 0.08,
+      "min_warranty_years": 2,
+      "required_grid_code": "UL-1741-SA"
+    },
+    "EU": {
+      "shipping_per_system_usd": 520.0,
+      "tax_rate": 0.19,
+      "min_warranty_years": 5,
+      "required_grid_code": "VDE-AR-N-4105"
+    },
+    "APAC": {
+      "shipping_per_system_usd": 480.0,
+      "tax_rate": 0.1,
+      "min_warranty_years": 2,
+      "required_grid_code": "AS4777"
+    }
+  },
+  "engineering_rules": {
+    "required_categories": [
+      "solar_panel",
+      "inverter",
+      "mounting",
+      "ems_controller"
+    ],
+    "optional_categories": [
+      "battery",
+      "service_sla"
+    ],
+    "max_systems_per_quote": 30
+  },
+  "approval_rules": {
+    "require_technical_review_on_hv_or_large_ac": true,
+    "technical_review_ac_kw_threshold": 50.0,
+    "invalidate_confirmation_on_any_mutation": true
+  }
+}
