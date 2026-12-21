@@ -6,7 +6,6 @@ import math
 import random
 from typing import Any
 
-from eval.stats import exact_mcnemar_test, wilson_ci
 
 
 def holm_bonferroni(p_values: list[float]) -> list[float]:
