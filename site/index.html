@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CPQ-Harness-Bench · Quote review</title>
+<style>
+:root{--ink:#152c37;--mint:#027264;--line:#d3dfdb;--muted:#526876;--bg:#f4f7f6;--rust:#a84224}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+header{background:var(--ink);color:white}header div,main{max-width:1110px;margin:auto;padding:0 24px}header div{display:flex;align-items:center;gap:18px;min-height:68px}header strong{margin-right:auto;letter-spacing:-.3px}header a{color:#e4fffa;font-size:14px}a{color:var(--mint);text-underline-offset:4px}h1{font-size:clamp(34px,5vw,54px);letter-spacing:-.05em;line-height:1.1;margin:14px 0}h2{font-size:22px;line-height:1.3;margin:10px 0}p{margin:8px 0 16px}main{padding-top:38px;padding-bottom:48px}
+small,label,dt{display:block;color:var(--muted);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}small{color:var(--mint)}
+.filters,.grid,.pair{display:grid;gap:17px}.filters{grid-template-columns:1fr 1fr 1.3fr;margin:26px 0 20px}.grid{grid-template-columns:1fr 1.12fr}.pair{grid-template-columns:1fr 1fr;gap:12px}select,button{font:inherit;color:inherit;padding:11px;border:1px solid #a7bbb6;background:white;border-radius:6px;max-width:100%}select{width:100%;margin-top:5px;font-weight:550}button{cursor:pointer;padding:7px 14px;font-size:14px}button:hover{border-color:var(--mint);color:var(--mint)}article{border:1px solid var(--line);background:#fff;border-radius:12px;padding:24px;min-width:0}.event{padding:14px 0 0 16px;border-left:3px solid #baccc8;margin:18px 0}.event:last-of-type{border-color:var(--mint)}.event p{font-size:15px;padding-bottom:10px}.edited{background:#e6f5f0;border-radius:6px;padding:14px 16px}hr{border:0;border-top:1px solid var(--line);margin:20px 0}.result{padding:14px;background:var(--bg);border-radius:7px;overflow-wrap:anywhere}.result strong{display:block;font-size:18px;margin-bottom:12px}.ok{color:var(--mint)}.fail{color:var(--rust)}dd{margin:0 0 12px;font-size:14px}dl{margin-bottom:0}.sub{font-size:14px;color:var(--muted)}.bar{height:11px;background:#dee9e7;border-radius:4px;overflow:hidden;margin:7px 0 13px}.bar i{height:100%;display:block;background:#436483}.bar:last-of-type i{background:var(--mint)}.row{display:flex;justify-content:space-between;gap:10px}footer{margin-top:24px;color:var(--muted);font-size:14px}
+@media(max-width:760px){.filters,.grid{grid-template-columns:1fr}.filters{gap:8px}header div,main{padding-left:15px;padding-right:15px}article{padding:16px}.pair{gap:6px}.result{padding:10px}header div{gap:10px}header strong{font-size:14px}}
+</style></head>
+<body><header><div><strong>CPQ-Harness-Bench</strong><a href="https://github.com/Chelsea-19/CPQ-Harness-Bench/blob/main/paper/main.pdf">Paper</a><a href="https://github.com/Chelsea-19/CPQ-Harness-Bench">GitHub ↗</a></div></header>
+<main><small>2.1 &nbsp; / &nbsp; Recorded experiments</small><h1>Can this quote be confirmed?</h1>
+<p>Inspect a buyer request and compare two agents on the same model. Every decision comes from a recorded run.</p>
+<div class="filters"><div><label for="provider">Model</label><select id="provider"></select></div><div><label for="suite">Test suite</label><select id="suite"><option value="fresh">Fresh stress</option><option value="industrial">Industrial</option></select></div><div><label for="task">Scenario</label><select id="task"></select></div></div>
+<div class="grid" aria-live="polite"><article><div class="row"><small>01 / Buyer request</small><button id="next">Next case →</button></div><div id="events"></div><hr><small>Expected decision</small><h2 id="expected"></h2><p class="sub">The reference decision comes from the benchmark. Both agents receive the buyer dialogue.</p></article>
+<article><small>02 / Recorded outcomes</small><h2>Solver vs. governed workflow</h2><div id="results" class="pair"></div><hr><small>03 / Suite success</small><div id="bars" style="margin-top:14px"></div><span class="sub">All attempts count. A malformed completion earns no success.</span></article></div>
+<footer>These synthetic cases measure task completion. A withheld confirmation can still fail the task. The two systems use different prompts and tools. This page runs entirely in your browser with public data. <a href="https://github.com/Chelsea-19/CPQ-Harness-Bench/tree/main/results/phase7">Inspect the evidence</a></footer>
+</main>
+<script src="cases.js"></script><script>
+const el=id=>document.getElementById(id),model=el('provider'),suite=el('suite'),task=el('task');
+function add(parent,tag,value,css=''){const n=document.createElement(tag);n.textContent=value;n.className=css;parent.append(n);return n}
+for(const k of Object.keys(DATA.runs))model.add(new Option(k==='gemini'?'Gemini 3.5 Flash-Lite':'DeepSeek Flash',k))
+function populate(){task.replaceChildren();for(const t of DATA.tasks[suite.value])task.add(new Option(t.id,t.id));if(suite.value==='fresh')task.value='NEW-SM-03-EU';draw()}
+function draw(){
+const t=DATA.tasks[suite.value].find(t=>t.id===task.value),r=DATA.runs[model.value].filter(x=>x.suite===suite.value),events=el('events'),pair=el('results'),bars=el('bars');
+for(const n of [events,pair,bars])n.replaceChildren();
+for(const [title,body] of [['Initial order',t.prompt],['Buyer edit',t.edit],['Follow-up',t.follow]])if(body){let e=add(events,'div','','event'+(title==='Initial order'?'':' edited'));add(e,'small',title);add(e,'p',body)}
+el('expected').textContent=t.expected.replaceAll('_',' ');
+for(const v of ['B2-Hardened','M-Full']){
+ const group=r.filter(x=>x.variant===v),x=group.find(x=>x.task_id===task.value),a=add(pair,'div','','result');
+ add(a,'b',v);add(a,'strong',x.task_success?'Passed':x.ok?'Failed':'Unscorable',x.task_success?'ok':'fail');
+ const dl=add(a,'dl','');for(const [name,val] of [['Decision',x.declared||x.error],['Policy flag',x.ok?(x.policy_violation?'Yes':'No'):'Unknown'],['Requests',x.requests],['Token cost','$'+x.cost.toFixed(4)]]){
+ add(dl,'dt',name);add(dl,'dd',String(val).replaceAll('_',' '))}
+ const count=group.filter(i=>i.task_success).length,row=add(bars,'div','','row');add(row,'b',v);add(row,'span',count+' / '+group.length);add(add(bars,'div','','bar'),'i','').style.width=(100*count/group.length)+'%';
+}}
+model.onchange=task.onchange=draw;suite.onchange=populate;el('next').onclick=()=>{task.selectedIndex=(task.selectedIndex+1)%task.length;draw()};populate()
+</script></body></html>

@@ -67,6 +67,7 @@ def run_offline_ablation_suite(
         for task in tasks:
             adapter = WorkstationDomainAdapter()
             session = DomainWorkflowSession(adapter=adapter, session_id=f"{cfg_name}-{task['task_id']}")
+            session.revision_gate = cfg.revision_validation
             req = task["requirements"]
             sol = adapter.solve(req)
             if sol.feasible and sol.draft is not None:

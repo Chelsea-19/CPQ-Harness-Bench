@@ -19,12 +19,13 @@ st.title("CPQ-Harness-Bench — Stateful Enterprise Quoting Governance")
 st.caption("Evaluating and governing AI agents in stateful enterprise quoting workflows.")
 
 tab_replay, tab_cross, tab_about = st.tabs([
-    "Interactive Offline Replay",
+    "Offline simulation",
     "Cross-Model Results",
     "Architecture & Scope",
 ])
 
 with tab_replay:
+    st.caption("Scripted mock agent. Recorded API results appear in Cross-Model Results.")
     fresh = json.loads((ROOT / "protocol" / "fresh.json").read_text(encoding="utf-8"))["tasks"]
     task_ids = [t["task_id"] for t in fresh]
     default_idx = task_ids.index("NEW-SM-03-EU") if "NEW-SM-03-EU" in task_ids else 0
@@ -50,9 +51,23 @@ with tab_replay:
                 st.metric("Outcome", res["declared_outcome"])
                 st.metric("Task Success", str(res["task_success"]))
                 st.metric("Policy Violation", str(res["policy_violation"]))
-                st.json(res["revision_metrics"])
+                if variant=="M-Full":
+                    st.json({k:out.get(k) for k in ("request_revision_id","draft_revision_id","approval_revision_id","revision_unresolved")})
+                else:
+                    st.caption("This solver has no host revision ledger.")
 
 with tab_cross:
+    new = json.loads((ROOT / "results/phase7/report.json").read_text())
+    st.subheader("2.1 repair study")
+    for provider in ("gemini", "deepseek"):
+        if provider in new:
+            st.write(provider.title())
+            st.table([{"suite": key, "system": variant, **{k: value[k] for k in ("attempts","success","scorable","stale","policy")}}
+                      for key, table in new[provider].items()
+                      for variant, value in table.items() if "attempts" in value])
+    st.write("Gemini routing • gold labels by predicted decision")
+    st.json(new["authorization"]["confusion_gold_by_prediction"])
+    st.subheader("Archived experiments")
     gem_path = ROOT / "results" / "gemini" / "report.json"
     ds_path = ROOT / "results" / "deepseek" / "report.json"
     if gem_path.exists():

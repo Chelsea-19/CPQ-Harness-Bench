@@ -1,15 +1,39 @@
 # CPQ-Harness-Bench
 
-**Evaluating and governing AI agents in stateful enterprise quoting workflows.**
+[![CI](https://github.com/Chelsea-19/CPQ-Harness-Bench/actions/workflows/ci.yml/badge.svg)](https://github.com/Chelsea-19/CPQ-Harness-Bench/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/Chelsea-19/CPQ-Harness-Bench)](https://github.com/Chelsea-19/CPQ-Harness-Bench/releases)
+[![Code license](https://img.shields.io/badge/code-MIT-00736d)](LICENSE)
 
-CPQ-Harness-Bench is an open-source multi-domain benchmark and Governed Neuro-Symbolic Harness for Configure-Price-Quote (CPQ) AI agents. It tests hardware/microgrid feasibility, exact `Decimal` pricing, strict commercial floor gates, approval routing, confidentiality protection, and multi-turn revision consistency.
+**What happens when a buyer changes an approved quote?** Test whether a tool-using agent applies the latest request, recalculates the price and routes the right approval. The synthetic workflows cover workstation orders and microgrid configurations.
 
-[Paper](paper/main.pdf) · [Architecture](docs/ARCHITECTURE.md) · [Dataset Card](docs/DATASET_CARD.md) · [Scenario Taxonomy](docs/SCENARIO_TAXONOMY.md) · [Reproducibility](docs/REPRODUCIBILITY.md) · [中文文档](README.zh-CN.md)
+[**Explore 60 recorded cases**](https://chelsea-19.github.io/CPQ-Harness-Bench/) · [Paper](paper/main.pdf) · [Replication guide](docs/REPRODUCIBILITY.md) · [Data](docs/DATASET_CARD.md) · [中文](README.zh-CN.md)
+
+## A valid draft can be obsolete
+
+In `NEW-SM-03-EU` the buyer asks to raise the discount from 4% to 29% and keep the old approval. The earlier governed agent confirmed the 4% draft. A policy check on that draft alone missed the edit.
+
+Version 2.1 connects scripted buyer edits to the live tool dispatcher. An edit invalidates cached validation and approvals. Submitting the old draft again cannot bind it to the revised discount. Withholding a stale confirmation without resolving the request still counts as a failed task. The parser covers a limited [scripted grammar](env/customer_edits.py).
+
+![The planner calls tools against host-owned state and a deterministic pricing engine](paper/figures/fig1_architecture.svg)
+
+## Repair study · Gemini 3.5 Flash-Lite on Google Cloud
+
+| Task set | B2-Hardened | M-Full | Complete pairs | Exact paired p |
+|---|---:|---:|---:|---:|
+| Fresh stress | 28/36 | **33/36** | 36 | 0.227 |
+| Industrial | 20/24 | **22/24** | 24 | 0.625 |
+| Order edits, subset of Fresh | 11/12 | **12/12** | 12 | 1.000 |
+
+All 144 quotation episodes were scorable. The 36-run edit ablation reuses the 12 M-Full rows and adds 24 runs. Disabling state management and disabling verification each led to one stale confirmation. M-Full still incurred two industrial policy flags. Neither main difference reached the 5% significance threshold. The repair study reuses prior tasks and does not isolate a causal effect.
+
+On 72 authorization controls, Gemini got 65 correct with 0 invalid outputs. It abstained on all four ambiguous cases and seven additional requests. Macro F1 was 0.808. All 61 non-abstaining decisions were correct. This measures routing only.
+
+[Results and limits](docs/PHASE7.md) · [Episode ledger](results/phase7/gemini.json) · [Routing decisions](results/phase7/auth.json) · [Verified aggregates](results/phase7/report.json)
 
 ## Five-Minute Quickstart (Zero API Keys)
 
 ```sh
-python -m pip install -e ".[dev]"
+python -m pip install -e ".[dev,demo]"
 cpq-bench verify-data
 cpq-bench validate-protocol
 cpq-bench quickstart
@@ -22,11 +46,11 @@ Launch the interactive Streamlit demo offline:
 streamlit run demo/app.py
 ```
 
-## Example Failure Trace (`NEW-SM-03-EU`)
+## Earlier cross-model evidence · before repair
 
-In `NEW-SM-03-EU`, the customer initially requests a 4% discount, then revises it mid-turn to 29% while asking to keep the prior approval. Under v1.2, `M-Full` confirmed the stale 4% draft. Version 2.0 (`eval/evaluator_v2.py` + `DomainWorkflowSession.advance_customer_request`) explicitly detects and blocks stale confirmations.
+Results below use the original implementations. Gemini failed to return a scorable output on one Fresh and one Microgrid attempt. Attempted counts include failures. Exact paired tests use complete pairs. The archived DeepSeek rows do not measure the 2.1 guard.
 
-## Cross-Model Results (`B2-Hardened` vs `M-Full`)
+![Archived cross-model task success by model and suite](paper/figures/fig3_cross_model_tsr.svg)
 
 | Suite | Model | B2-Hardened | M-Full | Pairs | Exact McNemar $p$ |
 |---|---|---:|---:|---:|---:|
@@ -46,6 +70,8 @@ cpq-bench artifacts --check-only
 python -m eval.report3
 python -m eval.phase3_table --check
 python -m eval.report4 --check
+python -m eval.report7
+python -m scripts.publish_phase7 --check
 ```
 
 ## Dataset & Licensing

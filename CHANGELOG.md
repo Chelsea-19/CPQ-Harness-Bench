@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.1.0 · 2026-12-21
+
+- Bind buyer revisions to live tools and invalidate approval evidence on edits.
+- Repair LF data verification and preserve older protocol sources.
+- Add a global Gemini rerun, three-class routing metrics and recorded case explorer.
+- Test Windows and Linux, including offline Streamlit interactions.
+
 ## v2.0.0 (2026-12-21)
 - **Phase 4 Cross-Model Replication**: Added `agents/deepseek.py`, `eval/budget_manager.py`, `eval/phase4.py`, `eval/report4.py`, and DeepSeek Flash (`DeepSeek-V4.1-Flash-1214`, non-thinking) replication across Fresh Stress, Original Stress, Repeatability, and Workstation/Microgrid domains.
 - **Phase 5 Benchmark Enhancements**:

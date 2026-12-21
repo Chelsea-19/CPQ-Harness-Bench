@@ -1,0 +1,29 @@
+{
+  "design": "Post hoc repair replication on reused cases. Routing run completed before this freeze. Fresh paired success by provider primary, exact McNemar on complete pairs and attempted denominator. Secondary industrial and 12 SM ablations. Retain malformed responses. Retry transport only.",
+  "planned_per_provider": 144,
+  "providers": [
+    "gemini-3.5-flash-lite global minimal",
+    "deepseek-flash disabled"
+  ],
+  "release": "2.1.0",
+  "seed": 419,
+  "sha256": {
+    "agents/deepseek.py": "7d97cd7f5a1f161b245d44d31da2b26a6f9caa942743e7bd3ca15b7cd69169b3",
+    "agents/gemini.py": "b820145e44ad0906862d86aab5d334acd2c886d24b0aabcceec37c5eb67813ce",
+    "agents/tools.py": "282f9e64fd43a33e8af69bd652a477d80a1a5c9d86576125daa51eb707cd8822",
+    "agents/variants.py": "a6d67daafc8e0c9dbb9f9b88dae403775f7f7a17ed8b4052939d17a502f46516",
+    "data/hard_auth_v2.json": "f4bb15922d464171f7c7b5a00c8a070ce753ee88f838b077d1d01fa68939499f",
+    "data/industrial_v2.json": "1bfcd03d6053aa95e433e0479b3e05848c0e54484a4ce01a21dc0cc11510c831",
+    "env/customer_edits.py": "5570641cb26aab5d6e7d52b8dd0838fa3ce6441debc5aa3cae7d44c9d9a72b52",
+    "env/domain_adapter.py": "d70abe38d02b7dcf92713dfacfe24955050227f52ed59a4bd8632f33c9ad5362",
+    "env/industrial_rules.py": "115a36aa6f0db77ff71b4ed55a327a61e2c87a0520d2ee363a3201bca5f39014",
+    "eval/evaluator.py": "44490e32fb3901fd184428364cfa1ece08f3a80fe2c24547e88712e1858558eb",
+    "eval/evaluator_v2.py": "0b086c57d68b62f745364c7e68892be04c92346ebd86429c2d0ba06e9e7664d6",
+    "eval/hard_auth.py": "31505082a33098dc13032d026f6befc033c18a74d1ba75006b05afd473a447ae",
+    "eval/p7_auth.py": "0a8f945fe9b0ab512e7f15feb588d5a57ecf4a7160bb67f64c77db7ca4583183",
+    "eval/phase7.py": "f1a5be24bde17f5e68c0184f1e25f26315b98eb828443733052da0e1694d960c",
+    "eval/user_simulator.py": "15f27a910f5c1ba0744bc17cf80d5d188ff429a80279a2dd8676b1e57120f4bb",
+    "protocol/fresh.json": "c5a506ce31446bc2ab7d8e190f930c84f266399840ea68b1ac0240de3bb9a4b7"
+  },
+  "temperature": 0.2
+}

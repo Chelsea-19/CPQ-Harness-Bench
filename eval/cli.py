@@ -21,7 +21,7 @@ def cmd_verify_data(_args: argparse.Namespace | None) -> int:
         return 1
     for name, expected in {**m1, **m2}.items():
         p = ROOT / "data" / name
-        if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest() != expected:
+        if not p.is_file() or hashlib.sha256(p.read_bytes().replace(b"\r\n", b"\n")).hexdigest() != expected:
             print("FAIL", name)
             return 1
     print("Verified", len(m1) + len(m2), "files")
@@ -32,15 +32,22 @@ def cmd_validate_protocol(_args: argparse.Namespace | None) -> int:
     for rel in ("protocol/design.json", "protocol/phase4_design.json", "protocol/industrial_v2_design.json"):
         p = ROOT / rel
         if not p.exists():
-            continue
+            print("Missing", rel)
+            return 1
         data = json.loads(p.read_text(encoding="utf8"))
         for fname, expected in data.get("sha256", {}).items():
             fp = ROOT / fname
+            # Phase 4 locked the old agent. Check the original sources, never rehash them.
+            if rel.endswith("phase4_design.json") and fname in ("agents/tools.py", "agents/variants.py"):
+                fp = ROOT / "protocol/v2_sources" / (fp.name + ".txt")
             actual = hashlib.sha256(fp.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
             if actual != expected:
                 print(f"FAIL {rel}: {fname}")
                 return 1
         print(f"OK {rel} ({len(data.get('sha256', {}))} hashes)")
+    from eval.phase7 import check
+    check()
+    print("OK Phase 7 collection and release hashes")
     return 0
 
 

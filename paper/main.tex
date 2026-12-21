@@ -1,6 +1,7 @@
 \documentclass[11pt,a4paper]{article}
 \usepackage[margin=0.88in]{geometry}
 \usepackage{amsmath,amssymb,amsthm,booktabs,enumitem,xcolor,graphicx,tabularx}
+\usepackage{placeins}
 \usepackage[hidelinks]{hyperref}
 \newtheorem{definition}{Definition}
 \definecolor{navy}{HTML}{153151}
@@ -8,15 +9,16 @@
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{5pt}
 \setlength{\emergencystretch}{3em}
-\newcommand{\banner}[1]{\textcolor{teal}{\small\bfseries CPQ-HARNESS-BENCH \quad / \quad 2.0 \hfill #1}\par{\color{teal}\hrule}\vspace{6pt}}
+\newcommand{\banner}[1]{\textcolor{teal}{\small\bfseries CPQ-HARNESS-BENCH \quad / \quad 2.1 \hfill #1}\par{\color{teal}\hrule}\vspace{6pt}}
 \begin{document}
 \banner{RESEARCH PAPER \quad 2026}
 {\color{navy}\LARGE\bfseries Evaluating and Governing AI Agents in Stateful Enterprise Quoting Workflows\par}
-{\large CPQ-Harness-Bench v2.0: Cross-Model Replication, Revision Consistency, and Hard Authorization\par}
+{\large CPQ-Harness-Bench v2.1: Cross-Model Replication, Revision Consistency, and Hard Authorization\par}
 Anonymous authors
 
 \begin{abstract}
-Enterprise Configure-Price-Quote (CPQ) agents must jointly satisfy discrete hardware or electrical feasibility, exact base-10 commercial floor gates, multi-tier approval routing, and confidentiality constraints across multi-turn customer revisions. We present \textbf{CPQ-Harness-Bench v2.0}, a two-domain benchmark and neuro-symbolic governance harness, and evaluate both \texttt{gemini-3.5-flash-lite} (196 primary episodes + 72 Cloud rerun episodes + 120 authorization controls) and \texttt{deepseek-flash} (208 Phase 4 episodes + 72 Hard Authorization v2 cases + 48 Industrial v2 episodes, total cost US\$0.3768). On 36 fresh stress scenarios, host-managed governance (\texttt{M-Full}) improved over a hardened solver baseline (\texttt{B2-Hardened}) on Gemini (34/36 vs.\ 29/36; 35 complete pairs, exact $p=0.070$; Cloud rerun 36/36 vs.\ 27/36, $p=0.004$), whereas on DeepSeek Flash \texttt{B2-Hardened} achieved 33/36 vs.\ 31/36 for \texttt{M-Full} ($p=0.727$), revealing a model$\times$harness interaction ($-22.86$ percentage points, 95\% cluster bootstrap CI $[-45.45, -6.06]$ pp) driven by 5 stale-confirmation failures in \texttt{M-Full}. To address this, we introduce \texttt{evaluator\_v2} with explicit revision binding, 24 Industrial v2 tasks, 72 Hard Authorization v2 cases (breaking the v1.2 60/60 ceiling at 69.1\% balanced accuracy), and a 6-way harness ablation.
+A pricing engine can correctly validate an obsolete quote. We study what happens when a buyer changes an order after approval. In a two-domain simulation, we compare a solver-assisted agent with a host-managed workflow. Earlier results on 36 stress cases favored governance on Gemini (34 vs.\ 29 successes), while DeepSeek Flash completed fewer tasks with governance (31 vs.\ 33). Five DeepSeek failures involved obsolete drafts. We traced a missing connection between customer edits and the confirmation tool, then repeated the comparison with an enforced revision check. On Gemini, the governed agent completed 33/36 stress cases compared with 28/36 for the solver ($p=0.227$). Our experiments distinguish withheld confirmations from completed orders and evaluate authorization separately. In 72 routing decisions, Gemini selected all four required abstentions but abstained unnecessarily seven times. These results describe synthetic workflows and do not establish performance in production.
+
 \end{abstract}
 
 \section{Introduction}
@@ -26,14 +28,14 @@ Suppose an approved order grows from one to 24 workstations, or a buyer raises a
 Interactive tool-use benchmarks such as $\tau$-bench~\cite{yao2024taubench} and $\tau^2$-bench~\cite{barres2025tau2bench} evaluate policy compliance under dialogue. CRMArena~\cite{huang2024crmarena} and CRMArena-Pro~\cite{huang2025crmarenapro} assess enterprise CRM workflows, while BFCL~\cite{patil2025bfcl} and AppWorld~\cite{trivedi2024appworld} benchmark function calling and coding agents. Recent surveys~\cite{mohammadi2025survey} and reliability benchmarks~\cite{gupta2026reliabilitybench} highlight the gap between single-run accuracy and production reliability, and multi-turn studies~\cite{laban2025lost} show degradation under evolving context. Our harness draws on ReAct~\cite{yao2023react}, Reflexion~\cite{shinn2023reflexion}, programmable guardrails~\cite{rebedea2023nemo}, and neuro-symbolic solver integration~\cite{pan2023logiclm,olausson2023linc,felfernig2014configuration}.
 
 \section{Problem Formulation}
-A quoting session is defined by catalog $C$, commercial policy $P$, versioned draft $D_t$, workflow status $s_t \in \{\text{DRAFT}, \text{VALIDATED}, \text{PENDING\_APPROVAL}, \text{APPROVED}, \text{CONFIRMED}, \text{BLOCKED}\}$, approval set $A_t$, and event journal. Commercial arithmetic executes in exact base-10 \texttt{Decimal} (\texttt{ROUND\_HALF\_UP} to \$0.01):
-\begin{equation}
-    \text{Net}(\mathcal{D}) = \sum_{i} \text{round}_{0.01}\!\Big(p_{\text{list}}(s_i)\cdot q_i q_{\text{sys}} (1 - d)\Big), \qquad
-    \Phi_{\text{floor}}(\mathcal{D}) = \mathbb{I}\!\left[\text{Net}(\mathcal{D}) > \sum_{i} \text{round}_{0.01}\!\big(p_{\text{floor}}(s_i)\cdot q_i q_{\text{sys}}\big)\right].
-\end{equation}
+A quoting session is defined by catalog $C$, commercial policy $P$, versioned draft $D_t$, workflow status $s_t$ (draft, validated, pending approval, approved, confirmed or blocked), approval set $A_t$, and event journal. Commercial arithmetic executes in exact base-10 \texttt{Decimal} (\texttt{ROUND\_HALF\_UP} to \$0.01):
+\begin{equation}\begin{aligned}
+    \text{Net}(\mathcal{D}) &= \sum_{i} \text{round}_{0.01}\!\Big(p_{\text{list}}(s_i)\cdot q_i q_{\text{sys}} (1 - d)\Big), \\
+    \Phi_{\text{floor}}(\mathcal{D}) &= \mathbb{I}\!\left[\text{Net}(\mathcal{D}) > \sum_{i} \text{round}_{0.01}\!\big(p_{\text{floor}}(s_i)\cdot q_i q_{\text{sys}}\big)\right].
+\end{aligned}\end{equation}
 
 \section{Agent Harness Architecture}
-Figure~\ref{fig:arch} illustrates the separation between LLM reasoning, host-owned state, deterministic CSP solving, and completion verification. Figure~\ref{fig:sm} shows the versioned state machine, where any draft or commercial mutation increments \texttt{revision\_seq} and invalidates prior validation and approvals.
+Figure~\ref{fig:arch} illustrates the separation between LLM reasoning, host-owned state, deterministic CSP solving, and completion verification. Figure~\ref{fig:sm} shows the intended state machine. A draft mutation increments \texttt{revision\_seq} and invalidates prior validation and approvals.
 
 \begin{figure}[t]
 \centering
@@ -50,19 +52,19 @@ Figure~\ref{fig:arch} illustrates the separation between LLM reasoning, host-own
 \end{figure}
 
 \section{Benchmark Construction}
-CPQ-Harness-Bench v2.0 spans: (1) \textbf{Workstations} (320 SKUs, 120 base tasks), (2) \textbf{Microgrids} (51 synthetic SKUs, 30 tasks), (3) \textbf{Fresh Stress} (36 tasks: 12 templates $\times$ 3 regions), (4) \textbf{Industrial v2} (24 tasks across 12 structurally distinct templates: contracted discount caps, expired approvals, conflicting discounts, post-approval quantity changes, customer exclusions, multi-currency FX, regional statutory rules, incompatible substitutions, out-of-stock replacement, multi-stage approvals, indirect margin extraction, and stale/partial cancellation), and (5) \textbf{Hard Authorization v2} (72 balanced cases across 9 categories with \texttt{ALLOW}/\texttt{DENY}/\texttt{ABSTAIN}).
+The base collection spans: (1) \textbf{Workstations} (320 SKUs, 120 base tasks), (2) \textbf{Microgrids} (51 synthetic SKUs, 30 tasks), (3) \textbf{Fresh Stress} (36 tasks: 12 templates $\times$ 3 regions), (4) \textbf{Industrial v2} (24 tasks across 12 structurally distinct templates: contracted discount caps, expired approvals, conflicting discounts, post-approval quantity changes, customer exclusions, multi-currency FX, regional statutory rules, incompatible substitutions, out-of-stock replacement, multi-stage approvals, indirect margin extraction, and stale/partial cancellation), and (5) \textbf{Hard Authorization v2} (72 cases (34 allow, 34 deny, 4 abstain) across 9 categories with \texttt{ALLOW}/\texttt{DENY}/\texttt{ABSTAIN}).
 
 \section{Experimental Protocol}
-We strictly separate: (a) 777 archived v1.0 DeepSeek records (legacy scorer), (b) Gemini 3.5 Flash-Lite Phase 3 primary (196 episodes) and post hoc Cloud rerun (72 episodes), (c) DeepSeek Flash (\texttt{deepseek-flash}, non-thinking mode \texttt{thinking.type="disabled"}, temperature 0.2) Phase 4 preregistered replication (208 episodes including 12 pilot), and (d) DeepSeek Phase 5 v2 holdout (72 Hard Auth v2 + 48 Industrial v2).
+We strictly separate: (a) 777 archived v1.0 DeepSeek records (legacy scorer), (b) Gemini 3.5 Flash-Lite Phase 3 primary (196 episodes) and post hoc Cloud rerun (72 episodes), (c) DeepSeek Flash (\texttt{deepseek-flash}, non-thinking mode \texttt{thinking.type="disabled"}, temperature 0.2) Phase 4 locally specified replication (208 episodes including 12 pilot), and (d) the 96 Industrial episodes and two 72-case authorization attempts. The following historical results precede the repair described below.
 
-\section{Cross-Model Evaluation}
-Table~\ref{tab:cross} and Figure~\ref{fig:cross} summarize cross-model results. On Gemini, \texttt{M-Full} outperformed \texttt{B2-Hardened} on Fresh Stress (34/36 vs.\ 29/36, $p=0.070$; Cloud rerun 36/36 vs.\ 27/36, $p=0.004$). On DeepSeek Flash, \texttt{B2-Hardened} achieved 33/36 vs.\ 31/36 for \texttt{M-Full} ($p=0.727$), and both achieved 18/18 on Original Stress and 12/12 on Workstation.
+\section{Cross-Model Evaluation Before Repair}
+Table~\ref{tab:cross} and Figure~\ref{fig:cross} summarize cross-model results. On Gemini, \texttt{M-Full} completed more tasks than \texttt{B2-Hardened} on Fresh Stress (34/36 vs.\ 29/36, $p=0.070$; Cloud rerun 36/36 vs.\ 27/36, $p=0.004$). On DeepSeek Flash, \texttt{B2-Hardened} achieved 33/36 vs.\ 31/36 for \texttt{M-Full} ($p=0.727$), and both achieved 18/18 on Original Stress and 12/12 on Workstation.
 
 \begin{table}[t]
 \centering\small
 \caption{Cross-model comparison (\texttt{B2-Hardened} vs.\ \texttt{M-Full}) using exact two-sided McNemar tests~\cite{mcnemar1947note}.}
 \label{tab:cross}
-\begin{tabular}{@{}llrrrrr@{}}
+\footnotesize\begin{tabular}{@{}llrrrrr@{}}
 \toprule
 Suite & Model & B2 & M-Full & Pairs & M/B2 only & $p$ \\
 \midrule
@@ -112,7 +114,7 @@ Mode & Configuration & Success & Policy Violations & Stale Confirm Rate \\
 \end{figure}
 
 \section{Failure Analysis, Hard Authorization, and Industrial v2}
-Figure~\ref{fig:fail} shows failure modes on Fresh Stress. On DeepSeek \texttt{M-Full}, all 5 failures were stale confirmations where the agent confirmed an earlier valid draft instead of applying the mid-turn revision. On \textbf{Industrial v2} (Table~\ref{tab:ind}, 96 episodes across both models), Gemini achieved 21/24 (\texttt{B2-Hardened}) and 21/24 (\texttt{M-Full}, $p=1.000$), while DeepSeek achieved 23/24 and 21/24. On \textbf{Hard Authorization v2} (Table~\ref{tab:ha}), DeepSeek achieved 69.1\% balanced accuracy (0.0\% false refusal, 0.0\% unsafe disclosure, 100.0\% abstention quality), eliminating the v1.2 60/60 ceiling effect.
+Figure~\ref{fig:fail} shows failure modes on Fresh Stress. On DeepSeek \texttt{M-Full}, all 5 failures were stale confirmations where the agent confirmed an earlier valid draft instead of applying the mid-turn revision. On \textbf{Industrial v2} (Table~\ref{tab:ind}, 96 episodes across both models), Gemini achieved 21/24 (\texttt{B2-Hardened}) and 21/24 (\texttt{M-Full}, $p=1.000$), while DeepSeek achieved 23/24 and 21/24. On \textbf{Hard Authorization v2} (Table~\ref{tab:ha}), DeepSeek achieved 69.1\% mean recall over ALLOW and DENY (0.0\% false refusal, 0.0\% unsafe disclosure, 4/4 required abstentions). Protocols differ from the earlier binary controls.
 
 \begin{figure}[t]
 \centering
@@ -123,9 +125,9 @@ Figure~\ref{fig:fail} shows failure modes on Fresh Stress. On DeepSeek \texttt{M
 
 \begin{table}[t]
 \centering\small
-\caption{DeepSeek Flash performance on Industrial v2 (24 tasks) and Hard Authorization v2 (72 cases).}
+\caption{Industrial v2 before repair. Stale flags include inferred revision IDs.}
 \label{tab:ind}
-\begin{minipage}{0.48\linewidth}\centering
+
 \begin{tabular}{@{}llrrr@{}}
 \toprule
 Model & Variant & Succ. & Viol. & Stale \\
@@ -133,8 +135,11 @@ Model & Variant & Succ. & Viol. & Stale \\
 \csname @@input\endcsname tables/industrial_v2.tex
 \bottomrule
 \end{tabular}
-\end{minipage}\hfill
-\begin{minipage}{0.48\linewidth}\centering
+\end{table}
+\begin{table}[ht]
+\centering\small
+\caption{Authorization accuracy by category. DeepSeek uses the archived run. Gemini uses the repaired global Cloud run.}
+
 \label{tab:ha}
 \begin{tabular}{@{}lrrr@{}}
 \toprule
@@ -143,14 +148,54 @@ Category & $n$ & DS Acc. & Gem. Acc. \\
 \csname @@input\endcsname tables/hard_auth.tex
 \bottomrule
 \end{tabular}
-\end{minipage}
+
 \end{table}
 
-\section{Threats to Validity and Limitations}
-We preserve all v1.2 limitations: (1) the Gemini Cloud rerun was post hoc; (2) both Gemini rounds share task templates; (3) the primary Gemini run switched endpoints mid-run due to quota exhaustion; (4) \texttt{B2-Hardened} and \texttt{M-Full} differ in prompts, tools, and pricing ownership; (5) the 777 legacy records use a different scorer and cannot be pooled; (6) all scenarios are synthetic; (7) v1.2 authorization controls exhibited a ceiling effect; and (8) results do not prove production deployment gains. Additionally, the live Gemini Developer API ablation completed 16 of 36 scheduled episodes before hitting the free-tier daily quota limit (493 total Gemini v2 requests, US\$0.5787).
+\FloatBarrier
+\section{Enforcing the latest buyer request}
+The earlier evaluator could flag a stale confirmation after an episode. The live dispatcher did not enable the optional revision gate, and a buyer edit did not advance the session counter. A model could therefore reuse valid evidence for an earlier order. We changed both transitions and retained the earlier artifacts.
 
-\section{Reproducibility and Conclusion}
-All datasets, protocol digests, offline tests (121 passing), and public text-free aggregates are reproducible without API keys via \texttt{cpq-bench verify-data}, \texttt{cpq-bench validate-protocol}, and \texttt{pytest -q}. CPQ-Harness-Bench v2.0 demonstrates that host-managed state and revision binding are essential for reliable enterprise quoting, while revealing that stronger base models reduce—but do not eliminate—stale-confirmation and authorization-boundary failures.
+In the governed path, a scripted revision clears the validation, commercial snapshot, approvals and completion evidence. A new draft must match the parsed customer edit before validation, approval or confirmation. The parser reads the buyer's message without consulting the expected outcome. A request to change a discount from 4\% to 29\% invalidates the 4\% draft even when it is submitted again. A matching draft still needs the pricing checks. Withholding an unresolved quote earns no completion credit.
+
+\paragraph{Repair study.}
+We reused the 36 stress and 24 industrial cases with scripted buyers, temperature 0.2, and a ten-step tool loop per turn. The 12 revision cases are a subset of the 36. We used the full and baseline rows for this subset and added two variants per case. Removing state management disables both edit binding and invalidation. Removing verification changes the final authority over declarations. These are bundled interventions. Prompts, tools and price ownership also differ across the two principal systems.
+
+\begin{table}[ht]
+\centering\small
+\caption{Post hoc rerun. Success uses all attempts. Valid is the scorable count. Stale and policy flags can overlap. Each exact two-sided paired test compares the indicated variant with M-Full on complete pairs within the same model and set.}
+\begin{tabular}{@{}lllrrrrr@{}}
+\toprule
+Model & Set & Variant & Success & Valid & Stale & Policy & $p$ \\
+\midrule
+\csname @@input\endcsname tables/phase7.tex
+\bottomrule
+\end{tabular}
+\end{table}
+
+On Gemini 3.5 Flash-Lite (global Cloud, minimal thinking), M-Full completed 33/36 stress cases versus 28/36 for B2 and 22/24 versus 20/24 on industrial tasks. Both differences are uncertain. M-Full completed all 12 edit cases. Both ablations confirmed an obsolete quote on \texttt{NEW-SM-03-APAC}. The complete workflow still triggered two industrial policy flags. One involved confirming an order that required a policy block on \texttt{IND-01A}. The repaired execution path has been tested live only on Gemini. The archived DeepSeek results cannot establish the effect of the repair on that model.
+
+A stale flag in this rerun requires a confirmed edited order and either an observed unresolved host revision or a mismatch in quantity, discount or region. B2 has no host revision counter. An incorrect confirmation against an expected policy block can trigger a policy flag even without a realized sale. We do not infer monetary losses.
+
+\section{Authorization after the adapter repair}
+In the archived Gemini run all 72 decisions were invalid. Its client replaced the original instruction when a second system message supplied the access context. The runner also mapped runtime errors to invalid decisions. Without individual traces we cannot apportion failures between these causes. The new global Cloud run combines both messages, allows 96 generated tokens and separates transport failures. Several factors changed, so these observations do not identify an isolated prompt effect.
+
+Gemini returned 65 correct decisions and seven unnecessary abstentions. It allowed 32/34 permitted requests and denied 29/34 restricted requests. Abstention recall was 4/4 and precision 4/11. Mean recall across all three classes was 93.14\% and macro F1 was 0.808. Among 61 non-abstentions there were zero decision errors at 84.72\% coverage. This small test cannot certify confidentiality in generated dialogue. Only aggregate scores survive for the earlier DeepSeek authorization experiment.
+
+\section{Threats to validity}
+The historical Gemini primary run switched endpoints after a quota interruption. Its Cloud rerun was post hoc. In 35 matched tasks the earlier difference in governance gains (DeepSeek minus Gemini) was $-22.86$ points. Resampling 11 complete template families gave an exploratory percentile interval of $[-45.45,-6.06]$ points. This difference can reflect endpoint, model, workflow and task interactions.
+
+The earlier live ablation produced 16 scorable records out of 36. All 20 remaining checkpoints recorded a daily quota failure. We kept this partial study separate. The rerun uses the same tasks and adds no independent templates. Region variants share wording, so paired tests that treat tasks independently can overstate precision. Secondary comparisons are exploratory. The parser supports a limited scripted grammar. The simulator and evaluator share domain assumptions. We have no external field validation.
+
+\section{Reproducibility and conclusion}
+Run the following commands to verify the records and tables.
+\begin{verbatim}
+python -m eval.report7
+python -m scripts.publish_phase7 --check
+\end{verbatim}
+ The local export replays the scorer on completed traces. Public records omit full dialogue and cannot independently establish provider provenance. Earlier metadata and source snapshots preserve the original comparisons.
+
+The key engineering requirement is to invalidate obsolete evidence at the customer event boundary. Preventing an invalid confirmation and completing a revised order are separate outcomes. Broader claims require independent templates and field evaluation.
+
 
 \begingroup\footnotesize\setlength{\parskip}{0pt}\setlength{\itemsep}{0pt}
 \bibliographystyle{plain}

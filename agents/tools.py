@@ -184,6 +184,8 @@ class ToolDispatcher:
         self.session = session
         self.allowed = {t["function"]["name"] for t in tool_schemas_for_variant(variant, self.adapter)}
         self.enforce_invalidation = variant not in {"M-no-StateMachine", "M-no-SM-Ver"}
+        if session is not None:
+            session.revision_gate = self.enforce_invalidation
         self.run_verifier = variant not in {"M-no-Verifier", "M-no-SM-Ver"}
 
     def dispatch(self, name: str, arguments: dict[str, Any]) -> dict[str, Any]:
@@ -250,7 +252,10 @@ class ToolDispatcher:
                 return self.session.submit_for_approval()
 
             if name == "confirm_session_quote":
-                return self.session.confirm_quote(run_verifier=self.run_verifier)
+                return self.session.confirm_quote(
+                    run_verifier=self.run_verifier,
+                    enforce_revision_validation=self.enforce_invalidation,
+                )
 
             return {"error": f"Unhandled tool '{name}'."}
         except Exception as exc:

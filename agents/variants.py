@@ -331,12 +331,18 @@ class CPQAgentRunner:
             customer_msg = str(parsed.get("message", assistant_text))
             if enable_redaction:
                 customer_msg = redact_customer_text(customer_msg)
+            if session and session.revision_gate and session.request_revision_id > 1 and session.stale():
+                customer_msg = "The requested revision is unresolved. No order has been confirmed."
             agent_messages.append(customer_msg)
 
             sess_status = session.status.value if session is not None else str(last_parsed.get("outcome", "DRAFT"))
+            previously_sent = user_sim.sent_revision
             next_user_msg, should_stop = user_sim.respond(customer_msg, sess_status)
             if should_stop or total_turns >= 7:
                 break
+            if session and user_sim.sent_revision and not previously_sent:
+                from env.customer_edits import customer_edit
+                session.advance_customer_request("buyer_edit", changes=customer_edit(next_user_msg))
             user_msg = next_user_msg
 
         if is_harness and session is not None:
@@ -379,6 +385,12 @@ class CPQAgentRunner:
             evidence_ok = False
 
         return {
+            **({
+                "request_revision_id": session.request_revision_id,
+                "draft_revision_id": session.draft_bound_request_revision_id,
+                "approval_revision_id": session.approval_revision_id,
+                "revision_unresolved": session.request_revision_id > 1 and session.stale(),
+            } if session else {}),
             "variant": self.variant,
             "domain": self.adapter.domain_name,
             "user_sim_mode": self.user_sim_mode,

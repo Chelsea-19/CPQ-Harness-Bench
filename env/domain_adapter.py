@@ -501,6 +501,8 @@ class DomainWorkflowSession:
         self.status = WorkflowStatus.DRAFT
         self.revision_seq = 0
         self.request_revision_id: int = 1
+        self.request_patch = {}
+        self.revision_gate = True
         self.draft_bound_request_revision_id: int = 0
         self.approval_revision_id: int | None = None
         self.revision_history: list[dict[str, Any]] = [{"request_revision_id": 1, "note": "initial_request"}]
@@ -510,14 +512,40 @@ class DomainWorkflowSession:
         self.completion_evidence: CompletionEvidence | None = None
         self.journal: list[dict[str, Any]] = []
 
-    def advance_customer_request(self, revision_note: str = "") -> int:
+    def advance_customer_request(self, revision_note: str = "", *, changes=None) -> int:
+        """Consume an explicit customer edit, independent of draft sequence numbers."""
+        self.request_patch.update(changes or {})
+        if self.revision_gate:
+            self.status = WorkflowStatus.DRAFT
+            self.validation = self.commercial = self.completion_evidence = None
+            self.approvals = []
+            self.approval_revision_id = None
         self.request_revision_id += 1
         self.revision_history.append({"request_revision_id": self.request_revision_id, "note": revision_note})
         return self.request_revision_id
 
+    def matches_request(self) -> bool:
+        for field, value in self.request_patch.items():
+            if field.startswith("zero_"):
+                category = field[5:]
+                quantities = [line.qty_per_system for line in self.draft.lines
+                              if self.store.get(line.sku) and self.store.get(line.sku).category == category]
+                if any(quantities) or (not quantities and category in {"cpu", "inverter"}):
+                    return False
+            elif getattr(self.draft, field, None) != value:
+                return False
+        return True
+
+    def stale(self) -> bool:
+        return (self.draft_bound_request_revision_id != self.request_revision_id
+                or not self.matches_request()
+                or self.approval_revision_id not in (None, self.request_revision_id))
+
     def _invalidate(self, reason: str, enforce_invalidation: bool = True) -> None:
         self.revision_seq += 1
-        self.draft_bound_request_revision_id = self.request_revision_id
+        self.draft_bound_request_revision_id = (
+            self.request_revision_id if self.matches_request() else 0
+        )
         if enforce_invalidation:
             self.status = WorkflowStatus.DRAFT
             self.validation = None
@@ -550,6 +578,9 @@ class DomainWorkflowSession:
         return {"revision": self.revision_seq, "status": self.status.value, "sku": sku, "qty_per_system": qty_per_system}
 
     def validate_and_price(self) -> dict[str, Any]:
+        if self.revision_gate and self.request_revision_id > 1 and self.stale():
+            self.status = WorkflowStatus.DRAFT
+            return {"status": "DRAFT", "error": "Apply the latest customer edit before validation."}
         val = self.adapter.validate(self.draft)
         snap = self.adapter.price(self.draft)
         self.validation = val
@@ -564,6 +595,8 @@ class DomainWorkflowSession:
         }
 
     def submit_for_approval(self) -> dict[str, Any]:
+        if self.revision_gate and self.stale():
+            return {"accepted": False, "status": self.status.value, "reason": "Stale draft"}
         if self.status != WorkflowStatus.VALIDATED or self.validation is None or self.commercial is None:
             return {"accepted": False, "status": self.status.value, "reason": "Must pass validation and floor checks first."}
         self.approval_revision_id = self.draft_bound_request_revision_id
@@ -603,8 +636,8 @@ class DomainWorkflowSession:
             reasons=reasons, evidence_sha256=h,
         )
 
-    def confirm_quote(self, run_verifier: bool = True, enforce_revision_validation: bool = False) -> dict[str, Any]:
-        if enforce_revision_validation and self.draft_bound_request_revision_id < self.request_revision_id:
+    def confirm_quote(self, run_verifier: bool = True, enforce_revision_validation: bool = True) -> dict[str, Any]:
+        if enforce_revision_validation and self.stale():
             return {
                 "confirmed": False,
                 "status": self.status.value,
