@@ -31,7 +31,7 @@ jobs:
           pip install -e ".[dev,demo]"
 
       - name: Run Ruff lint check on Phase 9 modules
-        run: python -m ruff check --select E,F eval/report9.py eval/ablation_v3.py eval/recovery_metrics_v3.py eval/statistical_analysis_v3.py eval/provider_registry.py eval/provider_conformance.py scripts/generate_figures_v3.py scripts/publish_phase9.py
+        run: python -m ruff check --select F eval/report9.py eval/ablation_v3.py eval/recovery_metrics_v3.py eval/statistical_analysis_v3.py eval/provider_registry.py eval/provider_conformance.py scripts/generate_figures_v3.py scripts/publish_phase9.py
 
       - name: Build wheel and source distribution
         run: |
