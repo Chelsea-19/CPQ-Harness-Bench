@@ -61,10 +61,10 @@ with tab_cross:
     st.subheader("2.1 repair study")
     for provider in ("gemini", "deepseek"):
         if provider in new:
-            st.write(provider.title())
+            st.write("DeepSeek" if provider=="deepseek" else "Gemini")
             st.table([{"suite": key, "system": variant, **{k: value[k] for k in ("attempts","success","scorable","stale","policy")}}
                       for key, table in new[provider].items()
-                      for variant, value in table.items() if "attempts" in value])
+                      for variant, value in table.items() if isinstance(value, dict) and "attempts" in value])
     st.write("Gemini routing • gold labels by predicted decision")
     st.json(new["authorization"]["confusion_gold_by_prediction"])
     st.subheader("Archived experiments")

@@ -1,6 +1,7 @@
 """Offline public validation and private, replay-checked export of the repair study."""
 import json
 import sys
+import random
 from collections import Counter
 from pathlib import Path
 from eval.phase7 import OUT, ROOT, check, jobs, adapter_for, score
@@ -101,6 +102,29 @@ def export(provider):
         events=dict(Counter(e.get("event","unknown") for e in entries))))
 
 
+def family_sensitivity(gemini,deepseek):
+    """Matched M-B improvements. Equal weight per complete three-region family."""
+    deltas = []
+    for rows in (gemini,deepseek):
+        by = {(r["task_id"],r["variant"]):int(r["task_success"]) for r in rows
+              if r["suite"]=="fresh" and r["ok"] and r["variant"] in (B,M)}
+        deltas.append({i:by[i,M]-by[i,B] for i,v in by if v==M and (i,B) in by})
+    groups = {}
+    for i in sorted(deltas[0].keys() & deltas[1].keys()):
+        groups.setdefault(i.rsplit("-",1)[0],[]).append([d[i] for d in deltas])
+    groups = {k:v for k,v in groups.items() if len(v)==3}
+    if not groups:
+        raise ValueError("No complete family")
+    def interval(values):
+        rng = random.Random(419)
+        n = len(values)
+        boot = sorted(sum(rng.choices(values,k=n))*100/n for _ in range(10000))
+        return dict(mean=round(sum(values)*100/n,2),low=round(boot[249],2),high=round(boot[9749],2))
+    means = [[sum(r[i] for r in v)/3 for v in groups.values()] for i in range(2)]
+    return dict(complete_families=len(groups),gemini=interval(means[0]),deepseek=interval(means[1]),
+                deepseek_minus_gemini=interval([b-a for a,b in zip(*means)]))
+
+
 def main():
     check()
     if "--export" in sys.argv:
@@ -109,11 +133,29 @@ def main():
         save(DEST/"auth.json",[read(OUT/("auth_"+c["case_id"]+".json")) for c in cases])
         for provider in sys.argv[2:]:
             export(provider)
-    report = {"authorization":auth_summary(read(DEST/"auth.json"))}
+    old = read(DEST/"archived_ablation_status.json")
+    counts = read(ROOT/"results/v2/ablation_live_gemini_report.json")
+    if len(old)!=36 or len(set((r["task_id"],r["variant"]) for r in old))!=36:
+        raise ValueError("Unexpected legacy ablation assignments")
+    for v, summary in counts.items():
+        subset = [r for r in old if r["variant"]==v]
+        if len(subset)!=summary["attempted"] or sum(r["scorable"] for r in subset)!=summary["scorable"]:
+            raise ValueError("Archived ablation mismatch")
+    report = {"authorization":auth_summary(read(DEST/"auth.json")),
+              "old_ablation_errors":dict(Counter(r["transport_error"] for r in old if not r["scorable"]))}
     for provider in ["gemini","deepseek"]:
         path = DEST/(provider+".json")
         if path.exists():
-            report[provider] = summarize(read(path),provider)
+            rows = read(path)
+            report[provider] = summarize(rows,provider)
+            usage = read(DEST/(provider+"_usage.json"))
+            requests = sum(r["requests"] for r in rows)
+            if usage["events"]["usage"] != requests + (72 if provider=="gemini" else 0):
+                raise ValueError("Request ledger mismatch")
+            report[provider]["usage"] = dict(usage, quotation_calls=requests,
+                input_tokens=sum(r["prompt"] for r in rows), generated_tokens=sum(r["generated"] for r in rows))
+    if {"gemini","deepseek"} <= report.keys():
+        report["fresh_family_gain_pp"] = family_sensitivity(read(DEST/"gemini.json"),read(DEST/"deepseek.json"))
     if "--export" in sys.argv:
         save(DEST/"report.json",report)
     elif report != read(DEST/"report.json"):

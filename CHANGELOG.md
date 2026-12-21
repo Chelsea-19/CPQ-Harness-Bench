@@ -4,7 +4,7 @@
 
 - Bind buyer revisions to live tools and invalidate approval evidence on edits.
 - Repair LF data verification and preserve older protocol sources.
-- Add a global Gemini rerun, three-class routing metrics and recorded case explorer.
+- Add global Gemini and DeepSeek Flash reruns, three-class routing metrics and recorded case explorer.
 - Test Windows and Linux, including offline Streamlit interactions.
 
 ## v2.0.0 (2026-12-21)

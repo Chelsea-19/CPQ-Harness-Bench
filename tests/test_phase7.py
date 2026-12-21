@@ -138,3 +138,25 @@ def test_streamlit_interactions():
     at.button[0].click().run()
     assert not at.exception
     assert len(at.metric)==6
+
+
+def test_interaction_matches_families_and_excludes_incomplete_family():
+    from eval.report7 import family_sensitivity
+    def fixture(provider):
+        return [dict(task_id=f"NEW-SM-{j}-{region}",variant=v,suite="fresh",
+                     ok=not(provider=="gemini" and j==1 and region=="US"),
+                     task_success=(v=="M-Full")== (provider=="gemini"))
+                for j in (1,2) for region in ("EU","US","APAC") for v in ("M-Full","B2-Hardened")]
+    out = family_sensitivity(fixture("gemini"),fixture("deepseek"))
+    assert out["complete_families"]==1
+    assert out["deepseek_minus_gemini"]["mean"]==-200
+
+
+def test_public_stale_and_unresolved_counts_are_separate():
+    rows = read(DEST/"deepseek.json")
+    edits = [r for r in rows if r["task_id"].startswith("NEW-SM-") and r["variant"]=="M-Full"]
+    assert len(edits)==12 and not any(r["stale"] for r in edits)
+    missed = [r for r in edits if not r["task_success"]]
+    assert len(missed)==5
+    assert all(r["unresolved"] and r["declared"]=="FAILED" and r["expected"]=="BLOCKED_POLICY"
+               and r["request"]==2 and r["draft"]==1 for r in missed)

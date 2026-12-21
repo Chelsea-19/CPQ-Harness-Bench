@@ -14,6 +14,8 @@ def write(name,text):
 
 def build():
     main()
+    from scripts.phase7_chart import render
+    write("paper/figures/repair.svg",render())
     d = read(DEST/"report.json")
     tasks = {}
     runs = {}
@@ -32,7 +34,7 @@ def build():
             for v in ([B,M,"M-no-StateMachine","M-no-Verifier"] if key=="revision" else [B,M]):
                 x = group[v]
                 p = group["complete_vs_"+v] if v!=M else None
-                cells = [provider.title(),label,v,str(x["success"])+"/"+str(x["attempts"]),
+                cells = ["DeepSeek" if provider=="deepseek" else "Gemini",label,v,str(x["success"])+"/"+str(x["attempts"]),
                          str(x["scorable"]),str(x["stale"]),str(x["policy"]),
                          f"{p['p_value']:.3f}" if p else "--"]
                 lines.append(" & ".join(cells)+r" \\")

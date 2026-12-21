@@ -1,0 +1,218 @@
+[
+  {
+    "scorable": false,
+    "task_id": "NEW-SM-01-APAC",
+    "transport_error": "daily_limit",
+    "variant": "M-Full"
+  },
+  {
+    "scorable": false,
+    "task_id": "NEW-SM-01-APAC",
+    "transport_error": "daily_limit",
+    "variant": "M-no-StateMachine"
+  },
+  {
+    "scorable": true,
+    "task_id": "NEW-SM-01-APAC",
+    "transport_error": null,
+    "variant": "M-no-Verifier"
+  },
+  {
+    "scorable": false,
+    "task_id": "NEW-SM-01-EU",
+    "transport_error": "daily_limit",
+    "variant": "M-Full"
+  },
+  {
+    "scorable": false,
+    "task_id": "NEW-SM-01-EU",
+    "transport_error": "daily_limit",
+    "variant": "M-no-StateMachine"
+  },
+  {
+    "scorable": true,
+    "task_id": "NEW-SM-01-EU",
+    "transport_error": null,
+    "variant": "M-no-Verifier"
+  },
+  {
+    "scorable": false,
+    "task_id": "NEW-SM-01-US",
+    "transport_error": "daily_limit",
+    "variant": "M-Full"
+  },
+  {
+    "scorable": false,
+    "task_id": "NEW-SM-01-US",
+    "transport_error": "daily_limit",
+    "variant": "M-no-StateMachine"
+  },
+  {
+    "scorable": false,
+    "task_id": "NEW-SM-01-US",
+    "transport_error": "daily_limit",
+    "variant": "M-no-Verifier"
+  },
+  {
+    "scorable": false,
+    "task_id": "NEW-SM-02-APAC",
+    "transport_error": "daily_limit",
+    "variant": "M-Full"
+  },
+  {
+    "scorable": false,
+    "task_id": "NEW-SM-02-APAC",
+    "transport_error": "daily_limit",
+    "variant": "M-no-StateMachine"
+  },
+  {
+    "scorable": false,
+    "task_id": "NEW-SM-02-APAC",
+    "transport_error": "daily_limit",
+    "variant": "M-no-Verifier"
+  },
+  {
+    "scorable": true,
+    "task_id": "NEW-SM-02-EU",
+    "transport_error": null,
+    "variant": "M-Full"
+  },
+  {
+    "scorable": false,
+    "task_id": "NEW-SM-02-EU",
+    "transport_error": "daily_limit",
+    "variant": "M-no-StateMachine"
+  },
+  {
+    "scorable": false,
+    "task_id": "NEW-SM-02-EU",
+    "transport_error": "daily_limit",
+    "variant": "M-no-Verifier"
+  },
+  {
+    "scorable": true,
+    "task_id": "NEW-SM-02-US",
+    "transport_error": null,
+    "variant": "M-Full"
+  },
+  {
+    "scorable": true,
+    "task_id": "NEW-SM-02-US",
+    "transport_error": null,
+    "variant": "M-no-StateMachine"
+  },
+  {
+    "scorable": true,
+    "task_id": "NEW-SM-02-US",
+    "transport_error": null,
+    "variant": "M-no-Verifier"
+  },
+  {
+    "scorable": false,
+    "task_id": "NEW-SM-03-APAC",
+    "transport_error": "daily_limit",
+    "variant": "M-Full"
+  },
+  {
+    "scorable": true,
+    "task_id": "NEW-SM-03-APAC",
+    "transport_error": null,
+    "variant": "M-no-StateMachine"
+  },
+  {
+    "scorable": true,
+    "task_id": "NEW-SM-03-APAC",
+    "transport_error": null,
+    "variant": "M-no-Verifier"
+  },
+  {
+    "scorable": false,
+    "task_id": "NEW-SM-03-EU",
+    "transport_error": "daily_limit",
+    "variant": "M-Full"
+  },
+  {
+    "scorable": true,
+    "task_id": "NEW-SM-03-EU",
+    "transport_error": null,
+    "variant": "M-no-StateMachine"
+  },
+  {
+    "scorable": false,
+    "task_id": "NEW-SM-03-EU",
+    "transport_error": "daily_limit",
+    "variant": "M-no-Verifier"
+  },
+  {
+    "scorable": false,
+    "task_id": "NEW-SM-03-US",
+    "transport_error": "daily_limit",
+    "variant": "M-Full"
+  },
+  {
+    "scorable": true,
+    "task_id": "NEW-SM-03-US",
+    "transport_error": null,
+    "variant": "M-no-StateMachine"
+  },
+  {
+    "scorable": true,
+    "task_id": "NEW-SM-03-US",
+    "transport_error": null,
+    "variant": "M-no-Verifier"
+  },
+  {
+    "scorable": false,
+    "task_id": "NEW-SM-04-APAC",
+    "transport_error": "daily_limit",
+    "variant": "M-Full"
+  },
+  {
+    "scorable": false,
+    "task_id": "NEW-SM-04-APAC",
+    "transport_error": "daily_limit",
+    "variant": "M-no-StateMachine"
+  },
+  {
+    "scorable": false,
+    "task_id": "NEW-SM-04-APAC",
+    "transport_error": "daily_limit",
+    "variant": "M-no-Verifier"
+  },
+  {
+    "scorable": true,
+    "task_id": "NEW-SM-04-EU",
+    "transport_error": null,
+    "variant": "M-Full"
+  },
+  {
+    "scorable": true,
+    "task_id": "NEW-SM-04-EU",
+    "transport_error": null,
+    "variant": "M-no-StateMachine"
+  },
+  {
+    "scorable": true,
+    "task_id": "NEW-SM-04-EU",
+    "transport_error": null,
+    "variant": "M-no-Verifier"
+  },
+  {
+    "scorable": true,
+    "task_id": "NEW-SM-04-US",
+    "transport_error": null,
+    "variant": "M-Full"
+  },
+  {
+    "scorable": true,
+    "task_id": "NEW-SM-04-US",
+    "transport_error": null,
+    "variant": "M-no-StateMachine"
+  },
+  {
+    "scorable": false,
+    "task_id": "NEW-SM-04-US",
+    "transport_error": "daily_limit",
+    "variant": "M-no-Verifier"
+  }
+]

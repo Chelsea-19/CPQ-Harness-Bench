@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 386" role="img" aria-labelledby="title">
+<title id="title">Recorded task success by provider and system, all attempts</title>
+<rect width="920" height="386" fill="#f6f8fa" rx="16"/>
+<g font-family="Arial, sans-serif" fill="#152c37">
+<text x="32" y="39" fill="#152c37" font-size="24" font-weight="700">Success on the same buyer requests</text>
+<text x="32" y="66" fill="#526876" font-size="15" font-weight="400">Repair study   /   all attempts   /   60 paired tasks per provider</text>
+<rect x="585" y="32" width="16" height="16" rx="3" fill="#436483"/>
+<text x="609" y="46" fill="#152c37" font-size="16" font-weight="600">B2-Hardened</text>
+<rect x="760" y="32" width="16" height="16" rx="3" fill="#047468"/>
+<text x="784" y="46" fill="#152c37" font-size="16" font-weight="600">M-Full</text>
+<text x="32" y="112" fill="#152c37" font-size="18" font-weight="700">Fresh stress</text>
+<text x="32" y="148" fill="#152c37" font-size="15" font-weight="600">Gemini 3.5 Flash-Lite</text>
+<rect x="32" y="158" width="315.0" height="17" fill="#dfe6e9" rx="3"/>
+<rect x="32" y="158" width="245.0" height="17" fill="#436483" rx="3"/>
+<text x="360" y="172" fill="#152c37" font-size="16" font-weight="600">28 / 36</text>
+<rect x="32" y="184" width="315.0" height="17" fill="#dfe6e9" rx="3"/>
+<rect x="32" y="184" width="288.8" height="17" fill="#047468" rx="3"/>
+<text x="360" y="198" fill="#152c37" font-size="16" font-weight="600">33 / 36</text>
+<text x="32" y="252" fill="#152c37" font-size="15" font-weight="600">DeepSeek Flash</text>
+<rect x="32" y="262" width="315.0" height="17" fill="#dfe6e9" rx="3"/>
+<rect x="32" y="262" width="280.0" height="17" fill="#436483" rx="3"/>
+<text x="360" y="276" fill="#152c37" font-size="16" font-weight="600">32 / 36</text>
+<rect x="32" y="288" width="315.0" height="17" fill="#dfe6e9" rx="3"/>
+<rect x="32" y="288" width="271.2" height="17" fill="#047468" rx="3"/>
+<text x="360" y="302" fill="#152c37" font-size="16" font-weight="600">31 / 36</text>
+<text x="482" y="112" fill="#152c37" font-size="18" font-weight="700">Industrial</text>
+<text x="482" y="148" fill="#152c37" font-size="15" font-weight="600">Gemini 3.5 Flash-Lite</text>
+<rect x="482" y="158" width="315.0" height="17" fill="#dfe6e9" rx="3"/>
+<rect x="482" y="158" width="262.5" height="17" fill="#436483" rx="3"/>
+<text x="810" y="172" fill="#152c37" font-size="16" font-weight="600">20 / 24</text>
+<rect x="482" y="184" width="315.0" height="17" fill="#dfe6e9" rx="3"/>
+<rect x="482" y="184" width="288.8" height="17" fill="#047468" rx="3"/>
+<text x="810" y="198" fill="#152c37" font-size="16" font-weight="600">22 / 24</text>
+<text x="482" y="252" fill="#152c37" font-size="15" font-weight="600">DeepSeek Flash</text>
+<rect x="482" y="262" width="315.0" height="17" fill="#dfe6e9" rx="3"/>
+<rect x="482" y="262" width="288.8" height="17" fill="#436483" rx="3"/>
+<text x="810" y="276" fill="#152c37" font-size="16" font-weight="600">22 / 24</text>
+<rect x="482" y="288" width="315.0" height="17" fill="#dfe6e9" rx="3"/>
+<rect x="482" y="288" width="275.6" height="17" fill="#047468" rx="3"/>
+<text x="810" y="302" fill="#152c37" font-size="16" font-weight="600">21 / 24</text>
+<text x="32" y="360" fill="#526876" font-size="15" font-weight="400">Cases share templates. See the paper for paired tests, sensitivity analyses and limitations.</text>
+</g></svg>
