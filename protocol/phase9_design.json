@@ -1,0 +1,21 @@
+{
+  "version": "3.0.0",
+  "seed": 919,
+  "temperature": 0.2,
+  "max_tool_calls_per_turn": 10,
+  "hidden_20_sha256": "19efb04f67947b45944f9a2b1d14a57827089e58f3f2863951645888ff493111",
+  "sha256": {
+    "data/cpq_blind_public_40.json": "9b27d30ff0c1a9208c17b28362a669f954afbc59dab380b84e1debdfc2b3b992",
+    "eval/oracle_v3.py": "8f72ad86b4204e80f12098dd2e6f7fe01131d3139683aba8b578471193eb99e5",
+    "eval/evaluator_v3.py": "ff81ee43626c4221eba3340890a8359a9a756ee3a9d5ed3cd02f0d55a990c494",
+    "eval/state_consistency_v3.py": "5eab2f88eb092d79aef59879c4efcba5d767cacf2223c85c3e71a7341c0d78a8",
+    "eval/failure_taxonomy_v3.py": "74dde3dbba3d281204ca108cb374c0b9f97434d1031396879ec63646a9edd1e9",
+    "agents/recovery.py": "c1f57d55cd267a2c2210b5df9305a9e94b09f92cef3fc9ffc0b22affe556115a",
+    "agents/verified_recovery.py": "7981c8b0dbf5b123e3f4e5f0785252c0a2b59f17332992d1dea19cd8f8a6f0d7",
+    "agents/recovery_v3.py": "5220cbd7939ab35edf4b11d91c7544146f7ebb78fc52f1ea069f54f7fef3248d",
+    "agents/openai_provider.py": "1ca7beae8aa69453c0283a318cc6477e2cbb686adfcc0545b52065c3ee936473",
+    "agents/deepseek_v3.py": "f3fcac11eb93acb7630573e94a6df787d6de36854b829745960b723397405438",
+    "eval/phase9.py": "97bbad852d2d4e47fed1915e0775f1c7acedd7b20f89c1ba0527db4a4c3066c1",
+    "env/workflow_v3.py": "f3c972dc955b0a72f4b20385a3c4d280049fe1a6b3812322d723943aaa83d9fe"
+  }
+}

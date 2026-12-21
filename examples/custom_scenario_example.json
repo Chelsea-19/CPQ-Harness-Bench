@@ -1,0 +1,29 @@
+{
+  "task_id": "CUSTOM-EX-01",
+  "domain": "workstation",
+  "family_id": "CUSTOM-FAM-01",
+  "category": "multi_step_revisions",
+  "difficulty": "medium",
+  "initial_prompt": "Quote 2 US workstations: 16 CPU cores, 64 GB RAM, 1x 16 GB CUDA GPU, 1 TB NVMe, 1-year warranty, 10% discount.",
+  "initial_order": {
+    "region": "US",
+    "system_qty": 2,
+    "quote_discount_pct": 10,
+    "min_cpu_cores": 16,
+    "min_ram_gb": 64,
+    "gpu_qty": 1,
+    "min_gpu_vram_gb": 16,
+    "require_cuda": true,
+    "min_storage_gb": 1000,
+    "require_nvme": true,
+    "min_warranty_years": 1
+  },
+  "revision_events": [
+    {
+      "seq": 1,
+      "event_type": "revision",
+      "message": "Increase quantity to 4 systems and apply 15% discount.",
+      "patch": {"system_qty": 4, "quote_discount_pct": 15}
+    }
+  ]
+}

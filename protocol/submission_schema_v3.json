@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CPQ-Harness-Bench Community Result Submission v3",
+  "type": "object",
+  "required": ["submitter", "model_id", "provider", "dataset_split", "dataset_sha256", "metrics", "reproduction_command"],
+  "properties": {
+    "submitter": {"type": "string"},
+    "model_id": {"type": "string"},
+    "provider": {"type": "string"},
+    "dataset_split": {"type": "string", "enum": ["cpq_blind_public_40", "fresh", "industrial_v2"]},
+    "dataset_sha256": {"type": "string"},
+    "metrics": {"type": "object"},
+    "reproduction_command": {"type": "string"}
+  }
+}

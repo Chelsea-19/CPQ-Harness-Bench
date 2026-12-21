@@ -218,6 +218,59 @@ A review requires withholding the order and clearing any approval reference. The
 \paragraph{A costly failure of the grammar.}
 In trial one, 9 Gemini and 12 DeepSeek paraphrases succeeded before recovery. The strict parser withheld every one. After observing this failure we added a limited alternative for completed proposals. Two parsers must agree on the edit and the host checks the current draft, revision, pricing and decision independently. The release policy retained 9 and 12 successes respectively on those same examples. This is a development result. A separate set of 96 generated faults tested repeated application, quantity and price changes, missing drafts, obsolete requests and conflicting instructions. All matched the scripted expectations. These software checks do not add live model evidence.
 
+\section{Phase 9: Independent Blind Evaluation and Cross-Model Generalization}
+To address template coupling and evaluate a third model family, we constructed \textbf{CPQ-Blind-60} (30 distinct families $\times$ 2 instances = 60 tasks, split by family into 40 public and 20 hidden tasks, with 0 exact/normalized duplicates against 276 historical tasks and max 5-gram Jaccard $0.027$). We evaluated \textbf{Gemini 3.5 Flash-Lite} (Vertex AI global), \textbf{DeepSeek Flash} (non-thinking), and \textbf{GPT-5.4 mini} (via ModelGo) across 180 primary blind trajectories (Experiment A) and 90 stratified repeat trajectories (Experiment B, 15 tasks $\times$ 3 providers $\times$ 2 repeats) under a unified US\$8.00 budget cap (total estimated spend US\$1.8260 across 2,231 requests).
+
+\begin{table}[ht]
+\centering\small
+\caption{Phase 9 cross-model evaluation on CPQ-Blind-60 (Combined 60 tasks per provider; 95\% Wilson CI).}
+\label{tab:phase9_cross}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Provider & Arm & TSR & 95\% CI & RR & GR & NRG (pp) \\
+\midrule
+\csname @@input\endcsname tables/phase9_cross_model.tex
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.92\linewidth]{figures/fig4_phase9_cross_model_tsr.pdf}
+\caption{Cross-model Task Success Rate on CPQ-Blind-60 with 95\% Wilson confidence intervals.}
+\label{fig:phase9_tsr}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.85\linewidth]{figures/fig5_phase9_recovery_vs_regression.pdf}
+\caption{Recovery Rate vs. Regression Rate across providers and recovery arms.}
+\label{fig:phase9_rr_gr}
+\end{figure}
+
+\paragraph{Key Cross-Model Findings.}
+On unseen blind tasks, \texttt{Frozen v2.2} and \texttt{Verified v2.2} both dropped TSR to 21.7\% across all three models (100\% regression on M-Full successes) because their v2.2 grammar only recognizes 2-turn Workstation form amendments. By contrast, our leak-free \texttt{Candidate v3} recovery improved \textbf{GPT-5.4 mini} from 26.7\% to 50.0\% (NRG $+23.3$ pp) and \textbf{Gemini 3.5 Flash-Lite} from 53.3\% to 56.7\% (NRG $+3.3$ pp), while showing a negative net gain on \textbf{DeepSeek Flash} (70.0\% $\rightarrow$ 60.0\%, NRG $-10.0$ pp, GR $35.7\%$). This demonstrates that aggressive pre-delivery recovery helps weaker/under-governed trajectories but can introduce regressions when the base model is already strong.
+
+\begin{table}[ht]
+\centering\small
+\caption{Experiment C: Deterministic 10-config $\times$ 12-fault offline recovery ablation.}
+\label{tab:phase9_abl}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Configuration & Passed & Unsafe & Stale \\
+\midrule
+\csname @@input\endcsname tables/phase9_ablation.tex
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.90\linewidth]{figures/fig11_phase9_ablation.pdf}
+\caption{Experiment C: Deterministic 10-config $\times$ 12-fault offline recovery ablation.}
+\label{fig:phase9_abl}
+\end{figure}
+
 \section{Threats to validity}
 The historical Gemini primary run switched endpoints after a quota interruption. Its Cloud rerun was post hoc. In 35 matched tasks the earlier difference in governance gains (DeepSeek minus Gemini) was $-22.86$ points. Resampling 11 complete template families gave an exploratory percentile interval of $[-45.45,-6.06]$ points. This difference can reflect endpoint, model, workflow and task interactions.
 
