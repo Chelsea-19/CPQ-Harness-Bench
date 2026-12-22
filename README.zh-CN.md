@@ -1,3 +1,6 @@
+> **v3.1 · 何时应干预报价？** [交互实验](https://chelsea-19.github.io/CPQ-Harness-Bench/) · [论文](paper/main.pdf) · [复现指南](docs/PHASE91.md)
+> 三条路线共 180 次任务，每次重建的成功数均高于选择性恢复。后者相对同等转人工基线分别净增 0、2、0 次成功。GPT-5.4 mini 来自 ModelGo 网关。旧版评测存在误判，以下为历史材料。
+
 # CPQ-Harness-Bench
 
 **面向有状态企业级报价工作流的 AI Agent 评测与治理基准。**

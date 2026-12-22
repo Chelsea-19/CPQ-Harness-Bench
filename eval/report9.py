@@ -230,8 +230,23 @@ def main(check_only: bool = False) -> int:
         rep_path = DEST / "report.json"
         if not rep_path.exists():
             print("Phase 9 report.json not yet generated (run live experiments first).")
-            return 0
-        json.loads(rep_path.read_text(encoding="utf-8"))
+            return 1
+        import hashlib
+        manifest = json.loads((DEST.parent.parent / "protocol/archive9.json").read_text())
+        for name, expected in manifest.items():
+            file = DEST / name
+            if not file.exists() or hashlib.sha256(file.read_bytes().replace(b"\r\n",b"\n")).hexdigest() != expected:
+                return 1
+        report = json.loads(rep_path.read_text(encoding="utf-8"))
+        rows = json.loads((DEST / "public_40.json").read_text(encoding="utf8"))
+        for provider in PROVIDERS:
+            subset = [r for r in rows if r["provider"] == provider]
+            if len(subset) != 40:
+                return 1
+            for arm in ARMS:
+                num = sum(r.get("arms",{}).get(arm,{}).get("success",False) for r in subset)
+                if report["splits"]["public_40"][provider][arm]["metrics"]["tsr"] != num / 40:
+                    return 1
         print("Phase 9 report.json verified.")
         return 0
     return 0

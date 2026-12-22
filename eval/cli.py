@@ -44,8 +44,11 @@ def cmd_validate_protocol(_args: argparse.Namespace | None) -> int:
             fp = ROOT / fname
             if rel.endswith("phase4_design.json") and fname in ("agents/tools.py", "agents/variants.py"):
                 fp = ROOT / "protocol/v2_sources" / (fp.name + ".txt")
+            if rel.endswith("phase9_design.json") and (ROOT/"protocol/v30"/(fp.name+".txt")).exists():
+                fp = ROOT/"protocol/v30"/(fp.name+".txt")
             if not fp.exists():
-                continue
+                print("Missing source", fname)
+                return 1
             actual = hashlib.sha256(fp.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
             if actual != expected:
                 print(f"FAIL {rel}: {fname}")
@@ -199,6 +202,11 @@ def main() -> int:
     sub.add_parser("recover", help="Replay the five revised-order failures offline").set_defaults(func=recovery_demo)
     sub.add_parser("doctor", help="Check offline environment, providers, and conformance").set_defaults(func=cmd_doctor)
     sub.add_parser("ablation", help="Run deterministic 10-config x 12-fault offline ablation").set_defaults(func=cmd_ablation)
+    from eval.study91 import command
+    for action in ("rescore", "verify", "reproduce", "regenerate-paper-tables"):
+        option = sub.add_parser(action, help="Phase 9.1 offline audit from repository root")
+        option.add_argument("--offline", action="store_true")
+        option.set_defaults(func=command)
     args = parser.parse_args()
     return int(args.func(args))
 

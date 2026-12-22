@@ -59,4 +59,5 @@ jobs:
           python -m eval.recovery_stress --check
           python -m scripts.publish_phase8 --check
           python -m eval.report9 --check
+          cpq-bench verify
           python -m scripts.publish_phase9 --check

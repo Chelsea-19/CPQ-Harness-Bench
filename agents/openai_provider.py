@@ -26,14 +26,17 @@ class OpenAIProviderClient(BaseLLMClient):
         budget: BudgetV3,
         episode: str,
         api_key: str | None = None,
-        base_url: str = DEFAULT_MODELGO_BASE_URL,
+        base_url: str = "https://api.openai.com/v1",
         model: str = DEFAULT_OPENAI_MODEL,
         reasoning_effort: str = "none",
         tier: str = "primary",
     ) -> None:
         self.budget = budget
         self.episode = episode
-        self._api_key = api_key if api_key is not None else os.environ.get("OPENAI_API_KEY", "")
+        if base_url.rstrip("/") not in ("https://api.openai.com/v1", DEFAULT_MODELGO_BASE_URL):
+            raise ValueError("Unsupported endpoint")
+        variable = "MODELGO_API_KEY" if base_url.rstrip("/") == DEFAULT_MODELGO_BASE_URL else "OPENAI_API_KEY"
+        self._api_key = api_key if api_key is not None else os.environ.get(variable, "")
         self.base_url = base_url.rstrip("/")
         self.model_name = model
         self.reasoning_effort = reasoning_effort
@@ -41,7 +44,7 @@ class OpenAIProviderClient(BaseLLMClient):
         self.calls: list[dict[str, Any]] = []
         self.model_versions_seen: set[str] = set()
         self.request_ids: list[str] = []
-        self._client = OpenAI(api_key=self._api_key or "missing", base_url=self.base_url, timeout=90.0)
+        self._client = OpenAI(api_key=self._api_key or "missing", base_url=self.base_url, timeout=90.0, max_retries=0)
 
     def __repr__(self) -> str:
         return f"OpenAIProviderClient(model={self.model_name!r}, base_url={self.base_url!r}, episode={self.episode!r})"
@@ -61,11 +64,11 @@ class OpenAIProviderClient(BaseLLMClient):
             raise RuntimeError("Missing OPENAI_API_KEY in memory.")
 
         start = time.monotonic()
-        est_in = max(128, len(json.dumps(messages, ensure_ascii=False).encode("utf-8")) // 3 + 256)
+        est_in = max(128, len(json.dumps([messages, tools]).encode("utf-8")) + 1024)
         kwargs: dict[str, Any] = {
             "model": self.model_name,
             "messages": messages,
-            "max_tokens": max_tokens,
+            "max_completion_tokens": max_tokens,
             "temperature": temperature,
         }
         if self.reasoning_effort:

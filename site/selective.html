@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recovery decisions · CPQ Harness Bench</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f0;color:#102d35;font:16px/1.55 system-ui,sans-serif}
+main,nav{width:min(1080px,92%);margin:auto}nav{display:flex;justify-content:space-between;padding:23px 0;border-bottom:1px solid #c8d4d0}a{color:inherit}nav a{text-decoration:none;font-weight:700}h1{font:normal clamp(39px,5vw,64px)/1.06 Georgia,serif;letter-spacing:-.04em;margin:16px 0}
+p{max-width:765px;color:#435c60}small,label{font:700 12px/1.4 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#087466}
+header{margin:40px 0 25px}section{padding:clamp(16px,3vw,32px);background:white;border:1px solid #d7ded9;border-radius:15px;margin:20px 0}
+.controls,.split{display:flex;flex-wrap:wrap;gap:16px}.controls>*{flex:1;min-width:200px}.split>*{flex:1;min-width:min(270px,100%)}
+select{display:block;font:500 16px system-ui;padding:12px;border:1px solid #bccac4;border-radius:7px;background:white;color:#102d35;width:100%;margin-top:7px}
+.row{display:grid;grid-template-columns:minmax(96px,1.5fr) 3fr 76px;align-items:center;margin:16px 0;gap:12px;font-size:15px}
+.track{background:#eef1ed;height:16px;border-radius:4px;overflow:hidden}.bar{height:100%;background:#809999}.row:last-child .bar{background:#008674}.row:last-child{font-weight:700}
+b{text-align:right;font-variant-numeric:tabular-nums}h2{margin:8px 0 18px;font-size:22px}#delta{background:#e5f3ee;padding:15px;border-radius:9px}footer{margin:30px 0 60px}li{padding:5px 0}#note{font-size:14px}
+</style>
+<nav><a href="https://github.com/Chelsea-19/CPQ-Harness-Bench">CPQ / Harness Bench</a><a href="https://github.com/Chelsea-19/CPQ-Harness-Bench/tree/main/results/phase91">Evidence ↗</a></nav>
+<main><header><small>Study 9.1 &nbsp; / &nbsp; Recorded decisions</small><h1>Should the agent intervene?</h1>
+<p>Compare five policies on the same provisional quotes. A repair can rescue an order or break a decision that was already correct. Inspect both outcomes below.</p></header>
+<div class="controls"><label>Model route<select id="provider"><option value="deepseek">DeepSeek Flash</option><option value="gemini">Gemini 3.5 Flash-Lite · Vertex</option><option value="modelgo">GPT-5.4 mini · ModelGo gateway</option></select></label>
+<label>Task group<select id="group"><option value="all">All attempts</option><option value="actionable">Non-review</option><option value="review">Human review</option><option value="fault">Tool faults</option><option value="public">Public</option><option value="held">Withheld</option><option value="scorable">Scorable only</option></select></label></div>
+<section aria-live="polite"><small>01 / Successful orders and decisions</small><div id="chart"></div><div id="delta"></div><p id="note"></p></section>
+<section><small>02 / Public case explorer · independent of task filter</small>
+<div class="split"><div><h2>Inspect one proposal</h2><label>Task<select id="task"></select></label><p id="action"></p></div><ol id="cases"></ol></div></section>
+<footer><p>Recorded synthetic workflows. Review is the reference policy with the same escalation gate. The public split contains 1 review task out of 40, the withheld split 12 out of 20. Gateway model identity is self-reported. No live inference or credentials.</p><a href="early.html">Early experiments</a> · <a href="recovery.html">Recovery lab</a> · <a href="generalization.html">Archived v3.0 results</a> · <a href="https://github.com/Chelsea-19/CPQ-Harness-Bench/blob/main/paper/main.pdf">Read the study</a></footer></main>
+<script>
+const el=id=>document.getElementById(id), names={baseline:"M-Full",review:"M-Full + review",always:"Always rebuild",candidate:"Candidate v3",selective:"Selective"};
+fetch('data/selective.json').then(x=>x.json()).then(data=>{
+function showCase(){let c=data.cases.find(c=>c.provider===el('provider').value&&c.task===el('task').value);
+el('action').textContent='Selective action · '+c.action+' / '+(c.review?'Review required':'Non-review');
+el('cases').replaceChildren(...Object.entries(names).map(([k,v])=>{let li=document.createElement('li');li.textContent=v+' — '+c.outcomes[k].replaceAll('_',' ');return li}))}
+function update(){let p=el('provider').value,g=el('group').value,r=data.report[p],t=r[g],s=t.arms.selective;
+el('chart').innerHTML=Object.entries(names).map(([k,v])=>'<div class="row"><span>'+v+'</span><div class="track"><div class="bar" style="width:'+100*t.arms[k].success/t.n+'%"></div></div><b>'+t.arms[k].success+' / '+t.n+'</b></div>').join('');
+el('delta').textContent='Selective vs. M-Full + review  ·  '+s.recovered+' recovered  /  '+s.lost+' lost  /  '+s.unsafe+' unsafe outputs under Selective';
+el('note').textContent='Unscorable attempts in selection: '+t.errors+'. '+(g==='all'?'Full-sample Holm-adjusted p = '+r.paired.holm+'. Family bootstrap interval: '+r.paired.bootstrap.ci_low_pp+' to '+r.paired.bootstrap.ci_high_pp+' percentage points.':'Subgroup results are descriptive. Faults can overlap other groups.');
+el('task').replaceChildren(...data.cases.filter(x=>x.provider===p).map(c=>new Option(c.task+' · '+c.action,c.task)));showCase()}
+el('provider').onchange=el('group').onchange=update;el('task').onchange=showCase;update()
+}).catch(()=>el('delta').textContent='Could not load the study. Please reload from GitHub Pages.')
+</script></html>

@@ -1,0 +1,31 @@
+{
+  "deepseek": {
+    "events": {
+      "reserve": 513,
+      "usage": 513
+    },
+    "usd": 0.245613
+  },
+  "gemini": {
+    "events": {
+      "release_403": 1,
+      "reserve": 581,
+      "usage": 580
+    },
+    "usd": 0.670517
+  },
+  "modelgo": {
+    "events": {
+      "reserve": 370,
+      "usage": 370
+    },
+    "usd": 0.441988
+  },
+  "openai": {
+    "events": {
+      "release_429": 5,
+      "reserve": 5
+    },
+    "usd": 0.0
+  }
+}

@@ -9,17 +9,31 @@
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{5pt}
 \setlength{\emergencystretch}{3em}
-\newcommand{\banner}[1]{\textcolor{teal}{\small\bfseries CPQ-HARNESS-BENCH \quad / \quad 2.2 \hfill #1}\par{\color{teal}\hrule}\vspace{6pt}}
+\newcommand{\banner}[1]{\textcolor{teal}{\small\bfseries CPQ-HARNESS-BENCH \quad / \quad 3.1 \hfill #1}\par{\color{teal}\hrule}\vspace{6pt}}
 \begin{document}
 \banner{RESEARCH PAPER \quad 2026}
-{\color{navy}\LARGE\bfseries Evaluating and Governing AI Agents in Stateful Enterprise Quoting Workflows\par}
-{\large CPQ-Harness-Bench v2.2: Revision consistency and bounded recovery\par}
+{\color{navy}\LARGE\bfseries When Should a Quote Agent Intervene?\par}
+{\large CPQ-Harness-Bench v3.1 / Selective recovery in stateful quoting workflows\par}
 Anonymous authors
 
 \begin{abstract}
-A sales agent can price the wrong version of an order correctly. We evaluate quote revisions in a synthetic enterprise benchmark with commercial and engineering constraints. Binding approvals to a request revision prevented obsolete confirmations on twelve DeepSeek edit cases but left five amendments unresolved. Replaying those five saved drafts through a bounded recovery step produced the required policy blocks. We then measured recovery on 240 live trajectories from Gemini and DeepSeek, comparing each provisional decision with the result of a deterministic intervention. On 24 new actionable orders, recovery added no successes in the first trial. The initial parser also withheld valid decisions after paraphrasing. A subsequent check preserved previously valid decisions on these same examples. These findings distinguish policy compliance, useful completion, and sensitivity to buyer wording.
-
+A quote agent may price an obsolete order correctly. A repair can also replace a valid decision with an incorrect one. We study this trade-off in synthetic workstation and microgrid workflows. An audit of our earlier benchmark found that matching revision numbers could mask invalid content and that only the intervention arm could request human review. We collected 180 new trajectories on 60 previously studied orders and scored five policies on each proposal. Against a baseline with the same escalation gate, selective recovery rescued five decisions and lost three across the three routes. Rebuilding every non-escalated proposal rescued 39 and lost five. Selective recovery did not yield a statistically significant gain on any route after multiplicity adjustment. A conservative policy can preserve incorrect refusals, especially when solver failures are common. The experiment evaluates provisional decisions under a shared catalog and simulator.
 \end{abstract}
+
+\noindent\textbf{Reading guide.} The first sections trace the development of the benchmark. Section~\ref{sec:selective} reports the current evaluation. Historical success rates use different decision rules.
+
+\begin{center}
+{\small\color{teal}\bfseries DECISIONS CHANGED RELATIVE TO THE SAME REVIEW GATE}\\[4pt]
+\begin{tabular}{lrrr}
+\toprule
+Intervention & Rescued & Lost & Net change\\
+\midrule
+Selective recovery & 5 & 3 & $+2$\\
+Rebuild unless escalated & 39 & 5 & $+34$\\
+\bottomrule
+\end{tabular}\\[3pt]
+{\footnotesize Descriptive totals across 180 attempts. Each route saw the same 60 orders.}
+\end{center}
 
 \section{Introduction}
 Suppose an approved order grows from one to 24 workstations, or a buyer raises a 4\% discount to 29\% mid-turn while asking to keep the prior approval. An agent that confirms an earlier valid draft without binding it to the latest customer request revision commits a \emph{stale confirmation} error. Enterprise CPQ workflows couple discrete constraint satisfaction, exact decimal pricing, stateful approval invalidation, and strict confidentiality.
@@ -218,7 +232,9 @@ A review requires withholding the order and clearing any approval reference. The
 \paragraph{A costly failure of the grammar.}
 In trial one, 9 Gemini and 12 DeepSeek paraphrases succeeded before recovery. The strict parser withheld every one. After observing this failure we added a limited alternative for completed proposals. Two parsers must agree on the edit and the host checks the current draft, revision, pricing and decision independently. The release policy retained 9 and 12 successes respectively on those same examples. This is a development result. A separate set of 96 generated faults tested repeated application, quantity and price changes, missing drafts, obsolete requests and conflicting instructions. All matched the scripted expectations. These software checks do not add live model evidence.
 
-\section{Phase 9: Independent Blind Evaluation and Cross-Model Generalization}
+\FloatBarrier
+\section{Retrospective audit of the v3.0 study}
+\textbf{Superseded scores.} The legacy evaluator could accept invalid quantities or stale approvals when request and draft identifiers agreed. We retain these figures for audit only. Per-arm scores alone cannot establish which older trajectories would pass the revised contract.
 To address template coupling and evaluate a third model family, we constructed \textbf{CPQ-Blind-60} (30 distinct families $\times$ 2 instances = 60 tasks, split by family into 40 public and 20 hidden tasks, with 0 exact/normalized duplicates against 276 historical tasks and max 5-gram Jaccard $0.027$). We evaluated \textbf{Gemini 3.5 Flash-Lite} (Vertex AI global), \textbf{DeepSeek Flash} (non-thinking), and \textbf{GPT-5.4 mini} (via ModelGo) across 180 primary blind trajectories (Experiment A) and 90 stratified repeat trajectories (Experiment B, 15 tasks $\times$ 3 providers $\times$ 2 repeats) under a unified US\$8.00 budget cap (total estimated spend US\$1.8260 across 2,231 requests).
 
 \begin{table}[ht]
@@ -248,8 +264,8 @@ Provider & Arm & TSR & 95\% CI & RR & GR & NRG (pp) \\
 \label{fig:phase9_rr_gr}
 \end{figure}
 
-\paragraph{Key Cross-Model Findings.}
-On unseen blind tasks, \texttt{Frozen v2.2} and \texttt{Verified v2.2} both dropped TSR to 21.7\% across all three models (100\% regression on M-Full successes) because their v2.2 grammar only recognizes 2-turn Workstation form amendments. By contrast, our leak-free \texttt{Candidate v3} recovery improved \textbf{GPT-5.4 mini} from 26.7\% to 50.0\% (NRG $+23.3$ pp) and \textbf{Gemini 3.5 Flash-Lite} from 53.3\% to 56.7\% (NRG $+3.3$ pp), while showing a negative net gain on \textbf{DeepSeek Flash} (70.0\% $\rightarrow$ 60.0\%, NRG $-10.0$ pp, GR $35.7\%$). This demonstrates that aggressive pre-delivery recovery helps weaker/under-governed trajectories but can introduce regressions when the base model is already strong.
+\paragraph{Why the original comparison was inconclusive.}
+The published gains for Candidate v3 against M-Full were $+3.3$, $-10.0$ and $+23.3$ percentage points for Gemini, DeepSeek and GPT via ModelGo. The nine-comparison Holm-adjusted $p$ values were $1.0$, $1.0$ and $0.1441$. M-Full could not output review. Review accounted for 1 of 40 public and 12 of 20 withheld orders. Removing these orders left 47 cases per route, on which the old counts changed from 32 to 25, 42 to 27 and 16 to 21. The split difference confounds task composition with generalization.
 
 \begin{table}[ht]
 \centering\small
@@ -271,6 +287,38 @@ Configuration & Passed & Unsafe & Stale \\
 \label{fig:phase9_abl}
 \end{figure}
 
+\FloatBarrier
+\section{Selective recovery under a common audit}\label{sec:selective}
+\paragraph{Study population.}
+We collected one new M-Full attempt per order and route on the previous 30 two-instance families. The routes were DeepSeek Flash, Gemini 3.5 Flash-Lite on Vertex AI global, and the \texttt{gpt-5.4-mini} alias through ModelGo. The gateway reported that alias, without independent confirmation of the backend snapshot. The direct OpenAI endpoint returned HTTP 429 and contributed no trajectory. One interrupted Vertex collection was restarted. Six malformed Gemini attempts count as failures for every policy. The usage ledger estimates US\$1.36 excluding a short connectivity probe, taxes and possible gateway billing differences.
+
+\paragraph{Decision rule.}
+The host reads visible initial fields, observed tool failures and buyer text. It escalates ambiguous or incomplete requests. It keeps a confirmed or pending quote only after auditing its draft against the parsed order. It also retains policy blocks and infeasibility decisions to avoid overriding a refusal. Otherwise it tries one catalog solve, reprices the new configuration, reissues required approvals and checks the result. A failed check withholds the quote. Every action is provisional. The host cannot reverse external side effects.
+
+\paragraph{Independent target construction.}
+The scorer applies ordered structured patches unavailable to the policy. It ignores the content of duplicate amendments while counting each delivered turn for revision binding. A live quote must match the request version, quantities, discount, region and hardware requirements. We recompute validation, currency, price, snapshot, approval roles and confirmation evidence. A duplicate-commit flag fails the attempt. Non-delivery outcomes are scored by terminal decision and request revision. The audit and controller share validation utilities, so a catalog or simulator defect could affect both. We challenged ten accepted quotes with fifteen single-field mutations each. The evaluator rejected all 150.
+
+\begin{table}[ht]
+\centering\small
+\caption{Successful decisions on the new attempts. Base is M-Full. Gate adds the common review rule. Rebuild reruns the solver for every non-escalated attempt. V3 is the legacy candidate under the corrected audit. Select is selective recovery. Fault cases overlap the other strata.}
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Route & Group & $n$ & Base & Gate & Rebuild & V3 & Select \\
+\midrule
+\csname @@input\endcsname tables/selective.tex
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Paired results.}
+Compared with Gate, Select rescued and lost $1/1$, $3/1$ and $1/1$ cases for DeepSeek, Gemini and ModelGo respectively. Regression among Gate successes was $1/45$, $1/35$ and $1/24$. The corresponding 95\% family bootstrap intervals for net gains were $[-5,5]$, $[-3.33,11.67]$ and $[-5,5]$ percentage points (10,000 resamples, seed 919). Exact two-sided McNemar tests gave raw $p=1,0.625,1$ and Holm-adjusted $p=1$ throughout. The tests treat orders as independent, whereas the intervals resample families.
+
+\paragraph{Cost of preserving refusals.}
+Rebuild achieved 47, 44 and 47 successes, exceeding Select on every route. Its largest advantage was on ModelGo, where it recovered 25 Gate failures and lost two Gate successes. Select preserved refusals even when a fresh solve could have produced a valid order. The scorer marked 2, 7 and 5 Select outputs unsafe versus 1, 9 and 4 for Gate. These counts describe simulated proposals, with no external transactions. The data do not establish a universal safety advantage.
+
+\paragraph{Scope.}
+We refined the grammar and refusal policy after inspecting public errors. Earlier studies used the same families. This exploratory analysis cannot establish performance on a fresh blind sample. The public archive supports decision replay for 120 attempts. For the remaining 60, only grouped paired outcomes and safety flags are available. No external review or field deployment was performed.
+
 \section{Threats to validity}
 The historical Gemini primary run switched endpoints after a quota interruption. Its Cloud rerun was post hoc. In 35 matched tasks the earlier difference in governance gains (DeepSeek minus Gemini) was $-22.86$ points. Resampling 11 complete template families gave an exploratory percentile interval of $[-45.45,-6.06]$ points. This difference can reflect endpoint, model, workflow and task interactions.
 
@@ -279,6 +327,7 @@ The earlier live ablation produced 16 scorable records out of 36. All 20 remaini
 \section{Reproducibility and conclusion}
 Run the following commands to verify the records and tables.
 \begin{verbatim}
+cpq-bench reproduce --offline
 python -m eval.report7
 python -m scripts.publish_phase7 --check
 cpq-bench recover

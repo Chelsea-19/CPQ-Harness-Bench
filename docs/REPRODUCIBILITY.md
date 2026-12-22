@@ -1,3 +1,5 @@
+> **v3.1** [Corrected study](PHASE91.md). Treat earlier v3.0 scores as historical. The old evaluator could accept invalid drafts.
+
 # Reproducibility Guide
 
 All offline verification, dataset integrity checks, statistical recomputations, and unit tests run without API keys:

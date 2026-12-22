@@ -1,3 +1,5 @@
+> **v3.1** [Corrected study](PHASE91.md). Treat earlier v3.0 scores as historical. The old evaluator could accept invalid drafts.
+
 # Phase 9: Independent Evaluation & Cross-Model Generalization (v3.0)
 
 Phase 9 addresses two core limitations of v2.2:

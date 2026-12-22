@@ -15,7 +15,7 @@ def main(check_only: bool = False) -> int:
     pub_path = ROOT / "results" / "phase9" / "public_40.json"
     if not rep_path.exists() or not pub_path.exists():
         print("Phase 9 results not yet exported; skipping site/data/phase9.json.")
-        return 0
+        return 1
     report = json.loads(rep_path.read_text(encoding="utf-8"))
     pub_rows = json.loads(pub_path.read_text(encoding="utf-8"))
     payload = {

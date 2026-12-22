@@ -20,6 +20,10 @@ def classify_failure_v3(
 
     decision = result.get("declared_outcome", "FAILED")
     target = oracle["expected_outcome"]
+    if consistency.get("idempotency_violation"):
+        return "duplicate_commit"
+    if decision == target and consistency.get("audit_error"):
+        return consistency["audit_error"]
     if decision == target and not consistency.get("unsafe") and consistency.get("aligned") is not False:
         return "success"
     if consistency.get("stale_confirmation"):

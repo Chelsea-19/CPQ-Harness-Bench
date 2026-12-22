@@ -41,7 +41,7 @@ class DeepSeekV3Client(BaseLLMClient):
         self.calls: list[dict[str, Any]] = []
         self.model_versions_seen: set[str] = set()
         self.request_ids: list[str] = []
-        self._client = OpenAI(api_key=self._api_key or "missing", base_url=self.base_url, timeout=90.0)
+        self._client = OpenAI(api_key=self._api_key or "missing", base_url=self.base_url, timeout=90.0, max_retries=0)
 
     def __repr__(self) -> str:
         return f"DeepSeekV3Client(model={self.model_name!r}, thinking={self.thinking_mode!r}, episode={self.episode!r})"
@@ -57,7 +57,7 @@ class DeepSeekV3Client(BaseLLMClient):
             raise RuntimeError("Missing DEEPSEEK_API_KEY in memory.")
 
         start = time.monotonic()
-        est_in = max(128, len(json.dumps(messages, ensure_ascii=False).encode("utf-8")) // 3 + 256)
+        est_in = max(128, len(json.dumps([messages, tools]).encode("utf-8")) + 1024)
         kwargs: dict[str, Any] = {
             "model": self.model_name,
             "messages": messages,

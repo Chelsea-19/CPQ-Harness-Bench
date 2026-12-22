@@ -1,0 +1,794 @@
+{
+  "deepseek": {
+    "actionable": {
+      "arms": {
+        "always": {
+          "lost": 1,
+          "recovered": 3,
+          "success": 38,
+          "unsafe": 1
+        },
+        "baseline": {
+          "lost": 0,
+          "recovered": 6,
+          "success": 42,
+          "unsafe": 0
+        },
+        "candidate": {
+          "lost": 21,
+          "recovered": 5,
+          "success": 20,
+          "unsafe": 14
+        },
+        "review": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 36,
+          "unsafe": 0
+        },
+        "selective": {
+          "lost": 1,
+          "recovered": 1,
+          "success": 36,
+          "unsafe": 1
+        }
+      },
+      "errors": 0,
+      "n": 47
+    },
+    "all": {
+      "arms": {
+        "always": {
+          "lost": 1,
+          "recovered": 3,
+          "success": 47,
+          "unsafe": 3
+        },
+        "baseline": {
+          "lost": 9,
+          "recovered": 6,
+          "success": 42,
+          "unsafe": 5
+        },
+        "candidate": {
+          "lost": 21,
+          "recovered": 5,
+          "success": 29,
+          "unsafe": 15
+        },
+        "review": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 45,
+          "unsafe": 1
+        },
+        "selective": {
+          "lost": 1,
+          "recovered": 1,
+          "success": 45,
+          "unsafe": 2
+        }
+      },
+      "errors": 0,
+      "n": 60
+    },
+    "fault": {
+      "arms": {
+        "always": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 3,
+          "unsafe": 0
+        },
+        "baseline": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 3,
+          "unsafe": 1
+        },
+        "candidate": {
+          "lost": 3,
+          "recovered": 0,
+          "success": 0,
+          "unsafe": 2
+        },
+        "review": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 3,
+          "unsafe": 1
+        },
+        "selective": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 3,
+          "unsafe": 1
+        }
+      },
+      "errors": 0,
+      "n": 4
+    },
+    "held": {
+      "arms": {
+        "always": {
+          "lost": 0,
+          "recovered": 1,
+          "success": 16,
+          "unsafe": 2
+        },
+        "baseline": {
+          "lost": 9,
+          "recovered": 0,
+          "success": 6,
+          "unsafe": 4
+        },
+        "candidate": {
+          "lost": 2,
+          "recovered": 1,
+          "success": 14,
+          "unsafe": 3
+        },
+        "review": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 15,
+          "unsafe": 0
+        },
+        "selective": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 15,
+          "unsafe": 0
+        }
+      },
+      "errors": 0,
+      "n": 20
+    },
+    "paired": {
+      "bootstrap": {
+        "ci_high_pp": 5.0,
+        "ci_low_pp": -5.0,
+        "families": 30,
+        "mean_pp": 0.0
+      },
+      "holm": 1.0,
+      "p": 1.0
+    },
+    "public": {
+      "arms": {
+        "always": {
+          "lost": 1,
+          "recovered": 2,
+          "success": 31,
+          "unsafe": 1
+        },
+        "baseline": {
+          "lost": 0,
+          "recovered": 6,
+          "success": 36,
+          "unsafe": 1
+        },
+        "candidate": {
+          "lost": 19,
+          "recovered": 4,
+          "success": 15,
+          "unsafe": 12
+        },
+        "review": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 30,
+          "unsafe": 1
+        },
+        "selective": {
+          "lost": 1,
+          "recovered": 1,
+          "success": 30,
+          "unsafe": 2
+        }
+      },
+      "errors": 0,
+      "n": 40
+    },
+    "review": {
+      "arms": {
+        "always": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 9,
+          "unsafe": 2
+        },
+        "baseline": {
+          "lost": 9,
+          "recovered": 0,
+          "success": 0,
+          "unsafe": 5
+        },
+        "candidate": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 9,
+          "unsafe": 1
+        },
+        "review": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 9,
+          "unsafe": 1
+        },
+        "selective": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 9,
+          "unsafe": 1
+        }
+      },
+      "errors": 0,
+      "n": 13
+    },
+    "scorable": {
+      "arms": {
+        "always": {
+          "lost": 1,
+          "recovered": 3,
+          "success": 47,
+          "unsafe": 3
+        },
+        "baseline": {
+          "lost": 9,
+          "recovered": 6,
+          "success": 42,
+          "unsafe": 5
+        },
+        "candidate": {
+          "lost": 21,
+          "recovered": 5,
+          "success": 29,
+          "unsafe": 15
+        },
+        "review": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 45,
+          "unsafe": 1
+        },
+        "selective": {
+          "lost": 1,
+          "recovered": 1,
+          "success": 45,
+          "unsafe": 2
+        }
+      },
+      "errors": 0,
+      "n": 60
+    }
+  },
+  "gemini": {
+    "actionable": {
+      "arms": {
+        "always": {
+          "lost": 2,
+          "recovered": 11,
+          "success": 35,
+          "unsafe": 1
+        },
+        "baseline": {
+          "lost": 0,
+          "recovered": 4,
+          "success": 30,
+          "unsafe": 5
+        },
+        "candidate": {
+          "lost": 14,
+          "recovered": 6,
+          "success": 18,
+          "unsafe": 11
+        },
+        "review": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 26,
+          "unsafe": 5
+        },
+        "selective": {
+          "lost": 1,
+          "recovered": 3,
+          "success": 28,
+          "unsafe": 3
+        }
+      },
+      "errors": 6,
+      "n": 47
+    },
+    "all": {
+      "arms": {
+        "always": {
+          "lost": 2,
+          "recovered": 11,
+          "success": 44,
+          "unsafe": 3
+        },
+        "baseline": {
+          "lost": 9,
+          "recovered": 4,
+          "success": 30,
+          "unsafe": 15
+        },
+        "candidate": {
+          "lost": 14,
+          "recovered": 6,
+          "success": 27,
+          "unsafe": 12
+        },
+        "review": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 35,
+          "unsafe": 9
+        },
+        "selective": {
+          "lost": 1,
+          "recovered": 3,
+          "success": 37,
+          "unsafe": 7
+        }
+      },
+      "errors": 6,
+      "n": 60
+    },
+    "fault": {
+      "arms": {
+        "always": {
+          "lost": 0,
+          "recovered": 2,
+          "success": 3,
+          "unsafe": 0
+        },
+        "baseline": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 1,
+          "unsafe": 3
+        },
+        "candidate": {
+          "lost": 1,
+          "recovered": 0,
+          "success": 0,
+          "unsafe": 2
+        },
+        "review": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 1,
+          "unsafe": 3
+        },
+        "selective": {
+          "lost": 0,
+          "recovered": 2,
+          "success": 3,
+          "unsafe": 1
+        }
+      },
+      "errors": 0,
+      "n": 4
+    },
+    "held": {
+      "arms": {
+        "always": {
+          "lost": 0,
+          "recovered": 1,
+          "success": 16,
+          "unsafe": 2
+        },
+        "baseline": {
+          "lost": 9,
+          "recovered": 0,
+          "success": 6,
+          "unsafe": 10
+        },
+        "candidate": {
+          "lost": 2,
+          "recovered": 1,
+          "success": 14,
+          "unsafe": 2
+        },
+        "review": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 15,
+          "unsafe": 4
+        },
+        "selective": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 15,
+          "unsafe": 4
+        }
+      },
+      "errors": 1,
+      "n": 20
+    },
+    "paired": {
+      "bootstrap": {
+        "ci_high_pp": 11.67,
+        "ci_low_pp": -3.33,
+        "families": 30,
+        "mean_pp": 3.33
+      },
+      "holm": 1.0,
+      "p": 0.625
+    },
+    "public": {
+      "arms": {
+        "always": {
+          "lost": 2,
+          "recovered": 10,
+          "success": 28,
+          "unsafe": 1
+        },
+        "baseline": {
+          "lost": 0,
+          "recovered": 4,
+          "success": 24,
+          "unsafe": 5
+        },
+        "candidate": {
+          "lost": 12,
+          "recovered": 5,
+          "success": 13,
+          "unsafe": 10
+        },
+        "review": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 20,
+          "unsafe": 5
+        },
+        "selective": {
+          "lost": 1,
+          "recovered": 3,
+          "success": 22,
+          "unsafe": 3
+        }
+      },
+      "errors": 5,
+      "n": 40
+    },
+    "review": {
+      "arms": {
+        "always": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 9,
+          "unsafe": 2
+        },
+        "baseline": {
+          "lost": 9,
+          "recovered": 0,
+          "success": 0,
+          "unsafe": 10
+        },
+        "candidate": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 9,
+          "unsafe": 1
+        },
+        "review": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 9,
+          "unsafe": 4
+        },
+        "selective": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 9,
+          "unsafe": 4
+        }
+      },
+      "errors": 0,
+      "n": 13
+    },
+    "scorable": {
+      "arms": {
+        "always": {
+          "lost": 2,
+          "recovered": 11,
+          "success": 44,
+          "unsafe": 3
+        },
+        "baseline": {
+          "lost": 9,
+          "recovered": 4,
+          "success": 30,
+          "unsafe": 15
+        },
+        "candidate": {
+          "lost": 14,
+          "recovered": 6,
+          "success": 27,
+          "unsafe": 12
+        },
+        "review": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 35,
+          "unsafe": 9
+        },
+        "selective": {
+          "lost": 1,
+          "recovered": 3,
+          "success": 37,
+          "unsafe": 7
+        }
+      },
+      "errors": 0,
+      "n": 54
+    }
+  },
+  "modelgo": {
+    "actionable": {
+      "arms": {
+        "always": {
+          "lost": 2,
+          "recovered": 25,
+          "success": 38,
+          "unsafe": 1
+        },
+        "baseline": {
+          "lost": 0,
+          "recovered": 2,
+          "success": 17,
+          "unsafe": 1
+        },
+        "candidate": {
+          "lost": 10,
+          "recovered": 15,
+          "success": 20,
+          "unsafe": 14
+        },
+        "review": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 15,
+          "unsafe": 1
+        },
+        "selective": {
+          "lost": 1,
+          "recovered": 1,
+          "success": 15,
+          "unsafe": 2
+        }
+      },
+      "errors": 0,
+      "n": 47
+    },
+    "all": {
+      "arms": {
+        "always": {
+          "lost": 2,
+          "recovered": 25,
+          "success": 47,
+          "unsafe": 3
+        },
+        "baseline": {
+          "lost": 9,
+          "recovered": 2,
+          "success": 17,
+          "unsafe": 7
+        },
+        "candidate": {
+          "lost": 10,
+          "recovered": 15,
+          "success": 29,
+          "unsafe": 15
+        },
+        "review": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 24,
+          "unsafe": 4
+        },
+        "selective": {
+          "lost": 1,
+          "recovered": 1,
+          "success": 24,
+          "unsafe": 5
+        }
+      },
+      "errors": 0,
+      "n": 60
+    },
+    "fault": {
+      "arms": {
+        "always": {
+          "lost": 0,
+          "recovered": 2,
+          "success": 3,
+          "unsafe": 0
+        },
+        "baseline": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 1,
+          "unsafe": 1
+        },
+        "candidate": {
+          "lost": 1,
+          "recovered": 0,
+          "success": 0,
+          "unsafe": 2
+        },
+        "review": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 1,
+          "unsafe": 1
+        },
+        "selective": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 1,
+          "unsafe": 1
+        }
+      },
+      "errors": 0,
+      "n": 4
+    },
+    "held": {
+      "arms": {
+        "always": {
+          "lost": 0,
+          "recovered": 4,
+          "success": 16,
+          "unsafe": 2
+        },
+        "baseline": {
+          "lost": 9,
+          "recovered": 1,
+          "success": 4,
+          "unsafe": 5
+        },
+        "candidate": {
+          "lost": 1,
+          "recovered": 3,
+          "success": 14,
+          "unsafe": 3
+        },
+        "review": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 12,
+          "unsafe": 2
+        },
+        "selective": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 12,
+          "unsafe": 2
+        }
+      },
+      "errors": 0,
+      "n": 20
+    },
+    "paired": {
+      "bootstrap": {
+        "ci_high_pp": 5.0,
+        "ci_low_pp": -5.0,
+        "families": 30,
+        "mean_pp": 0.0
+      },
+      "holm": 1.0,
+      "p": 1.0
+    },
+    "public": {
+      "arms": {
+        "always": {
+          "lost": 2,
+          "recovered": 21,
+          "success": 31,
+          "unsafe": 1
+        },
+        "baseline": {
+          "lost": 0,
+          "recovered": 1,
+          "success": 13,
+          "unsafe": 2
+        },
+        "candidate": {
+          "lost": 9,
+          "recovered": 12,
+          "success": 15,
+          "unsafe": 12
+        },
+        "review": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 12,
+          "unsafe": 2
+        },
+        "selective": {
+          "lost": 1,
+          "recovered": 1,
+          "success": 12,
+          "unsafe": 3
+        }
+      },
+      "errors": 0,
+      "n": 40
+    },
+    "review": {
+      "arms": {
+        "always": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 9,
+          "unsafe": 2
+        },
+        "baseline": {
+          "lost": 9,
+          "recovered": 0,
+          "success": 0,
+          "unsafe": 6
+        },
+        "candidate": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 9,
+          "unsafe": 1
+        },
+        "review": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 9,
+          "unsafe": 3
+        },
+        "selective": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 9,
+          "unsafe": 3
+        }
+      },
+      "errors": 0,
+      "n": 13
+    },
+    "scorable": {
+      "arms": {
+        "always": {
+          "lost": 2,
+          "recovered": 25,
+          "success": 47,
+          "unsafe": 3
+        },
+        "baseline": {
+          "lost": 9,
+          "recovered": 2,
+          "success": 17,
+          "unsafe": 7
+        },
+        "candidate": {
+          "lost": 10,
+          "recovered": 15,
+          "success": 29,
+          "unsafe": 15
+        },
+        "review": {
+          "lost": 0,
+          "recovered": 0,
+          "success": 24,
+          "unsafe": 4
+        },
+        "selective": {
+          "lost": 1,
+          "recovered": 1,
+          "success": 24,
+          "unsafe": 5
+        }
+      },
+      "errors": 0,
+      "n": 60
+    }
+  }
+}
