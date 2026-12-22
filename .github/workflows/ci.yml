@@ -10,6 +10,7 @@ jobs:
   test-and-verify:
     runs-on: ${{ matrix.os }}
     strategy:
+      fail-fast: false
       matrix:
         os: [ubuntu-latest]
         python-version: ["3.10", "3.12"]
@@ -43,8 +44,7 @@ jobs:
 
       - name: Verify dataset hashes, protocol manifests, CLI, and artifact reproducibility
         run: |
-          cpq-bench verify
-          python -m eval.phase10 verify-data
+          cpq-bench verify-data
           cpq-bench validate-protocol
           cpq-bench doctor
           cpq-bench ablation
