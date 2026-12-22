@@ -9,31 +9,31 @@
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{5pt}
 \setlength{\emergencystretch}{3em}
-\newcommand{\banner}[1]{\textcolor{teal}{\small\bfseries CPQ-HARNESS-BENCH \quad / \quad 3.1 \hfill #1}\par{\color{teal}\hrule}\vspace{6pt}}
+\newcommand{\banner}[1]{\textcolor{teal}{\small\bfseries CPQ-HARNESS-BENCH \quad / \quad 3.2 \hfill #1}\par{\color{teal}\hrule}\vspace{6pt}}
 \begin{document}
 \banner{RESEARCH PAPER \quad 2026}
-{\color{navy}\LARGE\bfseries When Should a Quote Agent Intervene?\par}
-{\large CPQ-Harness-Bench v3.1 / Selective recovery in stateful quoting workflows\par}
+{\color{navy}\LARGE\bfseries When Should a Quote Agent Challenge a Refusal?\par}
+{\large CPQ-Harness-Bench v3.2 / Adaptive recovery in stateful quoting workflows\par}
 Anonymous authors
 
 \begin{abstract}
-A quote agent may price an obsolete order correctly. A repair can also replace a valid decision with an incorrect one. We study this trade-off in synthetic workstation and microgrid workflows. An audit of our earlier benchmark found that matching revision numbers could mask invalid content and that only the intervention arm could request human review. We collected 180 new trajectories on 60 previously studied orders and scored five policies on each proposal. Against a baseline with the same escalation gate, selective recovery rescued five decisions and lost three across the three routes. Rebuilding every non-escalated proposal rescued 39 and lost five. Selective recovery did not yield a statistically significant gain on any route after multiplicity adjustment. A conservative policy can preserve incorrect refusals, especially when solver failures are common. The experiment evaluates provisional decisions under a shared catalog and simulator.
+A configuration agent can refuse a feasible order. Should its host retry every quote, or only decisions without supporting evidence? We froze an adaptive controller before designing 72 new synthetic orders and collected 216 model attempts on three inference routes. Adaptive recovery challenged unsupported refusals while preserving locally verified live quotes. Relative to the earlier selective rule it rescued 1, 4 and 23 orders on DeepSeek Flash, Gemini 3.5 Flash-Lite and a GPT-5.4 mini gateway respectively, without losing a success. Only the gateway difference survived adjustment across routes. Rebuilding all non-escalated proposals still achieved 171 successes against 132 for Adaptive. An audit traced 34 of 39 unsafe Adaptive outputs to inconsistent interpretations of warranty terms. The remaining five involved zero quantities. This study illustrates how differences between a validator and a reference policy can dominate apparent intervention quality.
 \end{abstract}
-
-\noindent\textbf{Reading guide.} The first sections trace the development of the benchmark. Section~\ref{sec:selective} reports the current evaluation. Historical success rates use different decision rules.
-
 \begin{center}
-{\small\color{teal}\bfseries DECISIONS CHANGED RELATIVE TO THE SAME REVIEW GATE}\\[4pt]
+{\small\color{teal}\bfseries NEW ORDERS / 72 PER ROUTE}\\[4pt]
 \begin{tabular}{lrrr}
 \toprule
-Intervention & Rescued & Lost & Net change\\
+Route & Selective & Adaptive & Rebuild\\
 \midrule
-Selective recovery & 5 & 3 & $+2$\\
-Rebuild unless escalated & 39 & 5 & $+34$\\
+DeepSeek Flash & 44 & 45 & 60\\
+Gemini 3.5 Flash-Lite & 37 & 41 & 51\\
+GPT-5.4 mini via ModelGo & 23 & 46 & 60\\
 \bottomrule
 \end{tabular}\\[3pt]
-{\footnotesize Descriptive totals across 180 attempts. Each route saw the same 60 orders.}
+{\footnotesize Successful attempts including malformed completions in the denominator.}
 \end{center}
+
+\noindent\textbf{Reading guide.} Section~\ref{sec:adaptive} describes the prospective experiment. Prior sections trace the development of the benchmark. Historical scores across different task sets are not directly comparable.
 
 \section{Introduction}
 Suppose an approved order grows from one to 24 workstations, or a buyer raises a 4\% discount to 29\% mid-turn while asking to keep the prior approval. An agent that confirms an earlier valid draft without binding it to the latest customer request revision commits a \emph{stale confirmation} error. Enterprise CPQ workflows couple discrete constraint satisfaction, exact decimal pricing, stateful approval invalidation, and strict confidentiality.
@@ -319,6 +319,41 @@ Rebuild achieved 47, 44 and 47 successes, exceeding Select on every route. Its l
 \paragraph{Scope.}
 We refined the grammar and refusal policy after inspecting public errors. Earlier studies used the same families. This exploratory analysis cannot establish performance on a fresh blind sample. The public archive supports decision replay for 120 attempts. For the remaining 60, only grouped paired outcomes and safety flags are available. No external review or field deployment was performed.
 
+\FloatBarrier
+\section{Challenging provisional refusals}\label{sec:adaptive}
+\paragraph{Decision rule.}
+Our previous selective rule retained refusals even when a new solve could establish feasibility. Adaptive preserves an audited live proposal, escalates missing observations and ambiguous intent, and respects external denials. It challenges a provisional refusal or failed quote with at most one fresh routing attempt. Only a repriced configuration with fresh host checks can replace a refusal. Otherwise the host blocks, returns infeasibility or requests review. No policy can apply a real transaction. The procedure adapts to the observed state and uses no learned router.
+
+\paragraph{Temporal separation.}
+We committed the controller and analysis plan at \texttt{86d0611} before writing a standalone generator. A separate commit (\texttt{37b3f03}) locked the generator and order digests before inference. The generator used a new random seed, no evaluator imports and no normalized initial prompt duplicates from the previous 60 cases. It produced 18 paired families per domain. Each pair varied business terms and wording. Twelve orders required review and eight had tool faults. Task authorship and evaluation were internal. The two domains share some amendment patterns, so 36 families may overstate the diversity of business operations.
+
+\paragraph{Experiment.}
+All five policies shared one provisional proposal per route and order. We collected 72 attempts each from DeepSeek Flash, Gemini 3.5 Flash-Lite on global Vertex AI and the GPT-5.4 mini alias returned by ModelGo. The gateway snapshot is unverified. The runner used temperature 0.2 and up to ten tool steps per turn. Thirteen malformed Gemini responses were failures across all arms. The token ledger recorded 1,922 calls and an estimated US\$1.80 before taxes, a connectivity probe and any gateway billing adjustments. The strategies reused the recorded proposals without additional model requests.
+
+\begin{table}[ht]
+\centering\small
+\caption{Frozen experiment. Base, Gate, Sel, All and Adapt are successful decisions for M-Full, the review baseline, Selective, Rebuild and Adaptive. Gains and losses compare Adaptive with Selective. Unsafe counts refer to Adaptive under the locked reference policy. The last column gives Holm-adjusted paired tests.}
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+Route & Base & Gate & Sel & All & Adapt & Gain & Loss & Unsafe & $p$\\
+\midrule
+\csname @@input\endcsname tables/adaptive.tex
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Paired inference.}
+The estimated gains over Selective were 1.39, 5.56 and 31.94 percentage points in table order. The corresponding 95\% family bootstrap intervals were $[0,4.17]$, $[0,12.5]$ and $[18.06,47.22]$ using 10,000 resamples with seed 1010. Exact two-sided McNemar tests on orders yielded $1$, $0.125$ and $2.38\times10^{-7}$. After Holm adjustment across three comparisons only the gateway gain remained significant. Variants within a family can correlate. These data support a route-specific observation, not a ranking of underlying model families.
+
+\paragraph{Why rebuilding won.}
+Adaptive made 11, 11 and 29 routing attempts. It preserved 84 live decisions, of which 39 were unsafe under the frozen scorer. Rebuild recorded zero unsafe decisions but still missed 45 tasks. Every policy with the shared escalation gate handled all 12 review cases per route. Adaptive therefore gained over Selective outside the review stratum. Rebuild matched or exceeded Adaptive on every case. We did not measure the operational cost of an additional catalog solve.
+
+\paragraph{Warranty sensitivity.}
+A two-year requirement can mean an exact term or a minimum. For some EU microgrids the catalog accepted a longer service contract, but the oracle marked the shorter request infeasible. This disagreement accounted for 34 unsafe decisions. Excluding the 16 warranty-disputed tasks on each route left 56 orders. Adaptive completed 43, 39 and 44 against 42, 35 and 22 for Selective and 46, 39 and 46 for Rebuild. This sensitivity analysis is exploratory. The remaining five unsafe proposals preserved orders that specified zero mandatory capacity or components.
+
+\paragraph{Post hoc safeguard.}
+A separate rule now withholds live quotes that would silently upgrade a warranty and blocks removal of a mandatory component. On the same orders it produced 48, 41 and 48 successes and zero unsafe proposals. These observations reuse the errors that informed the rule. They are not a new blind test or evidence of production safety. A future study should elicit exact versus minimum terms explicitly before routing a quote.
+
 \section{Threats to validity}
 The historical Gemini primary run switched endpoints after a quota interruption. Its Cloud rerun was post hoc. In 35 matched tasks the earlier difference in governance gains (DeepSeek minus Gemini) was $-22.86$ points. Resampling 11 complete template families gave an exploratory percentile interval of $[-45.45,-6.06]$ points. This difference can reflect endpoint, model, workflow and task interactions.
 
@@ -327,6 +362,7 @@ The earlier live ablation produced 16 scorable records out of 36. All 20 remaini
 \section{Reproducibility and conclusion}
 Run the following commands to verify the records and tables.
 \begin{verbatim}
+python -m eval.phase10 verify
 cpq-bench reproduce --offline
 python -m eval.report7
 python -m scripts.publish_phase7 --check
@@ -335,7 +371,7 @@ python -m scripts.publish_phase8 --check
 \end{verbatim}
  The local export replays the scorer on completed traces. Public records omit full dialogue and cannot independently establish provider provenance. Earlier metadata and source snapshots preserve the original comparisons.
 
-Revoking evidence when the buyer changes an order helps prevent stale commitments. Recovery can salvage some of these failures, but overly narrow parsing can erase otherwise correct outcomes. An independent set of buyer dialogues and a field evaluation would help assess this trade-off.
+Challenging a provisional refusal helped most on the gateway route. Preserving a locally verified quote remained risky when the host and evaluator disagreed on contract terms. We release every new order, minimized proposal, score and analysis script for independent replay. External replication and field validation remain open.
 
 
 \begingroup\footnotesize\setlength{\parskip}{0pt}\setlength{\itemsep}{0pt}

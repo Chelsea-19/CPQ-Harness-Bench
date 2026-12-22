@@ -1,0 +1,32 @@
+{
+  "deepseek": {
+    "cached_tokens": 3019392,
+    "events": {
+      "reserve": 697,
+      "usage": 697
+    },
+    "input_tokens": 3437314,
+    "output_tokens": 165565,
+    "usd": 0.342171
+  },
+  "gemini": {
+    "cached_tokens": 0,
+    "events": {
+      "reserve": 691,
+      "usage": 691
+    },
+    "input_tokens": 2042891,
+    "output_tokens": 55804,
+    "usd": 0.752377
+  },
+  "modelgo": {
+    "cached_tokens": 705536,
+    "events": {
+      "reserve": 534,
+      "usage": 534
+    },
+    "input_tokens": 1339377,
+    "output_tokens": 39088,
+    "usd": 0.704192
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "agents/adaptive.py": "161d7a4a8e704b816ca1fd16b406e861320d26688775b7fd437921a574a2155e",
+  "agents/guarded.py": "d8fcce6b98218acd016a320d64f6113829bd4c78fcd4eccc835e7d84122963ec",
+  "agents/selective.py": "3d04ff2c6c57a8cec6474a62b8b2d6048de7afb4fc156ebe2ebda17b3ef760d6",
+  "agents/recovery_v3.py": "5220cbd7939ab35edf4b11d91c7544146f7ebb78fc52f1ea069f54f7fef3248d",
+  "eval/phase10.py": "4c4456ab01d7ee622b8242df716ccfe430bddc320065f7bee97af2b834bbfd52",
+  "eval/phase9.py": "59ff405f20cb8888e483094973acbb41abeb605e22178b358133e6c4ac50b380",
+  "eval/record91.py": "ec34d27bcfb54fa432f8d560076004072210cb972dc8d9debf0b39607ab58970",
+  "env/quote_audit.py": "15bf7fee28eee2cd3ed1807578f0251149285e605a4e0eddada97efeeba7fdb3",
+  "eval/evaluator_v3.py": "ff81ee43626c4221eba3340890a8359a9a756ee3a9d5ed3cd02f0d55a990c494",
+  "eval/failure_taxonomy_v3.py": "cabfaa7a9225030479c3fc9538d1a23498a656d58b2cd885504c7660589301c5",
+  "eval/state_consistency_v3.py": "c461a2861d761ed8283196b1e206906c06b25d878e1476dc985d1ba60bdc2b39",
+  "eval/oracle_v3.py": "8f72ad86b4204e80f12098dd2e6f7fe01131d3139683aba8b578471193eb99e5",
+  "eval/statistical_analysis_v3.py": "d7bcecbed9cc6babaf15d14e090c97bb35e85489b707e5478f9e39c446488d2f",
+  "env/domain_adapter.py": "5253c8c52ca7b97e1f80fbe691bc73ff32a3d1f47eae9360c773541632205c97",
+  "protocol/phase10_lock.json": "29af4de3b07288b96cf2a234975b905d6def8867c6b18f999e05f7cf5d357110",
+  "protocol/phase10.md": "703b3f03da18b714d1f296193182aeb6812e7dcb4ebc88c657c57b3d24c7ccf1",
+  "results/phase10/proposals.json": "55b84d8fb7c766aff6e8b0063f8ee23fd8064d7d2b325792c2e67f76ba8ed076",
+  "results/phase10/usage.json": "5a6043c6f3c019876768ff070d0de418c0b8e39f5ca387264aa0e33d210d45c0",
+  "results/phase10/orders.json": "c7f4050aa85bfcf4491cb64498824745a724c49aa0cf69637b3473d373409fde",
+  "scripts/design10.py": "bde87481f9f0d55680229345a9cdd324e118667950add606da821c02faf4c478"
+}

@@ -43,7 +43,8 @@ jobs:
 
       - name: Verify dataset hashes, protocol manifests, CLI, and artifact reproducibility
         run: |
-          cpq-bench verify-data
+          cpq-bench verify
+          python -m eval.phase10 verify-data
           cpq-bench validate-protocol
           cpq-bench doctor
           cpq-bench ablation
@@ -60,4 +61,15 @@ jobs:
           python -m scripts.publish_phase8 --check
           python -m eval.report9 --check
           cpq-bench verify
+          python -m eval.phase10 verify
           python -m scripts.publish_phase9 --check
+
+      - name: Smoke test isolated framework adapters without keys
+        if: matrix.python-version == '3.12'
+        shell: bash
+        run: |
+          export CPQ_PYTHON="$(command -v python)"
+          python -m venv ../cpq-frameworks
+          ../cpq-frameworks/bin/python -m pip install -r integrations/requirements.txt
+          ../cpq-frameworks/bin/python integrations/langgraph_replay.py
+          ../cpq-frameworks/bin/python integrations/sdk_replay.py

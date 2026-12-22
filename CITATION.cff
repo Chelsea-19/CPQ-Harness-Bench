@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use CPQ-Harness-Bench in your research, please cite it as below."
-title: "CPQ-Harness-Bench: When Should a Quote Agent Intervene?"
-version: "3.1.0"
+title: "CPQ-Harness-Bench: When Should a Quote Agent Challenge a Refusal?"
+version: "3.2.0"
 date-released: "2026-12-22"
 url: "https://github.com/Chelsea-19/CPQ-Harness-Bench"
 license: "MIT"

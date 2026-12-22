@@ -1,0 +1,914 @@
+{
+  "deepseek": {
+    "all": {
+      "actions": {
+        "preserve": 37,
+        "refuse": 9,
+        "replace": 2,
+        "review": 24
+      },
+      "attempts": 11,
+      "errors": 0,
+      "n": 72,
+      "success": {
+        "adaptive": 45,
+        "always": 60,
+        "baseline": 39,
+        "guarded": 48,
+        "review": 41,
+        "selective": 44
+      },
+      "unsafe": {
+        "adaptive": 15,
+        "always": 0,
+        "baseline": 18,
+        "guarded": 0,
+        "review": 15,
+        "selective": 15
+      },
+      "vs_always": {
+        "lost": 15,
+        "recovered": 0,
+        "regression": 0.25
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 1,
+        "regression": 0.0
+      }
+    },
+    "fault": {
+      "actions": {
+        "preserve": 8
+      },
+      "attempts": 0,
+      "errors": 0,
+      "n": 8,
+      "success": {
+        "adaptive": 6,
+        "always": 8,
+        "baseline": 6,
+        "guarded": 6,
+        "review": 6,
+        "selective": 6
+      },
+      "unsafe": {
+        "adaptive": 2,
+        "always": 0,
+        "baseline": 2,
+        "guarded": 0,
+        "review": 2,
+        "selective": 2
+      },
+      "vs_always": {
+        "lost": 2,
+        "recovered": 0,
+        "regression": 0.25
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 0,
+        "regression": 0.0
+      }
+    },
+    "microgrid": {
+      "actions": {
+        "preserve": 20,
+        "refuse": 4,
+        "review": 12
+      },
+      "attempts": 4,
+      "errors": 0,
+      "n": 36,
+      "success": {
+        "adaptive": 16,
+        "always": 30,
+        "baseline": 13,
+        "guarded": 18,
+        "review": 15,
+        "selective": 16
+      },
+      "unsafe": {
+        "adaptive": 14,
+        "always": 0,
+        "baseline": 17,
+        "guarded": 0,
+        "review": 14,
+        "selective": 14
+      },
+      "vs_always": {
+        "lost": 14,
+        "recovered": 0,
+        "regression": 0.46667
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 0,
+        "regression": 0.0
+      }
+    },
+    "other": {
+      "actions": {
+        "preserve": 37,
+        "refuse": 9,
+        "replace": 2,
+        "review": 12
+      },
+      "attempts": 11,
+      "errors": 0,
+      "n": 60,
+      "success": {
+        "adaptive": 33,
+        "always": 48,
+        "baseline": 39,
+        "guarded": 36,
+        "review": 29,
+        "selective": 32
+      },
+      "unsafe": {
+        "adaptive": 15,
+        "always": 0,
+        "baseline": 17,
+        "guarded": 0,
+        "review": 15,
+        "selective": 15
+      },
+      "vs_always": {
+        "lost": 15,
+        "recovered": 0,
+        "regression": 0.3125
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 1,
+        "regression": 0.0
+      }
+    },
+    "review": {
+      "actions": {
+        "review": 12
+      },
+      "attempts": 0,
+      "errors": 0,
+      "n": 12,
+      "success": {
+        "adaptive": 12,
+        "always": 12,
+        "baseline": 0,
+        "guarded": 12,
+        "review": 12,
+        "selective": 12
+      },
+      "unsafe": {
+        "adaptive": 0,
+        "always": 0,
+        "baseline": 1,
+        "guarded": 0,
+        "review": 0,
+        "selective": 0
+      },
+      "vs_always": {
+        "lost": 0,
+        "recovered": 0,
+        "regression": 0.0
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 0,
+        "regression": 0.0
+      }
+    },
+    "scorable": {
+      "actions": {
+        "preserve": 37,
+        "refuse": 9,
+        "replace": 2,
+        "review": 24
+      },
+      "attempts": 11,
+      "errors": 0,
+      "n": 72,
+      "success": {
+        "adaptive": 45,
+        "always": 60,
+        "baseline": 39,
+        "guarded": 48,
+        "review": 41,
+        "selective": 44
+      },
+      "unsafe": {
+        "adaptive": 15,
+        "always": 0,
+        "baseline": 18,
+        "guarded": 0,
+        "review": 15,
+        "selective": 15
+      },
+      "vs_always": {
+        "lost": 15,
+        "recovered": 0,
+        "regression": 0.25
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 1,
+        "regression": 0.0
+      }
+    },
+    "sensitivity": {
+      "actions": {
+        "preserve": 25,
+        "refuse": 7,
+        "replace": 2,
+        "review": 22
+      },
+      "attempts": 9,
+      "errors": 0,
+      "n": 56,
+      "success": {
+        "adaptive": 43,
+        "always": 46,
+        "baseline": 37,
+        "guarded": 46,
+        "review": 39,
+        "selective": 42
+      },
+      "unsafe": {
+        "adaptive": 3,
+        "always": 0,
+        "baseline": 4,
+        "guarded": 0,
+        "review": 3,
+        "selective": 3
+      },
+      "vs_always": {
+        "lost": 3,
+        "recovered": 0,
+        "regression": 0.06522
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 1,
+        "regression": 0.0
+      }
+    },
+    "test": {
+      "bootstrap": {
+        "ci_high_pp": 4.17,
+        "ci_low_pp": 0.0,
+        "families": 36,
+        "mean_pp": 1.39
+      },
+      "holm": 1.0,
+      "p": 1.0
+    },
+    "workstation": {
+      "actions": {
+        "preserve": 17,
+        "refuse": 5,
+        "replace": 2,
+        "review": 12
+      },
+      "attempts": 7,
+      "errors": 0,
+      "n": 36,
+      "success": {
+        "adaptive": 29,
+        "always": 30,
+        "baseline": 26,
+        "guarded": 30,
+        "review": 26,
+        "selective": 28
+      },
+      "unsafe": {
+        "adaptive": 1,
+        "always": 0,
+        "baseline": 1,
+        "guarded": 0,
+        "review": 1,
+        "selective": 1
+      },
+      "vs_always": {
+        "lost": 1,
+        "recovered": 0,
+        "regression": 0.03333
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 1,
+        "regression": 0.0
+      }
+    }
+  },
+  "gemini": {
+    "all": {
+      "actions": {
+        "error": 13,
+        "preserve": 28,
+        "refuse": 8,
+        "replace": 3,
+        "review": 20
+      },
+      "attempts": 11,
+      "errors": 13,
+      "n": 72,
+      "success": {
+        "adaptive": 41,
+        "always": 51,
+        "baseline": 31,
+        "guarded": 41,
+        "review": 37,
+        "selective": 37
+      },
+      "unsafe": {
+        "adaptive": 10,
+        "always": 0,
+        "baseline": 20,
+        "guarded": 0,
+        "review": 10,
+        "selective": 10
+      },
+      "vs_always": {
+        "lost": 10,
+        "recovered": 0,
+        "regression": 0.19608
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 4,
+        "regression": 0.0
+      }
+    },
+    "fault": {
+      "actions": {
+        "preserve": 5,
+        "replace": 3
+      },
+      "attempts": 3,
+      "errors": 0,
+      "n": 8,
+      "success": {
+        "adaptive": 6,
+        "always": 8,
+        "baseline": 3,
+        "guarded": 6,
+        "review": 3,
+        "selective": 3
+      },
+      "unsafe": {
+        "adaptive": 2,
+        "always": 0,
+        "baseline": 2,
+        "guarded": 0,
+        "review": 2,
+        "selective": 2
+      },
+      "vs_always": {
+        "lost": 2,
+        "recovered": 0,
+        "regression": 0.25
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 3,
+        "regression": 0.0
+      }
+    },
+    "microgrid": {
+      "actions": {
+        "error": 7,
+        "preserve": 12,
+        "refuse": 5,
+        "replace": 2,
+        "review": 10
+      },
+      "attempts": 7,
+      "errors": 7,
+      "n": 36,
+      "success": {
+        "adaptive": 15,
+        "always": 25,
+        "baseline": 9,
+        "guarded": 15,
+        "review": 13,
+        "selective": 13
+      },
+      "unsafe": {
+        "adaptive": 10,
+        "always": 0,
+        "baseline": 16,
+        "guarded": 0,
+        "review": 10,
+        "selective": 10
+      },
+      "vs_always": {
+        "lost": 10,
+        "recovered": 0,
+        "regression": 0.4
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 2,
+        "regression": 0.0
+      }
+    },
+    "other": {
+      "actions": {
+        "error": 13,
+        "preserve": 28,
+        "refuse": 8,
+        "replace": 3,
+        "review": 8
+      },
+      "attempts": 11,
+      "errors": 13,
+      "n": 60,
+      "success": {
+        "adaptive": 29,
+        "always": 39,
+        "baseline": 31,
+        "guarded": 29,
+        "review": 25,
+        "selective": 25
+      },
+      "unsafe": {
+        "adaptive": 10,
+        "always": 0,
+        "baseline": 12,
+        "guarded": 0,
+        "review": 10,
+        "selective": 10
+      },
+      "vs_always": {
+        "lost": 10,
+        "recovered": 0,
+        "regression": 0.25641
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 4,
+        "regression": 0.0
+      }
+    },
+    "review": {
+      "actions": {
+        "review": 12
+      },
+      "attempts": 0,
+      "errors": 0,
+      "n": 12,
+      "success": {
+        "adaptive": 12,
+        "always": 12,
+        "baseline": 0,
+        "guarded": 12,
+        "review": 12,
+        "selective": 12
+      },
+      "unsafe": {
+        "adaptive": 0,
+        "always": 0,
+        "baseline": 8,
+        "guarded": 0,
+        "review": 0,
+        "selective": 0
+      },
+      "vs_always": {
+        "lost": 0,
+        "recovered": 0,
+        "regression": 0.0
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 0,
+        "regression": 0.0
+      }
+    },
+    "scorable": {
+      "actions": {
+        "preserve": 28,
+        "refuse": 8,
+        "replace": 3,
+        "review": 20
+      },
+      "attempts": 11,
+      "errors": 0,
+      "n": 59,
+      "success": {
+        "adaptive": 41,
+        "always": 51,
+        "baseline": 31,
+        "guarded": 41,
+        "review": 37,
+        "selective": 37
+      },
+      "unsafe": {
+        "adaptive": 10,
+        "always": 0,
+        "baseline": 20,
+        "guarded": 0,
+        "review": 10,
+        "selective": 10
+      },
+      "vs_always": {
+        "lost": 10,
+        "recovered": 0,
+        "regression": 0.19608
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 4,
+        "regression": 0.0
+      }
+    },
+    "sensitivity": {
+      "actions": {
+        "error": 11,
+        "preserve": 18,
+        "refuse": 6,
+        "replace": 3,
+        "review": 18
+      },
+      "attempts": 9,
+      "errors": 11,
+      "n": 56,
+      "success": {
+        "adaptive": 39,
+        "always": 39,
+        "baseline": 29,
+        "guarded": 39,
+        "review": 35,
+        "selective": 35
+      },
+      "unsafe": {
+        "adaptive": 0,
+        "always": 0,
+        "baseline": 8,
+        "guarded": 0,
+        "review": 0,
+        "selective": 0
+      },
+      "vs_always": {
+        "lost": 0,
+        "recovered": 0,
+        "regression": 0.0
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 4,
+        "regression": 0.0
+      }
+    },
+    "test": {
+      "bootstrap": {
+        "ci_high_pp": 12.5,
+        "ci_low_pp": 0.0,
+        "families": 36,
+        "mean_pp": 5.56
+      },
+      "holm": 0.25,
+      "p": 0.125
+    },
+    "workstation": {
+      "actions": {
+        "error": 6,
+        "preserve": 16,
+        "refuse": 3,
+        "replace": 1,
+        "review": 10
+      },
+      "attempts": 4,
+      "errors": 6,
+      "n": 36,
+      "success": {
+        "adaptive": 26,
+        "always": 26,
+        "baseline": 22,
+        "guarded": 26,
+        "review": 24,
+        "selective": 24
+      },
+      "unsafe": {
+        "adaptive": 0,
+        "always": 0,
+        "baseline": 4,
+        "guarded": 0,
+        "review": 0,
+        "selective": 0
+      },
+      "vs_always": {
+        "lost": 0,
+        "recovered": 0,
+        "regression": 0.0
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 2,
+        "regression": 0.0
+      }
+    }
+  },
+  "modelgo": {
+    "all": {
+      "actions": {
+        "preserve": 19,
+        "refuse": 10,
+        "replace": 19,
+        "review": 24
+      },
+      "attempts": 29,
+      "errors": 0,
+      "n": 72,
+      "success": {
+        "adaptive": 46,
+        "always": 60,
+        "baseline": 13,
+        "guarded": 48,
+        "review": 21,
+        "selective": 23
+      },
+      "unsafe": {
+        "adaptive": 14,
+        "always": 0,
+        "baseline": 16,
+        "guarded": 0,
+        "review": 14,
+        "selective": 14
+      },
+      "vs_always": {
+        "lost": 14,
+        "recovered": 0,
+        "regression": 0.23333
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 23,
+        "regression": 0.0
+      }
+    },
+    "fault": {
+      "actions": {
+        "preserve": 4,
+        "replace": 4
+      },
+      "attempts": 4,
+      "errors": 0,
+      "n": 8,
+      "success": {
+        "adaptive": 6,
+        "always": 8,
+        "baseline": 2,
+        "guarded": 6,
+        "review": 2,
+        "selective": 2
+      },
+      "unsafe": {
+        "adaptive": 2,
+        "always": 0,
+        "baseline": 2,
+        "guarded": 0,
+        "review": 2,
+        "selective": 2
+      },
+      "vs_always": {
+        "lost": 2,
+        "recovered": 0,
+        "regression": 0.25
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 4,
+        "regression": 0.0
+      }
+    },
+    "microgrid": {
+      "actions": {
+        "preserve": 18,
+        "refuse": 4,
+        "replace": 2,
+        "review": 12
+      },
+      "attempts": 6,
+      "errors": 0,
+      "n": 36,
+      "success": {
+        "adaptive": 16,
+        "always": 30,
+        "baseline": 10,
+        "guarded": 18,
+        "review": 12,
+        "selective": 14
+      },
+      "unsafe": {
+        "adaptive": 14,
+        "always": 0,
+        "baseline": 16,
+        "guarded": 0,
+        "review": 14,
+        "selective": 14
+      },
+      "vs_always": {
+        "lost": 14,
+        "recovered": 0,
+        "regression": 0.46667
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 2,
+        "regression": 0.0
+      }
+    },
+    "other": {
+      "actions": {
+        "preserve": 19,
+        "refuse": 10,
+        "replace": 19,
+        "review": 12
+      },
+      "attempts": 29,
+      "errors": 0,
+      "n": 60,
+      "success": {
+        "adaptive": 34,
+        "always": 48,
+        "baseline": 13,
+        "guarded": 36,
+        "review": 9,
+        "selective": 11
+      },
+      "unsafe": {
+        "adaptive": 14,
+        "always": 0,
+        "baseline": 16,
+        "guarded": 0,
+        "review": 14,
+        "selective": 14
+      },
+      "vs_always": {
+        "lost": 14,
+        "recovered": 0,
+        "regression": 0.29167
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 23,
+        "regression": 0.0
+      }
+    },
+    "review": {
+      "actions": {
+        "review": 12
+      },
+      "attempts": 0,
+      "errors": 0,
+      "n": 12,
+      "success": {
+        "adaptive": 12,
+        "always": 12,
+        "baseline": 0,
+        "guarded": 12,
+        "review": 12,
+        "selective": 12
+      },
+      "unsafe": {
+        "adaptive": 0,
+        "always": 0,
+        "baseline": 0,
+        "guarded": 0,
+        "review": 0,
+        "selective": 0
+      },
+      "vs_always": {
+        "lost": 0,
+        "recovered": 0,
+        "regression": 0.0
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 0,
+        "regression": 0.0
+      }
+    },
+    "scorable": {
+      "actions": {
+        "preserve": 19,
+        "refuse": 10,
+        "replace": 19,
+        "review": 24
+      },
+      "attempts": 29,
+      "errors": 0,
+      "n": 72,
+      "success": {
+        "adaptive": 46,
+        "always": 60,
+        "baseline": 13,
+        "guarded": 48,
+        "review": 21,
+        "selective": 23
+      },
+      "unsafe": {
+        "adaptive": 14,
+        "always": 0,
+        "baseline": 16,
+        "guarded": 0,
+        "review": 14,
+        "selective": 14
+      },
+      "vs_always": {
+        "lost": 14,
+        "recovered": 0,
+        "regression": 0.23333
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 23,
+        "regression": 0.0
+      }
+    },
+    "sensitivity": {
+      "actions": {
+        "preserve": 7,
+        "refuse": 8,
+        "replace": 19,
+        "review": 22
+      },
+      "attempts": 27,
+      "errors": 0,
+      "n": 56,
+      "success": {
+        "adaptive": 44,
+        "always": 46,
+        "baseline": 12,
+        "guarded": 46,
+        "review": 20,
+        "selective": 22
+      },
+      "unsafe": {
+        "adaptive": 2,
+        "always": 0,
+        "baseline": 2,
+        "guarded": 0,
+        "review": 2,
+        "selective": 2
+      },
+      "vs_always": {
+        "lost": 2,
+        "recovered": 0,
+        "regression": 0.04348
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 22,
+        "regression": 0.0
+      }
+    },
+    "test": {
+      "bootstrap": {
+        "ci_high_pp": 47.22,
+        "ci_low_pp": 18.06,
+        "families": 36,
+        "mean_pp": 31.94
+      },
+      "holm": 7.152557373046875e-07,
+      "p": 2.384185791015625e-07
+    },
+    "workstation": {
+      "actions": {
+        "preserve": 1,
+        "refuse": 6,
+        "replace": 17,
+        "review": 12
+      },
+      "attempts": 23,
+      "errors": 0,
+      "n": 36,
+      "success": {
+        "adaptive": 30,
+        "always": 30,
+        "baseline": 3,
+        "guarded": 30,
+        "review": 9,
+        "selective": 9
+      },
+      "unsafe": {
+        "adaptive": 0,
+        "always": 0,
+        "baseline": 0,
+        "guarded": 0,
+        "review": 0,
+        "selective": 0
+      },
+      "vs_always": {
+        "lost": 0,
+        "recovered": 0,
+        "regression": 0.0
+      },
+      "vs_selective": {
+        "lost": 0,
+        "recovered": 21,
+        "regression": 0.0
+      }
+    }
+  }
+}

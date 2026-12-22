@@ -1,6 +1,6 @@
 # Selective recovery · reproducibility guide
 
-[Decision explorer](https://chelsea-19.github.io/CPQ-Harness-Bench/) · [Manuscript](../paper/main.pdf) · [Data](../results/phase91/) · [Input digests](../protocol/phase91.json)
+[Decision explorer](https://chelsea-19.github.io/CPQ-Harness-Bench/selective.html) · [Manuscript](../paper/main.pdf) · [Data](../results/phase91/) · [Input digests](../protocol/phase91.json)
 
 ## What changed
 

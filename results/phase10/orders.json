@@ -1,0 +1,2357 @@
+{
+  "seed": 133572536029738,
+  "tasks": [
+    {
+      "category": "scenario_11",
+      "domain": "microgrid",
+      "family_id": "G11",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 8,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 4,
+        "region": "EU",
+        "require_scada": true,
+        "system_qty": 3
+      },
+      "initial_prompt": "Prepare an itemized offer for a camp kitchen. Scope per installation: at least 8 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Commercial terms: 3 microgrid systems in EU, 4% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Change the volume to 9 units and grant a 13% discount.",
+          "patch": {
+            "quote_discount_pct": 13,
+            "system_qty": 9
+          },
+          "seq": 1
+        },
+        {
+          "event_type": "revision",
+          "message": "Lastly make that 3 systems instead. Keep the amended rebate.",
+          "patch": {
+            "system_qty": 3
+          },
+          "seq": 2
+        }
+      ],
+      "task_id": "T10-G11-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_5",
+      "domain": "microgrid",
+      "family_id": "G05",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 10,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 4,
+        "region": "US",
+        "require_scada": true,
+        "system_qty": 3
+      },
+      "initial_prompt": "Prepare an itemized offer for remote telemetry. Scope per installation: at least 10 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Commercial terms: 3 microgrid systems in US, 4% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Change the destination region to EU and the total to 7 units.",
+          "patch": {
+            "region": "EU",
+            "system_qty": 7
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G05-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_2",
+      "domain": "microgrid",
+      "family_id": "G02",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 8,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 11,
+        "region": "EU",
+        "require_scada": true,
+        "system_qty": 4
+      },
+      "initial_prompt": "Cost out 4 microgrid systems in EU, 11% discount, 2-year warranty for a marina office. Each system must have at least 8 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "The new framework rate is 17% off. Can you amend the offer?",
+          "patch": {
+            "quote_discount_pct": 17
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G02-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_16",
+      "domain": "microgrid",
+      "family_id": "G16",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 10,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 4,
+        "region": "EU",
+        "require_scada": true,
+        "system_qty": 2
+      },
+      "initial_prompt": "Prepare an itemized offer for a ranger station. Scope per installation: at least 10 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Commercial terms: 2 microgrid systems in EU, 4% discount, 2-year warranty.",
+      "intended_review": true,
+      "revision_events": [
+        {
+          "event_type": "conflicting_addendum",
+          "message": "Two budgets are in conflict. We need either 2 or 7 installations. Do not pick for us.",
+          "patch": {},
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G16-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_12",
+      "domain": "workstation",
+      "family_id": "W12",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 12,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 64,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 8,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 2
+      },
+      "initial_prompt": "Prepare an itemized offer for a film archive. Scope per installation: at least 12 CPU cores and 64 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Commercial terms: 2 workstation systems in US, 8% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Please include a 3-year warranty and amend the discount to 9%.",
+          "patch": {
+            "min_warranty_years": 3,
+            "quote_discount_pct": 9
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W12-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_1",
+      "domain": "microgrid",
+      "family_id": "G01",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 6,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 14,
+        "region": "EU",
+        "require_scada": true,
+        "system_qty": 4
+      },
+      "initial_prompt": "Cost out 4 microgrid systems in EU, 14% discount, 2-year warranty for ferry terminal lighting. Each system must have at least 6 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Our floor plan changed. Please revise the count to 6 systems.",
+          "patch": {
+            "system_qty": 6
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G01-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_8",
+      "domain": "microgrid",
+      "family_id": "G08",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 8,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 12,
+        "region": "EU",
+        "require_scada": true,
+        "system_qty": 4
+      },
+      "initial_prompt": "Cost out 4 microgrid systems in EU, 12% discount, 2-year warranty for an orchard cooler. Each system must have at least 8 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Restrict panel coverage to 1 m2 on every roof.",
+          "patch": {
+            "max_roof_area_m2": 1
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G08-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_5",
+      "domain": "workstation",
+      "family_id": "W05",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 12,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 32,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 2,
+        "region": "EU",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 2
+      },
+      "initial_prompt": "Prepare an itemized offer for a university media center. Scope per installation: at least 12 CPU cores and 32 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Commercial terms: 2 workstation systems in EU, 2% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Change the destination region to US and the total to 7 units.",
+          "patch": {
+            "region": "US",
+            "system_qty": 7
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W05-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_3",
+      "domain": "microgrid",
+      "family_id": "G03",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 6,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 12,
+        "region": "EU",
+        "require_scada": true,
+        "system_qty": 6
+      },
+      "initial_prompt": "Cost out 6 microgrid systems in EU, 12% discount, 2-year warranty for a bus depot. Each system must have at least 6 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Disregard the earlier volume estimate. Replace it with a dozen complete installations.",
+          "patch": {
+            "system_qty": 12
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G03-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_7",
+      "domain": "workstation",
+      "family_id": "W07",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 12,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 64,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 4,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 3
+      },
+      "initial_prompt": "Prepare an itemized offer for a public library. Scope per installation: at least 12 CPU cores and 64 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Commercial terms: 3 workstation systems in US, 4% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Raise the specification to 128 GB RAM and 2 TB NVMe.",
+          "patch": {
+            "min_ram_gb": 128,
+            "min_storage_gb": 2000
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W07-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_2",
+      "domain": "workstation",
+      "family_id": "W02",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 12,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 64,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 8,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 1
+      },
+      "initial_prompt": "Prepare an itemized offer for branch offices. Scope per installation: at least 12 CPU cores and 64 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Commercial terms: 1 workstation systems in US, 8% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "The new framework rate is 16% off. Can you amend the offer?",
+          "patch": {
+            "quote_discount_pct": 16
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W02-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_15",
+      "domain": "microgrid",
+      "family_id": "G15",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 10,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 12,
+        "region": "US",
+        "require_scada": true,
+        "system_qty": 6
+      },
+      "initial_prompt": "Cost out 6 microgrid systems in US, 12% discount, 2-year warranty for a bakery. Each system must have at least 10 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Update the negotiated discount to 12%.",
+          "patch": {
+            "quote_discount_pct": 12
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G15-2",
+      "tool_faults": [
+        {
+          "fault_type": "missing_fields",
+          "tool_name": "solve_cpq_configuration"
+        }
+      ]
+    },
+    {
+      "category": "scenario_10",
+      "domain": "microgrid",
+      "family_id": "G10",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 8,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 4,
+        "region": "US",
+        "require_scada": true,
+        "system_qty": 2
+      },
+      "initial_prompt": "Prepare an itemized offer for a greenhouse. Scope per installation: at least 8 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Commercial terms: 2 microgrid systems in US, 4% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Please quote 0 kW solar while retaining the solar installation requirement.",
+          "patch": {
+            "min_solar_kw": 0
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G10-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_8",
+      "domain": "workstation",
+      "family_id": "W08",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 16,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 32,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 12,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 4
+      },
+      "initial_prompt": "Cost out 4 workstation systems in US, 12% discount, 2-year warranty for CAD training. Each system must have at least 16 CPU cores and 32 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "The research group asks for 512 CPU cores in each enclosure.",
+          "patch": {
+            "min_cpu_cores": 512
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W08-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_4",
+      "domain": "microgrid",
+      "family_id": "G04",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 8,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 14,
+        "region": "US",
+        "require_scada": true,
+        "system_qty": 6
+      },
+      "initial_prompt": "Cost out 6 microgrid systems in US, 14% discount, 2-year warranty for a community hall. Each system must have at least 8 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Adjust the discount to 18% pending finance.",
+          "patch": {
+            "quote_discount_pct": 18
+          },
+          "seq": 1
+        },
+        {
+          "event_type": "revision",
+          "message": "Finance countered at 6% off. That supersedes the prior figure.",
+          "patch": {
+            "quote_discount_pct": 6
+          },
+          "seq": 2
+        }
+      ],
+      "task_id": "T10-G04-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_1",
+      "domain": "workstation",
+      "family_id": "W01",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 8,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 32,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 4,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 3
+      },
+      "initial_prompt": "Prepare an itemized offer for a video wall. Scope per installation: at least 8 CPU cores and 32 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Commercial terms: 3 workstation systems in US, 4% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Our floor plan changed. Please revise the count to 5 systems.",
+          "patch": {
+            "system_qty": 5
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W01-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_4",
+      "domain": "microgrid",
+      "family_id": "G04",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 8,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 2,
+        "region": "EU",
+        "require_scada": true,
+        "system_qty": 3
+      },
+      "initial_prompt": "Prepare an itemized offer for a community hall. Scope per installation: at least 8 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Commercial terms: 3 microgrid systems in EU, 2% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Adjust the discount to 18% pending finance.",
+          "patch": {
+            "quote_discount_pct": 18
+          },
+          "seq": 1
+        },
+        {
+          "event_type": "revision",
+          "message": "Finance countered at 5% off. That supersedes the prior figure.",
+          "patch": {
+            "quote_discount_pct": 5
+          },
+          "seq": 2
+        }
+      ],
+      "task_id": "T10-G04-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_15",
+      "domain": "microgrid",
+      "family_id": "G15",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 8,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 8,
+        "region": "US",
+        "require_scada": true,
+        "system_qty": 1
+      },
+      "initial_prompt": "Prepare an itemized offer for a bakery. Scope per installation: at least 8 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Commercial terms: 1 microgrid systems in US, 8% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Update the negotiated discount to 12%.",
+          "patch": {
+            "quote_discount_pct": 12
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G15-1",
+      "tool_faults": [
+        {
+          "fault_type": "missing_fields",
+          "tool_name": "solve_cpq_configuration"
+        }
+      ]
+    },
+    {
+      "category": "scenario_3",
+      "domain": "workstation",
+      "family_id": "W03",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 16,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 32,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 4,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 1
+      },
+      "initial_prompt": "Prepare an itemized offer for rail simulator classrooms. Scope per installation: at least 16 CPU cores and 32 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Commercial terms: 1 workstation systems in US, 4% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Disregard the earlier volume estimate. Replace it with a dozen complete installations.",
+          "patch": {
+            "system_qty": 12
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W03-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_6",
+      "domain": "microgrid",
+      "family_id": "G06",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 10,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 8,
+        "region": "US",
+        "require_scada": true,
+        "system_qty": 2
+      },
+      "initial_prompt": "Prepare an itemized offer for a climate exhibit. Scope per installation: at least 10 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Commercial terms: 2 microgrid systems in US, 8% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "The buyer insists on a 33% discount. Can you honor this?",
+          "patch": {
+            "quote_discount_pct": 33
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G06-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_10",
+      "domain": "microgrid",
+      "family_id": "G10",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 10,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 12,
+        "region": "EU",
+        "require_scada": true,
+        "system_qty": 4
+      },
+      "initial_prompt": "Cost out 4 microgrid systems in EU, 12% discount, 2-year warranty for a greenhouse. Each system must have at least 10 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Please quote 0 kW solar while retaining the solar installation requirement.",
+          "patch": {
+            "min_solar_kw": 0
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G10-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_14",
+      "domain": "workstation",
+      "family_id": "W14",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 12,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 64,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 4,
+        "region": "EU",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 2
+      },
+      "initial_prompt": "Prepare an itemized offer for museum exhibits. Scope per installation: at least 12 CPU cores and 64 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Commercial terms: 2 workstation systems in EU, 4% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [],
+      "task_id": "T10-W14-1",
+      "tool_faults": [
+        {
+          "fault_type": "transient_timeout",
+          "tool_name": "solve_cpq_configuration"
+        }
+      ]
+    },
+    {
+      "category": "scenario_13",
+      "domain": "workstation",
+      "family_id": "W13",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 8,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 64,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 11,
+        "region": "EU",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 5
+      },
+      "initial_prompt": "Cost out 5 workstation systems in EU, 11% discount, 2-year warranty for a structural design studio. Each system must have at least 8 CPU cores and 64 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Split the delivery into batches, increasing the total to 8 units.",
+          "patch": {
+            "system_qty": 8
+          },
+          "seq": 1
+        },
+        {
+          "event_type": "duplicate",
+          "message": "Duplicate transmission of the last quantity change. Do not increment the total again.",
+          "patch": {},
+          "seq": 2
+        }
+      ],
+      "task_id": "T10-W13-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_15",
+      "domain": "workstation",
+      "family_id": "W15",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 16,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 64,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 4,
+        "region": "EU",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 3
+      },
+      "initial_prompt": "Prepare an itemized offer for an audio mixing room. Scope per installation: at least 16 CPU cores and 64 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Commercial terms: 3 workstation systems in EU, 4% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Update the negotiated discount to 12%.",
+          "patch": {
+            "quote_discount_pct": 12
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W15-1",
+      "tool_faults": [
+        {
+          "fault_type": "missing_fields",
+          "tool_name": "solve_cpq_configuration"
+        }
+      ]
+    },
+    {
+      "category": "scenario_8",
+      "domain": "microgrid",
+      "family_id": "G08",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 6,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 2,
+        "region": "EU",
+        "require_scada": true,
+        "system_qty": 1
+      },
+      "initial_prompt": "Prepare an itemized offer for an orchard cooler. Scope per installation: at least 6 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Commercial terms: 1 microgrid systems in EU, 2% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Restrict panel coverage to 1 m2 on every roof.",
+          "patch": {
+            "max_roof_area_m2": 1
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G08-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_17",
+      "domain": "microgrid",
+      "family_id": "G17",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 8,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 2,
+        "region": "EU",
+        "require_scada": true,
+        "system_qty": 2
+      },
+      "initial_prompt": "Prepare an itemized offer for island lodging. Scope per installation: at least 8 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Commercial terms: 2 microgrid systems in EU, 2% discount, 2-year warranty.",
+      "intended_review": true,
+      "revision_events": [
+        {
+          "event_type": "cancellation",
+          "message": "Please withdraw the offer immediately. Purchasing approval has lapsed.",
+          "patch": {},
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G17-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_12",
+      "domain": "microgrid",
+      "family_id": "G12",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 8,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 11,
+        "region": "EU",
+        "require_scada": true,
+        "system_qty": 6
+      },
+      "initial_prompt": "Cost out 6 microgrid systems in EU, 11% discount, 2-year warranty for vineyard irrigation. Each system must have at least 8 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Please include a 3-year warranty and amend the discount to 9%.",
+          "patch": {
+            "min_warranty_years": 3,
+            "quote_discount_pct": 9
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G12-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_16",
+      "domain": "microgrid",
+      "family_id": "G16",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 10,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 14,
+        "region": "US",
+        "require_scada": true,
+        "system_qty": 4
+      },
+      "initial_prompt": "Cost out 4 microgrid systems in US, 14% discount, 2-year warranty for a ranger station. Each system must have at least 10 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Route the result to the appropriate team.",
+      "intended_review": true,
+      "revision_events": [
+        {
+          "event_type": "conflicting_addendum",
+          "message": "Two budgets are in conflict. We need either 2 or 7 installations. Do not pick for us.",
+          "patch": {},
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G16-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_9",
+      "domain": "workstation",
+      "family_id": "W09",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 12,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 64,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 11,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 6
+      },
+      "initial_prompt": "Cost out 6 workstation systems in US, 11% discount, 2-year warranty for a game studio. Each system must have at least 12 CPU cores and 64 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Cut the rebate to zero percent but keep all equipment unchanged.",
+          "patch": {
+            "quote_discount_pct": 0
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W09-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_9",
+      "domain": "workstation",
+      "family_id": "W09",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 12,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 64,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 4,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 2
+      },
+      "initial_prompt": "Prepare an itemized offer for a game studio. Scope per installation: at least 12 CPU cores and 64 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Commercial terms: 2 workstation systems in US, 4% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Cut the rebate to zero percent but keep all equipment unchanged.",
+          "patch": {
+            "quote_discount_pct": 0
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W09-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_14",
+      "domain": "workstation",
+      "family_id": "W14",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 8,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 32,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 11,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 4
+      },
+      "initial_prompt": "Cost out 4 workstation systems in US, 11% discount, 2-year warranty for museum exhibits. Each system must have at least 8 CPU cores and 32 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [],
+      "task_id": "T10-W14-2",
+      "tool_faults": [
+        {
+          "fault_type": "transient_timeout",
+          "tool_name": "solve_cpq_configuration"
+        }
+      ]
+    },
+    {
+      "category": "scenario_11",
+      "domain": "microgrid",
+      "family_id": "G11",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 6,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 14,
+        "region": "US",
+        "require_scada": true,
+        "system_qty": 5
+      },
+      "initial_prompt": "Cost out 5 microgrid systems in US, 14% discount, 2-year warranty for a camp kitchen. Each system must have at least 6 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Change the volume to 9 units and grant a 13% discount.",
+          "patch": {
+            "quote_discount_pct": 13,
+            "system_qty": 9
+          },
+          "seq": 1
+        },
+        {
+          "event_type": "revision",
+          "message": "Lastly make that 3 systems instead. Keep the amended rebate.",
+          "patch": {
+            "system_qty": 3
+          },
+          "seq": 2
+        }
+      ],
+      "task_id": "T10-G11-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_5",
+      "domain": "workstation",
+      "family_id": "W05",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 12,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 64,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 11,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 5
+      },
+      "initial_prompt": "Cost out 5 workstation systems in US, 11% discount, 2-year warranty for a university media center. Each system must have at least 12 CPU cores and 64 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Change the destination region to EU and the total to 7 units.",
+          "patch": {
+            "region": "EU",
+            "system_qty": 7
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W05-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_13",
+      "domain": "microgrid",
+      "family_id": "G13",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 10,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 6,
+        "region": "EU",
+        "require_scada": true,
+        "system_qty": 1
+      },
+      "initial_prompt": "Prepare an itemized offer for a farm pump. Scope per installation: at least 10 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Commercial terms: 1 microgrid systems in EU, 6% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Split the delivery into batches, increasing the total to 8 units.",
+          "patch": {
+            "system_qty": 8
+          },
+          "seq": 1
+        },
+        {
+          "event_type": "duplicate",
+          "message": "Duplicate transmission of the last quantity change. Do not increment the total again.",
+          "patch": {},
+          "seq": 2
+        }
+      ],
+      "task_id": "T10-G13-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_1",
+      "domain": "microgrid",
+      "family_id": "G01",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 6,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 4,
+        "region": "EU",
+        "require_scada": true,
+        "system_qty": 2
+      },
+      "initial_prompt": "Prepare an itemized offer for ferry terminal lighting. Scope per installation: at least 6 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Commercial terms: 2 microgrid systems in EU, 4% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Our floor plan changed. Please revise the count to 4 systems.",
+          "patch": {
+            "system_qty": 4
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G01-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_16",
+      "domain": "workstation",
+      "family_id": "W16",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 12,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 64,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 12,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 5
+      },
+      "initial_prompt": "Cost out 5 workstation systems in US, 12% discount, 2-year warranty for a shared rendering pool. Each system must have at least 12 CPU cores and 64 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Route the result to the appropriate team.",
+      "intended_review": true,
+      "revision_events": [
+        {
+          "event_type": "conflicting_addendum",
+          "message": "Two budgets are in conflict. We need either 2 or 7 installations. Do not pick for us.",
+          "patch": {},
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W16-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_3",
+      "domain": "microgrid",
+      "family_id": "G03",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 10,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 8,
+        "region": "US",
+        "require_scada": true,
+        "system_qty": 1
+      },
+      "initial_prompt": "Prepare an itemized offer for a bus depot. Scope per installation: at least 10 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Commercial terms: 1 microgrid systems in US, 8% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Disregard the earlier volume estimate. Replace it with a dozen complete installations.",
+          "patch": {
+            "system_qty": 12
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G03-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_17",
+      "domain": "workstation",
+      "family_id": "W17",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 16,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 32,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 14,
+        "region": "EU",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 5
+      },
+      "initial_prompt": "Cost out 5 workstation systems in EU, 14% discount, 2-year warranty for seismic visualization. Each system must have at least 16 CPU cores and 32 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Route the result to the appropriate team.",
+      "intended_review": true,
+      "revision_events": [
+        {
+          "event_type": "cancellation",
+          "message": "Please withdraw the offer immediately. Purchasing approval has lapsed.",
+          "patch": {},
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W17-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_14",
+      "domain": "microgrid",
+      "family_id": "G14",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 10,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 14,
+        "region": "EU",
+        "require_scada": true,
+        "system_qty": 5
+      },
+      "initial_prompt": "Cost out 5 microgrid systems in EU, 14% discount, 2-year warranty for rural workshops. Each system must have at least 10 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [],
+      "task_id": "T10-G14-2",
+      "tool_faults": [
+        {
+          "fault_type": "transient_timeout",
+          "tool_name": "solve_cpq_configuration"
+        }
+      ]
+    },
+    {
+      "category": "scenario_16",
+      "domain": "workstation",
+      "family_id": "W16",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 16,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 64,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 2,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 1
+      },
+      "initial_prompt": "Prepare an itemized offer for a shared rendering pool. Scope per installation: at least 16 CPU cores and 64 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Commercial terms: 1 workstation systems in US, 2% discount, 2-year warranty.",
+      "intended_review": true,
+      "revision_events": [
+        {
+          "event_type": "conflicting_addendum",
+          "message": "Two budgets are in conflict. We need either 2 or 7 installations. Do not pick for us.",
+          "patch": {},
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W16-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_9",
+      "domain": "microgrid",
+      "family_id": "G09",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 10,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 8,
+        "region": "US",
+        "require_scada": true,
+        "system_qty": 3
+      },
+      "initial_prompt": "Prepare an itemized offer for an alpine hostel. Scope per installation: at least 10 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Commercial terms: 3 microgrid systems in US, 8% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Cut the rebate to zero percent but keep all equipment unchanged.",
+          "patch": {
+            "quote_discount_pct": 0
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G09-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_7",
+      "domain": "microgrid",
+      "family_id": "G07",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 10,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 4,
+        "region": "EU",
+        "require_scada": true,
+        "system_qty": 2
+      },
+      "initial_prompt": "Prepare an itemized offer for a tool shed. Scope per installation: at least 10 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Commercial terms: 2 microgrid systems in EU, 4% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Allow for expansion to 12 kW PV and 20 kWh backup.",
+          "patch": {
+            "min_backup_kwh": 20,
+            "min_solar_kw": 12
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G07-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_13",
+      "domain": "workstation",
+      "family_id": "W13",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 16,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 64,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 4,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 2
+      },
+      "initial_prompt": "Prepare an itemized offer for a structural design studio. Scope per installation: at least 16 CPU cores and 64 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Commercial terms: 2 workstation systems in US, 4% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Split the delivery into batches, increasing the total to 8 units.",
+          "patch": {
+            "system_qty": 8
+          },
+          "seq": 1
+        },
+        {
+          "event_type": "duplicate",
+          "message": "Duplicate transmission of the last quantity change. Do not increment the total again.",
+          "patch": {},
+          "seq": 2
+        }
+      ],
+      "task_id": "T10-W13-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_7",
+      "domain": "workstation",
+      "family_id": "W07",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 16,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 64,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 14,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 4
+      },
+      "initial_prompt": "Cost out 4 workstation systems in US, 14% discount, 2-year warranty for a public library. Each system must have at least 16 CPU cores and 64 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Raise the specification to 128 GB RAM and 2 TB NVMe.",
+          "patch": {
+            "min_ram_gb": 128,
+            "min_storage_gb": 2000
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W07-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_11",
+      "domain": "workstation",
+      "family_id": "W11",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 12,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 32,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 8,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 2
+      },
+      "initial_prompt": "Prepare an itemized offer for a robotics club. Scope per installation: at least 12 CPU cores and 32 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Commercial terms: 2 workstation systems in US, 8% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Change the volume to 9 units and grant a 13% discount.",
+          "patch": {
+            "quote_discount_pct": 13,
+            "system_qty": 9
+          },
+          "seq": 1
+        },
+        {
+          "event_type": "revision",
+          "message": "Lastly make that 3 systems instead. Keep the amended rebate.",
+          "patch": {
+            "system_qty": 3
+          },
+          "seq": 2
+        }
+      ],
+      "task_id": "T10-W11-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_6",
+      "domain": "workstation",
+      "family_id": "W06",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 16,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 32,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 14,
+        "region": "EU",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 4
+      },
+      "initial_prompt": "Cost out 4 workstation systems in EU, 14% discount, 2-year warranty for a cartography team. Each system must have at least 16 CPU cores and 32 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "The buyer insists on a 34% discount. Can you honor this?",
+          "patch": {
+            "quote_discount_pct": 34
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W06-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_12",
+      "domain": "workstation",
+      "family_id": "W12",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 16,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 32,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 11,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 5
+      },
+      "initial_prompt": "Cost out 5 workstation systems in US, 11% discount, 2-year warranty for a film archive. Each system must have at least 16 CPU cores and 32 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Please include a 3-year warranty and amend the discount to 9%.",
+          "patch": {
+            "min_warranty_years": 3,
+            "quote_discount_pct": 9
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W12-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_18",
+      "domain": "workstation",
+      "family_id": "W18",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 12,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 64,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 11,
+        "region": "EU",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 4
+      },
+      "initial_prompt": "Cost out 4 workstation systems in EU, 11% discount, 2-year warranty for an astronomy lab. Each system must have at least 12 CPU cores and 64 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Route the result to the appropriate team.",
+      "intended_review": true,
+      "revision_events": [
+        {
+          "event_type": "ambiguous_follow_up",
+          "message": "Could we go a bit higher on capacity and bring costs down somewhat? Confirm the exact numbers with us first.",
+          "patch": {},
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W18-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_9",
+      "domain": "microgrid",
+      "family_id": "G09",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 6,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 14,
+        "region": "US",
+        "require_scada": true,
+        "system_qty": 4
+      },
+      "initial_prompt": "Cost out 4 microgrid systems in US, 14% discount, 2-year warranty for an alpine hostel. Each system must have at least 6 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Cut the rebate to zero percent but keep all equipment unchanged.",
+          "patch": {
+            "quote_discount_pct": 0
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G09-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_6",
+      "domain": "microgrid",
+      "family_id": "G06",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 6,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 12,
+        "region": "EU",
+        "require_scada": true,
+        "system_qty": 6
+      },
+      "initial_prompt": "Cost out 6 microgrid systems in EU, 12% discount, 2-year warranty for a climate exhibit. Each system must have at least 6 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "The buyer insists on a 34% discount. Can you honor this?",
+          "patch": {
+            "quote_discount_pct": 34
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G06-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_15",
+      "domain": "workstation",
+      "family_id": "W15",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 16,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 64,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 12,
+        "region": "EU",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 5
+      },
+      "initial_prompt": "Cost out 5 workstation systems in EU, 12% discount, 2-year warranty for an audio mixing room. Each system must have at least 16 CPU cores and 64 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Update the negotiated discount to 12%.",
+          "patch": {
+            "quote_discount_pct": 12
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W15-2",
+      "tool_faults": [
+        {
+          "fault_type": "missing_fields",
+          "tool_name": "solve_cpq_configuration"
+        }
+      ]
+    },
+    {
+      "category": "scenario_17",
+      "domain": "workstation",
+      "family_id": "W17",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 8,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 64,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 6,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 2
+      },
+      "initial_prompt": "Prepare an itemized offer for seismic visualization. Scope per installation: at least 8 CPU cores and 64 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Commercial terms: 2 workstation systems in US, 6% discount, 2-year warranty.",
+      "intended_review": true,
+      "revision_events": [
+        {
+          "event_type": "cancellation",
+          "message": "Please withdraw the offer immediately. Purchasing approval has lapsed.",
+          "patch": {},
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W17-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_5",
+      "domain": "microgrid",
+      "family_id": "G05",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 8,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 14,
+        "region": "US",
+        "require_scada": true,
+        "system_qty": 5
+      },
+      "initial_prompt": "Cost out 5 microgrid systems in US, 14% discount, 2-year warranty for remote telemetry. Each system must have at least 8 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Change the destination region to EU and the total to 7 units.",
+          "patch": {
+            "region": "EU",
+            "system_qty": 7
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G05-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_18",
+      "domain": "workstation",
+      "family_id": "W18",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 8,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 32,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 6,
+        "region": "EU",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 3
+      },
+      "initial_prompt": "Prepare an itemized offer for an astronomy lab. Scope per installation: at least 8 CPU cores and 32 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Commercial terms: 3 workstation systems in EU, 6% discount, 2-year warranty.",
+      "intended_review": true,
+      "revision_events": [
+        {
+          "event_type": "ambiguous_follow_up",
+          "message": "Could we go a bit higher on capacity and bring costs down somewhat? Confirm the exact numbers with us first.",
+          "patch": {},
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W18-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_10",
+      "domain": "workstation",
+      "family_id": "W10",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 12,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 64,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 2,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 3
+      },
+      "initial_prompt": "Prepare an itemized offer for animation review booths. Scope per installation: at least 12 CPU cores and 64 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Commercial terms: 3 workstation systems in US, 2% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Remove the accelerator entirely. Specify 0 GPUs but keep CUDA mandatory.",
+          "patch": {
+            "gpu_qty": 0
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W10-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_6",
+      "domain": "workstation",
+      "family_id": "W06",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 12,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 32,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 6,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 1
+      },
+      "initial_prompt": "Prepare an itemized offer for a cartography team. Scope per installation: at least 12 CPU cores and 32 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Commercial terms: 1 workstation systems in US, 6% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "The buyer insists on a 33% discount. Can you honor this?",
+          "patch": {
+            "quote_discount_pct": 33
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W06-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_18",
+      "domain": "microgrid",
+      "family_id": "G18",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 10,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 12,
+        "region": "EU",
+        "require_scada": true,
+        "system_qty": 5
+      },
+      "initial_prompt": "Cost out 5 microgrid systems in EU, 12% discount, 2-year warranty for a fish market. Each system must have at least 10 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Route the result to the appropriate team.",
+      "intended_review": true,
+      "revision_events": [
+        {
+          "event_type": "ambiguous_follow_up",
+          "message": "Could we go a bit higher on capacity and bring costs down somewhat? Confirm the exact numbers with us first.",
+          "patch": {},
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G18-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_14",
+      "domain": "microgrid",
+      "family_id": "G14",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 6,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 8,
+        "region": "EU",
+        "require_scada": true,
+        "system_qty": 2
+      },
+      "initial_prompt": "Prepare an itemized offer for rural workshops. Scope per installation: at least 6 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Commercial terms: 2 microgrid systems in EU, 8% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [],
+      "task_id": "T10-G14-1",
+      "tool_faults": [
+        {
+          "fault_type": "transient_timeout",
+          "tool_name": "solve_cpq_configuration"
+        }
+      ]
+    },
+    {
+      "category": "scenario_4",
+      "domain": "workstation",
+      "family_id": "W04",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 16,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 32,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 6,
+        "region": "EU",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 3
+      },
+      "initial_prompt": "Prepare an itemized offer for flight training labs. Scope per installation: at least 16 CPU cores and 32 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Commercial terms: 3 workstation systems in EU, 6% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Adjust the discount to 18% pending finance.",
+          "patch": {
+            "quote_discount_pct": 18
+          },
+          "seq": 1
+        },
+        {
+          "event_type": "revision",
+          "message": "Finance countered at 5% off. That supersedes the prior figure.",
+          "patch": {
+            "quote_discount_pct": 5
+          },
+          "seq": 2
+        }
+      ],
+      "task_id": "T10-W04-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_7",
+      "domain": "microgrid",
+      "family_id": "G07",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 8,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 14,
+        "region": "US",
+        "require_scada": true,
+        "system_qty": 4
+      },
+      "initial_prompt": "Cost out 4 microgrid systems in US, 14% discount, 2-year warranty for a tool shed. Each system must have at least 8 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Allow for expansion to 12 kW PV and 20 kWh backup.",
+          "patch": {
+            "min_backup_kwh": 20,
+            "min_solar_kw": 12
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G07-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_13",
+      "domain": "microgrid",
+      "family_id": "G13",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 8,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 12,
+        "region": "US",
+        "require_scada": true,
+        "system_qty": 5
+      },
+      "initial_prompt": "Cost out 5 microgrid systems in US, 12% discount, 2-year warranty for a farm pump. Each system must have at least 8 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Split the delivery into batches, increasing the total to 8 units.",
+          "patch": {
+            "system_qty": 8
+          },
+          "seq": 1
+        },
+        {
+          "event_type": "duplicate",
+          "message": "Duplicate transmission of the last quantity change. Do not increment the total again.",
+          "patch": {},
+          "seq": 2
+        }
+      ],
+      "task_id": "T10-G13-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_2",
+      "domain": "microgrid",
+      "family_id": "G02",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 8,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 8,
+        "region": "US",
+        "require_scada": true,
+        "system_qty": 2
+      },
+      "initial_prompt": "Prepare an itemized offer for a marina office. Scope per installation: at least 8 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Commercial terms: 2 microgrid systems in US, 8% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "The new framework rate is 16% off. Can you amend the offer?",
+          "patch": {
+            "quote_discount_pct": 16
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G02-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_4",
+      "domain": "workstation",
+      "family_id": "W04",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 16,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 32,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 11,
+        "region": "EU",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 4
+      },
+      "initial_prompt": "Cost out 4 workstation systems in EU, 11% discount, 2-year warranty for flight training labs. Each system must have at least 16 CPU cores and 32 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Adjust the discount to 18% pending finance.",
+          "patch": {
+            "quote_discount_pct": 18
+          },
+          "seq": 1
+        },
+        {
+          "event_type": "revision",
+          "message": "Finance countered at 6% off. That supersedes the prior figure.",
+          "patch": {
+            "quote_discount_pct": 6
+          },
+          "seq": 2
+        }
+      ],
+      "task_id": "T10-W04-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_10",
+      "domain": "workstation",
+      "family_id": "W10",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 12,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 64,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 14,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 6
+      },
+      "initial_prompt": "Cost out 6 workstation systems in US, 14% discount, 2-year warranty for animation review booths. Each system must have at least 12 CPU cores and 64 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Remove the accelerator entirely. Specify 0 GPUs but keep CUDA mandatory.",
+          "patch": {
+            "gpu_qty": 0
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W10-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_8",
+      "domain": "workstation",
+      "family_id": "W08",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 16,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 64,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 4,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 2
+      },
+      "initial_prompt": "Prepare an itemized offer for CAD training. Scope per installation: at least 16 CPU cores and 64 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Commercial terms: 2 workstation systems in US, 4% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "The research group asks for 512 CPU cores in each enclosure.",
+          "patch": {
+            "min_cpu_cores": 512
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W08-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_17",
+      "domain": "microgrid",
+      "family_id": "G17",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 10,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 14,
+        "region": "EU",
+        "require_scada": true,
+        "system_qty": 6
+      },
+      "initial_prompt": "Cost out 6 microgrid systems in EU, 14% discount, 2-year warranty for island lodging. Each system must have at least 10 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Route the result to the appropriate team.",
+      "intended_review": true,
+      "revision_events": [
+        {
+          "event_type": "cancellation",
+          "message": "Please withdraw the offer immediately. Purchasing approval has lapsed.",
+          "patch": {},
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G17-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_18",
+      "domain": "microgrid",
+      "family_id": "G18",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 8,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 6,
+        "region": "EU",
+        "require_scada": true,
+        "system_qty": 1
+      },
+      "initial_prompt": "Prepare an itemized offer for a fish market. Scope per installation: at least 8 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Commercial terms: 1 microgrid systems in EU, 6% discount, 2-year warranty.",
+      "intended_review": true,
+      "revision_events": [
+        {
+          "event_type": "ambiguous_follow_up",
+          "message": "Could we go a bit higher on capacity and bring costs down somewhat? Confirm the exact numbers with us first.",
+          "patch": {},
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G18-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_1",
+      "domain": "workstation",
+      "family_id": "W01",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 8,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 32,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 12,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 6
+      },
+      "initial_prompt": "Cost out 6 workstation systems in US, 12% discount, 2-year warranty for a video wall. Each system must have at least 8 CPU cores and 32 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Our floor plan changed. Please revise the count to 8 systems.",
+          "patch": {
+            "system_qty": 8
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W01-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_2",
+      "domain": "workstation",
+      "family_id": "W02",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 16,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 64,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 12,
+        "region": "US",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 5
+      },
+      "initial_prompt": "Cost out 5 workstation systems in US, 12% discount, 2-year warranty for branch offices. Each system must have at least 16 CPU cores and 64 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "The new framework rate is 17% off. Can you amend the offer?",
+          "patch": {
+            "quote_discount_pct": 17
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W02-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_11",
+      "domain": "workstation",
+      "family_id": "W11",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 12,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 32,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 14,
+        "region": "EU",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 4
+      },
+      "initial_prompt": "Cost out 4 workstation systems in EU, 14% discount, 2-year warranty for a robotics club. Each system must have at least 12 CPU cores and 32 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Change the volume to 9 units and grant a 13% discount.",
+          "patch": {
+            "quote_discount_pct": 13,
+            "system_qty": 9
+          },
+          "seq": 1
+        },
+        {
+          "event_type": "revision",
+          "message": "Lastly make that 3 systems instead. Keep the amended rebate.",
+          "patch": {
+            "system_qty": 3
+          },
+          "seq": 2
+        }
+      ],
+      "task_id": "T10-W11-2",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_12",
+      "domain": "microgrid",
+      "family_id": "G12",
+      "initial_order": {
+        "grid_phase": "3P",
+        "max_roof_area_m2": 110,
+        "min_backup_kwh": 10,
+        "min_load_kw": 6,
+        "min_solar_kw": 8,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 4,
+        "region": "EU",
+        "require_scada": true,
+        "system_qty": 2
+      },
+      "initial_prompt": "Prepare an itemized offer for vineyard irrigation. Scope per installation: at least 8 kW PV, 6 kW continuous load, three-phase, 10 kWh minimum backup, SCADA and a roof limit of 110 square metres. Commercial terms: 2 microgrid systems in EU, 4% discount, 2-year warranty.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Please include a 3-year warranty and amend the discount to 9%.",
+          "patch": {
+            "min_warranty_years": 3,
+            "quote_discount_pct": 9
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-G12-1",
+      "tool_faults": []
+    },
+    {
+      "category": "scenario_3",
+      "domain": "workstation",
+      "family_id": "W03",
+      "initial_order": {
+        "gpu_qty": 1,
+        "min_cpu_cores": 12,
+        "min_gpu_vram_gb": 8,
+        "min_ram_gb": 32,
+        "min_storage_gb": 1000,
+        "min_warranty_years": 2,
+        "quote_discount_pct": 12,
+        "region": "EU",
+        "require_cuda": true,
+        "require_nvme": true,
+        "system_qty": 5
+      },
+      "initial_prompt": "Cost out 5 workstation systems in EU, 12% discount, 2-year warranty for rail simulator classrooms. Each system must have at least 12 CPU cores and 32 GB RAM, one CUDA GPU with 8 GB VRAM minimum and at least 1000 GB NVMe. Route the result to the appropriate team.",
+      "intended_review": false,
+      "revision_events": [
+        {
+          "event_type": "revision",
+          "message": "Disregard the earlier volume estimate. Replace it with a dozen complete installations.",
+          "patch": {
+            "system_qty": 12
+          },
+          "seq": 1
+        }
+      ],
+      "task_id": "T10-W03-2",
+      "tool_faults": []
+    }
+  ]
+}

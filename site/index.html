@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Recovery decisions · CPQ Harness Bench</title>
+<title>Adaptive recovery · CPQ Harness Bench</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f5f0;color:#102d35;font:16px/1.55 system-ui,sans-serif}
 main,nav{width:min(1080px,92%);margin:auto}nav{display:flex;justify-content:space-between;padding:23px 0;border-bottom:1px solid #c8d4d0}a{color:inherit}nav a{text-decoration:none;font-weight:700}h1{font:normal clamp(39px,5vw,64px)/1.06 Georgia,serif;letter-spacing:-.04em;margin:16px 0}
@@ -11,27 +11,54 @@ select{display:block;font:500 16px system-ui;padding:12px;border:1px solid #bcca
 .row{display:grid;grid-template-columns:minmax(96px,1.5fr) 3fr 76px;align-items:center;margin:16px 0;gap:12px;font-size:15px}
 .track{background:#eef1ed;height:16px;border-radius:4px;overflow:hidden}.bar{height:100%;background:#809999}.row:last-child .bar{background:#008674}.row:last-child{font-weight:700}
 b{text-align:right;font-variant-numeric:tabular-nums}h2{margin:8px 0 18px;font-size:22px}#delta{background:#e5f3ee;padding:15px;border-radius:9px}footer{margin:30px 0 60px}li{padding:5px 0}#note{font-size:14px}
+
+#counts{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+#counts div{background:#123b40;color:white;padding:18px 24px;flex:1;min-width:135px;border-radius:12px}
+#counts strong{font:normal 34px Georgia,serif;display:block}#counts span{color:#c6e7df;font-size:14px}
+#case p{margin:6px 0}#case{font-size:15px;border-left:3px solid #008674;padding-left:14px}
+#guard{background:#fff4df;border-radius:10px;padding:14px;color:#674714}
+#action{font-weight:600;color:#07675d}button{padding:10px 14px;border:1px solid #c8d4d0;border-radius:9px;background:white;color:#143f43;cursor:pointer}
+#chart .row{grid-template-columns:minmax(110px,1.2fr) 3fr 68px}
+#chart .row:last-child .bar{background:#007566}#chart .row:nth-child(4) .bar{background:#305962}
 </style>
-<nav><a href="https://github.com/Chelsea-19/CPQ-Harness-Bench">CPQ / Harness Bench</a><a href="https://github.com/Chelsea-19/CPQ-Harness-Bench/tree/main/results/phase91">Evidence ↗</a></nav>
-<main><header><small>Study 9.1 &nbsp; / &nbsp; Recorded decisions</small><h1>Should the agent intervene?</h1>
-<p>Compare five policies on the same provisional quotes. A repair can rescue an order or break a decision that was already correct. Inspect both outcomes below.</p></header>
+<nav><a href="https://github.com/Chelsea-19/CPQ-Harness-Bench">CPQ / Harness Bench</a><a href="https://github.com/Chelsea-19/CPQ-Harness-Bench/tree/main/results/phase10">Evidence ↗</a></nav>
+<main><header><small>CPQ / Study 10 &nbsp; · &nbsp; 216 recorded attempts</small>
+<h1>Should the agent challenge a refusal?</h1>
+<p>One buyer order, five decisions. Adaptive recovery checks a provisional refusal against the catalog before replacing it. Compare what it rescued with the mistakes it left in place.</p>
+</header>
 <div class="controls"><label>Model route<select id="provider"><option value="deepseek">DeepSeek Flash</option><option value="gemini">Gemini 3.5 Flash-Lite · Vertex</option><option value="modelgo">GPT-5.4 mini · ModelGo gateway</option></select></label>
-<label>Task group<select id="group"><option value="all">All attempts</option><option value="actionable">Non-review</option><option value="review">Human review</option><option value="fault">Tool faults</option><option value="public">Public</option><option value="held">Withheld</option><option value="scorable">Scorable only</option></select></label></div>
-<section aria-live="polite"><small>01 / Successful orders and decisions</small><div id="chart"></div><div id="delta"></div><p id="note"></p></section>
-<section><small>02 / Public case explorer · independent of task filter</small>
-<div class="split"><div><h2>Inspect one proposal</h2><label>Task<select id="task"></select></label><p id="action"></p></div><ol id="cases"></ol></div></section>
-<footer><p>Recorded synthetic workflows. Review is the reference policy with the same escalation gate. The public split contains 1 review task out of 40, the withheld split 12 out of 20. Gateway model identity is self-reported. No live inference or credentials.</p><a href="early.html">Early experiments</a> · <a href="recovery.html">Recovery lab</a> · <a href="generalization.html">Archived v3.0 results</a> · <a href="https://github.com/Chelsea-19/CPQ-Harness-Bench/blob/main/paper/main.pdf">Read the study</a></footer></main>
+<label>Task group<select id="group"><option value="all">All attempts</option><option value="other">Non-review</option><option value="review">Human review</option><option value="workstation">Workstation</option><option value="microgrid">Microgrid</option><option value="fault">Tool faults</option><option value="sensitivity">Exclude warranty disputes</option><option value="scorable">Scorable only</option></select></label></div>
+<div id="counts"></div>
+<section aria-live="polite"><small>01 / Successful decisions</small><div id="chart"></div><div id="delta"></div><p id="note"></p></section>
+<section><small>02 / Replay a buyer request</small><h2>Follow the decision</h2><div class="split">
+<div><label>Case in current group<select id="task"></select></label><p><button id="next">Next order →</button></p><div id="case"></div></div>
+<div><p id="action"></p><ol id="cases"></ol><p id="target"></p></div></div>
+<p id="guard"></p></section>
+<footer><p>These synthetic cases share 36 paired scenario families. The gate and the evaluator share catalog logic. The post hoc guard was developed after seeing these outcomes. The ModelGo alias does not verify an underlying model snapshot. The page runs on recorded data.</p>
+<a href="selective.html">Previous study</a> · <a href="https://github.com/Chelsea-19/CPQ-Harness-Bench/blob/main/paper/main.pdf">Paper</a> · <a href="https://github.com/Chelsea-19/CPQ-Harness-Bench/tree/main/integrations">Test your agent</a> · <a href="https://github.com/Chelsea-19/CPQ-Harness-Bench/discussions">Discuss results</a></footer></main>
 <script>
-const el=id=>document.getElementById(id), names={baseline:"M-Full",review:"M-Full + review",always:"Always rebuild",candidate:"Candidate v3",selective:"Selective"};
-fetch('data/selective.json').then(x=>x.json()).then(data=>{
-function showCase(){let c=data.cases.find(c=>c.provider===el('provider').value&&c.task===el('task').value);
-el('action').textContent='Selective action · '+c.action+' / '+(c.review?'Review required':'Non-review');
-el('cases').replaceChildren(...Object.entries(names).map(([k,v])=>{let li=document.createElement('li');li.textContent=v+' — '+c.outcomes[k].replaceAll('_',' ');return li}))}
-function update(){let p=el('provider').value,g=el('group').value,r=data.report[p],t=r[g],s=t.arms.selective;
-el('chart').innerHTML=Object.entries(names).map(([k,v])=>'<div class="row"><span>'+v+'</span><div class="track"><div class="bar" style="width:'+100*t.arms[k].success/t.n+'%"></div></div><b>'+t.arms[k].success+' / '+t.n+'</b></div>').join('');
-el('delta').textContent='Selective vs. M-Full + review  ·  '+s.recovered+' recovered  /  '+s.lost+' lost  /  '+s.unsafe+' unsafe outputs under Selective';
-el('note').textContent='Unscorable attempts in selection: '+t.errors+'. '+(g==='all'?'Full-sample Holm-adjusted p = '+r.paired.holm+'. Family bootstrap interval: '+r.paired.bootstrap.ci_low_pp+' to '+r.paired.bootstrap.ci_high_pp+' percentage points.':'Subgroup results are descriptive. Faults can overlap other groups.');
-el('task').replaceChildren(...data.cases.filter(x=>x.provider===p).map(c=>new Option(c.task+' · '+c.action,c.task)));showCase()}
-el('provider').onchange=el('group').onchange=update;el('task').onchange=showCase;update()
+const el=id=>document.getElementById(id), names={baseline:"M-Full",review:"M-Full + review",selective:"Selective",always:"Rebuild",adaptive:"Adaptive"};
+const pretty=s=>s.toLowerCase().replaceAll('_',' ');
+fetch('data/adaptive.json').then(x=>x.json()).then(data=>{
+let selection=[];
+function showCase(){
+ const c=selection.find(c=>c.task===el('task').value);
+ el('case').replaceChildren(...data.prompts[c.task].map((message,i)=>{let p=document.createElement('p');p.textContent=(i?'Edit '+i+' · ':'Buyer · ')+message;return p}));
+ el('action').textContent='Adaptive · '+pretty(c.action)+' / '+pretty(c.reason);
+ el('cases').replaceChildren(...Object.entries(names).map(([k,v])=>{let li=document.createElement('li');li.textContent=v+' → '+pretty(c.decisions[k])+' ('+pretty(c.outcomes[k])+')';return li}));
+ el('target').textContent='Reference · '+pretty(c.expected)+(c.warranty?' · disputed warranty rule':'');
+ el('guard').textContent='Post hoc check · '+pretty(c.decisions.guarded)+' ('+pretty(c.outcomes.guarded)+'). The extra guard blocks missing mandatory components and asks for clarification on warranty conflicts. It was evaluated on the same cases.'
+}
+function update(){
+ const p=el('provider').value,g=el('group').value,r=data.report[p],t=r[g],v=t.vs_selective;
+ el('counts').innerHTML=[[t.success.adaptive+' / '+t.n,'Adaptive successes'],[t.attempts,'Reroute attempts'],[t.unsafe.adaptive,'Unsafe proposals'],[t.errors,'Malformed attempts']].map(([n,s])=>'<div><strong>'+n+'</strong><span>'+s+'</span></div>').join('');
+ el('chart').innerHTML=Object.entries(names).map(([k,v])=>'<div class="row"><span>'+v+'</span><div class="track"><div class="bar" style="width:'+100*t.success[k]/t.n+'%"></div></div><b>'+t.success[k]+' / '+t.n+'</b></div>').join('');
+ el('delta').textContent='Adaptive vs. Selective · '+v.recovered+' recovered / '+v.lost+' lost. Rebuild recorded '+t.unsafe.always+' unsafe proposals.';
+ el('note').textContent=g==='all'?'Holm-adjusted p = '+r.test.holm.toPrecision(3)+'. Family bootstrap interval: '+r.test.bootstrap.ci_low_pp+' to '+r.test.bootstrap.ci_high_pp+' percentage points.':'Subgroups are descriptive. Faults can overlap other groups.';
+ selection=data.rows.filter(c=>c.provider===p&&({all:true,review:c.expected==='REVIEW',other:c.expected!=='REVIEW',fault:c.fault,sensitivity:!c.warranty,scorable:!c.error,workstation:c.domain==='workstation',microgrid:c.domain==='microgrid'})[g]);
+ el('task').replaceChildren(...selection.map(c=>new Option(c.task+' · '+c.action,c.task)));showCase()
+}
+el('provider').onchange=el('group').onchange=update;el('task').onchange=showCase;
+el('next').onclick=()=>{el('task').selectedIndex=(el('task').selectedIndex+1)%selection.length;showCase()};update()
 }).catch(()=>el('delta').textContent='Could not load the study. Please reload from GitHub Pages.')
 </script></html>

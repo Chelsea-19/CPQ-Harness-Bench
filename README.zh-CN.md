@@ -1,4 +1,14 @@
-> **v3.1 · 何时应干预报价？** [交互实验](https://chelsea-19.github.io/CPQ-Harness-Bench/) · [论文](paper/main.pdf) · [复现指南](docs/PHASE91.md)
+# CPQ-Harness-Bench v3.2
+
+当报价 Agent 拒绝了可行的订单，宿主系统应该保留、复核还是重新配置？本轮先冻结恢复策略，再单独生成 72 道新题。三条路线共 216 次任务，全部公开脱敏后的状态供离线重评。
+
+[交互实验](https://chelsea-19.github.io/CPQ-Harness-Bench/) · [论文](paper/main.pdf) · [复现说明](docs/PHASE10.md) · [接入自己的 Agent](integrations/)
+
+相对 Selective，Adaptive 在 DeepSeek、Gemini 和 ModelGo 网关上分别多完成 1、4 和 23 次，只有网关组通过多重检验校正。每次重新配置的成功数仍然更高。冻结版本出现 39 次安全判定失败，其中 34 次涉及质保条款的不同解释。事后保护规则需要另外验证。
+
+## 历史版本
+
+> **v3.1 · 何时应干预报价？** [交互实验](https://chelsea-19.github.io/CPQ-Harness-Bench/selective.html) · [论文](paper/main.pdf) · [复现指南](docs/PHASE91.md)
 > 三条路线共 180 次任务，每次重建的成功数均高于选择性恢复。后者相对同等转人工基线分别净增 0、2、0 次成功。GPT-5.4 mini 来自 ModelGo 网关。旧版评测存在误判，以下为历史材料。
 
 # CPQ-Harness-Bench
@@ -19,7 +29,7 @@ CPQ-Harness-Bench 是一个开源的多领域 Configure-Price-Quote (CPQ) AI Age
 
 ## 2.1 修复复验
 
-[在线浏览 60 个报价案例](https://chelsea-19.github.io/CPQ-Harness-Bench/) · [实验汇总](results/phase7/report.json) · [方法与局限](docs/PHASE7.md)
+[在线浏览 60 个报价案例](https://chelsea-19.github.io/CPQ-Harness-Bench/selective.html) · [实验汇总](results/phase7/report.json) · [方法与局限](docs/PHASE7.md)
 
 在 Gemini 3.5 Flash-Lite 全球接口上，144 次报价均可评分。36 个压力场景中，受治理系统成功 33 次，基线成功 28 次（p=0.227）。24 个工业场景中，两者分别成功 22 次和 20 次（p=0.625）。这些复用了早期任务的结果尚不能证明普遍优势。
 

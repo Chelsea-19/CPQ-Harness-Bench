@@ -1,0 +1,32 @@
+name: Independent replication
+description: Share a reproducible run or a discrepancy using public synthetic tasks
+title: "[Replication] "
+body:
+  - type: input
+    id: revision
+    attributes:
+      label: Commit or release
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and commands
+      description: Include OS, Python, dependency versions, adapter and exact commands. Omit tokens, account IDs and private orders.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Observed result and expected result
+      description: Include task IDs and a public CI link or a minimal synthetic fixture. Distinguish recorded replay from new model calls.
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Disclosure
+      options:
+        - label: This report contains only synthetic public data and no secrets.
+          required: true
+        - label: I am independent of the maintainers and consent to a public link to this issue as an independent replication.

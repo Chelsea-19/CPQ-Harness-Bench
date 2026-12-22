@@ -4,35 +4,33 @@
 [![Release](https://img.shields.io/github/v/release/Chelsea-19/CPQ-Harness-Bench)](https://github.com/Chelsea-19/CPQ-Harness-Bench/releases)
 [![Code license](https://img.shields.io/badge/code-MIT-00736d)](LICENSE)
 
-## When should a quote agent intervene?
+## When should a quote agent challenge a refusal?
 
-A buyer changes an approved order. The agent can preserve a valid quote, rebuild a broken one, block a policy violation or send an ambiguous request for review. This benchmark checks the resulting configuration, price, evidence and approvals in synthetic workstation and microgrid workflows.
+An agent rejects a feasible order. Should its host keep the decision, recheck the evidence, or rebuild the configuration? Compare these choices in synthetic workstation and microgrid orders with revisions, approval gates and tool failures.
 
-[**Try the decision explorer**](https://chelsea-19.github.io/CPQ-Harness-Bench/) · [Paper](paper/main.pdf) · [Study protocol](docs/PHASE91.md) · [120 replayable proposals](results/phase91/proposals.json) · [中文](README.zh-CN.md)
+[**Explore 216 decisions**](https://chelsea-19.github.io/CPQ-Harness-Bench/) · [Paper](paper/main.pdf) · [Reproduce](docs/PHASE10.md) · [Connect your agent](integrations/) · [Discussions](https://github.com/Chelsea-19/CPQ-Harness-Bench/discussions) · [中文](README.zh-CN.md)
 
-### v3.1 · Five policies on 180 new attempts
+### v3.2 · 72 new orders across three routes
 
-| Route · successes out of 60 | M-Full | + review | Rebuild | Legacy candidate | Selective | Selective rescued / lost vs + review |
+| Successes out of 72 | M-Full | + review | Selective | Rebuild | Adaptive | Adaptive rescued / lost vs Selective |
 |---|---:|---:|---:|---:|---:|---:|
-| DeepSeek Flash | 42 | 45 | **47** | 29 | 45 | 1 / 1 |
-| Gemini 3.5 Flash-Lite · Vertex AI | 30 | 35 | **44** | 27 | 37 | 3 / 1 |
-| GPT-5.4 mini · ModelGo gateway | 17 | 24 | **47** | 29 | 24 | 1 / 1 |
+| DeepSeek Flash | 39 | 41 | 44 | **60** | 45 | 1 / 0 |
+| Gemini 3.5 Flash-Lite · Vertex AI | 31 | 37 | 37 | **51** | 41 | 4 / 0 |
+| GPT-5.4 mini · ModelGo gateway | 13 | 21 | 23 | **60** | 46 | 23 / 0 |
 
-**Rebuilding won on task completion.** Selective recovery kept refusals that a fresh solve could sometimes reverse. It lost one previously correct decision per route. None of its gains over the same review gate was significant after Holm adjustment. The gateway returned a model alias. Its backend snapshot is unverified.
+**Rebuild won on completion.** Adaptive rescued 28 decisions across routes and lost none relative to Selective. Only the gateway gain survived multiple-testing correction. Gemini's 13 malformed completions remain in the denominator. The gateway returned an alias with no independent snapshot verification.
 
-The previous evaluator could accept invalid content when revision IDs matched. The [v3.0 results](docs/PHASE9.md) are historical. The public split has 1 review task in 40 and the withheld split has 12 in 20. Use [stratified results](results/phase91/report.json) when comparing policies. We refined the parser after seeing public failures. This is an exploratory study.
+Of 39 Adaptive proposals flagged unsafe, 34 involved warranty terms and five involved removing mandatory components. The [post hoc guard](agents/guarded.py) addressed both on the same data. It needs a new blind test. See the [frozen plan](protocol/phase10.md), [all proposals](results/phase10/proposals.json) and [sensitivity analysis](results/phase10/report.json).
 
-### Verify the study without API keys
-
-Run from a source checkout with Python 3.10–3.12.
+### Replay a disputed order without keys
 
 ~~~sh
 python -m pip install -e ".[dev]"
-cpq-bench reproduce --offline
-python -m pytest tests/test_selective91.py
+python -m eval.phase10 replay --task T10-G01-1 --route deepseek
+python -m eval.phase10 verify
 ~~~
 
-[Inspect the policy](agents/selective.py) · [Check the audit](env/quote_audit.py) · [Reproduce or contribute a failure](docs/PHASE91.md) · [Earlier studies](docs/HISTORY.md)
+[LangGraph and OpenAI Agents SDK](integrations/) · [Report a replication](https://github.com/Chelsea-19/CPQ-Harness-Bench/issues/new?template=replication.yml) · [v3.1 study](docs/PHASE91.md) · [Older results](docs/HISTORY.md)
 
 ## Five-Minute Quickstart (Zero API Keys)
 
